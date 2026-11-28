@@ -150,6 +150,15 @@ pre,
   background: var(--sidebar-muted);
   opacity: 0.4;
 }
+.sidebar .chapter-progress {
+  margin-left: 0.25rem;
+  font-size: 0.85em;
+  color: var(--sidebar-muted);
+}
+.sidebar .chapter-progress.complete {
+  font-size: inherit;
+  color: var(--sidebar-active);
+}
 .sidebar .done {
   margin-left: 0.25rem;
   color: var(--sidebar-active);

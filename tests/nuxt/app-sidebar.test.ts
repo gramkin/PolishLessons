@@ -78,4 +78,24 @@ describe('AppSidebar', () => {
       wrapper.find('ol.section a[href="/lessons/01-alphabet/01-letters"] .done').exists(),
     ).toBe(true)
   })
+
+  it("shows a chapter's progress on its row, also when the chapter is collapsed", async () => {
+    const wrapper = await mountSuspended(AppSidebar, {
+      props: {
+        nav,
+        currentPath: '/',
+        isCompleted: (path: string) => path !== '/lessons/01-alphabet/02-stress',
+      },
+    })
+    const marks = wrapper.findAll('.chapter-row .chapter-progress')
+    expect(marks.map((m) => m.text())).toEqual(['1/2', '✓'])
+    expect(marks[1]!.attributes('aria-label')).toBe('глава пройдена')
+  })
+
+  it('shows no chapter progress before any lesson is done', async () => {
+    const wrapper = await mountSuspended(AppSidebar, {
+      props: { nav, currentPath: '/', isCompleted: () => false },
+    })
+    expect(wrapper.find('.chapter-progress').exists()).toBe(false)
+  })
 })

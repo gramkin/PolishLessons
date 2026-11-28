@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { NavChapter } from '~/utils/nav'
+import { chapterProgress, type NavChapter } from '~/utils/nav'
 
 const props = defineProps<{
   nav: NavChapter[]
@@ -30,6 +30,24 @@ function toggle(chapter: NavChapter) {
 }
 watch(currentChapter, (number) => {
   if (number !== undefined) toggled.value.delete(number)
+})
+
+// Shown on every chapter row, so a collapsed chapter still tells how far the reader got.
+const progress = computed(() => {
+  const { isCompleted } = props
+  const marks = new Map<number, { text: string; label: string; complete: boolean }>()
+  if (!isCompleted) return marks
+  for (const chapter of props.nav) {
+    const p = chapterProgress(chapter, isCompleted)
+    if (!p || p.done === 0) continue
+    const complete = p.done === p.total
+    marks.set(chapter.number, {
+      complete,
+      text: complete ? '✓' : `${p.done}/${p.total}`,
+      label: complete ? 'глава пройдена' : `пройдено уроков: ${p.done} из ${p.total}`,
+    })
+  }
+  return marks
 })
 
 const root = ref<HTMLElement | null>(null)
@@ -83,6 +101,12 @@ watch(
           </button>
           <NuxtLink :to="chapter.firstPath ?? chapter.lessons[0]?.path" class="chapter-title">
             <strong>{{ chapter.number }}.</strong> {{ chapter.title }}
+            <span
+              v-if="progress.get(chapter.number)"
+              :class="['chapter-progress', { complete: progress.get(chapter.number)!.complete }]"
+              :aria-label="progress.get(chapter.number)!.label"
+              >{{ progress.get(chapter.number)!.text }}</span
+            >
           </NuxtLink>
         </div>
         <ol v-if="isOpen(chapter)" :id="`chapter-${chapter.number}`" class="section">

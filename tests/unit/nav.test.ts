@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import {
   buildNav,
   chapterEndingAt,
+  chapterProgress,
   flattenNav,
   normalizePath,
   slimNav,
@@ -120,5 +121,17 @@ describe('slimNav', () => {
         '/lessons/02-sounds/01-rz',
       ),
     ).toBe(2)
+  })
+})
+
+describe('chapterProgress', () => {
+  const chapter = buildNav(lessons, chapters)[0]!
+  it('counts completed lessons', () => {
+    const done = (path: string) => path === '/lessons/01-alphabet/01-letters'
+    expect(chapterProgress(chapter, done)).toEqual({ done: 1, total: 2 })
+  })
+  it('is null for a slim chapter, whose lessons are not loaded yet', () => {
+    const slim = { number: 2, title: 'x', lessons: [], firstPath: '/lessons/02-sounds/01-rz' }
+    expect(chapterProgress(slim, () => true)).toBeNull()
   })
 })

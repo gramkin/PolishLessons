@@ -63,6 +63,19 @@ export function surroundings(
   return { prev: flat[index - 1] ?? null, next: flat[index + 1] ?? null }
 }
 
+/**
+ * How many of a chapter's lessons are done, or null for a chapter whose lessons are not loaded yet
+ * (`slimNav` leaves them out until the browser has fetched nav.json).
+ */
+export function chapterProgress(
+  chapter: NavChapter,
+  isCompleted: (path: string) => boolean,
+): { done: number; total: number } | null {
+  if (chapter.lessons.length === 0) return null
+  const done = chapter.lessons.filter((l) => isCompleted(l.path)).length
+  return { done, total: chapter.lessons.length }
+}
+
 /** The chapter whose last lesson is at `path`, or null when the lesson is not the last one. */
 export function chapterEndingAt(nav: NavChapter[], path: string): number | null {
   const bare = normalizePath(path)
