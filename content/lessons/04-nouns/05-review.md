@@ -46,7 +46,7 @@ rows:
 ## Типичные ошибки
 
 - *ten muzeum* → :pron{pl="to muzeum"} Русский «музей» мужского рода, но польские слова на *-um* — среднего (4.1).
-- *duża pies* → :pron{pl="duży pies"} Думаем «собака» — и ставим женский род. А *pies* — это «пёс», мужского рода (4.2).
+- *silna ból* → :pron{pl="silny ból"} Русская «боль» женского рода, а *ból* — мужского (4.2).
 - *ta kierowca* → :pron{pl="ten kierowca"} Окончание *-a* обманывает: водитель — мужчина, и слово мужского рода (4.3).
 - *Siostry byli w domu.* → :pron{pl="Siostry były w domu."} Без мужчин в группе — *były* (4.4).
 - *te nauczyciele* → :pron{pl="ci nauczyciele"} «Эти» о мужчинах — *ci*, а *te* — для всех остальных (4.4).
