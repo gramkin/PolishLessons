@@ -99,6 +99,17 @@ export function isCoarse(card: Pick<Card, 'notes'>): boolean {
   return card.notes.some((note) => note.kind === 'register' && COARSE.test(note.text))
 }
 
+// «Nie śpieszy mi się», «Wydaje mi się»: an impersonal się with the person in the dative has no
+// subject, so the «он/она» a third-person form is hinted with would be wrong (it is «оно»).
+// A sentence with a pronoun subject («On się jej podoba») keeps its hint.
+const SIE = /(?<!\p{L})się(?!\p{L})/iu
+const DATIVE =
+  /(?<!\p{L})(mi|ci|mu|jej|jemu|nam|wam|im|mnie|tobie|nikomu|komu|komuś|każdemu|wszystkim)(?!\p{L})/iu
+const SUBJECT = /(?<!\p{L})(on|ona|ono|nic|coś|wszystko)(?!\p{L})/iu
+export function isImpersonalDative(sentence: string): boolean {
+  return SIE.test(sentence) && DATIVE.test(sentence) && !SUBJECT.test(sentence)
+}
+
 interface Candidate {
   item: DrillItem
   cell: string
@@ -204,6 +215,7 @@ export function drillItems(
         continue
       const cell = where[0]!
       const person = spec.hint === 'lemma' ? '' : personHint(cell)
+      if (personHint(cell) === 'он/она' && isImpersonalDative(example.pl)) continue
       // Both aspects usually make a Polish sentence; the Russian, which has aspect too, decides.
       const lemma =
         spec.hint === 'aspect'

@@ -173,6 +173,52 @@ describe('drillItems', () => {
   })
 })
 
+describe('drillItems with impersonal się + dative', () => {
+  const verbTables = [
+    {
+      title: 'Настоящее время',
+      columns: ['Ед. ч.', 'Мн. ч.'],
+      extra: false,
+      rows: [{ label: '3-е лицо', cells: [['śpieszy'], ['śpieszą']] }],
+    },
+  ]
+  const present = drillSchema.parse({
+    id: 'verb-present',
+    title: 'Настоящее',
+    instruction: 'В настоящее.',
+    pos: 'verb',
+    cells: [{ table: 'Настоящее время' }],
+    hint: 'person',
+  })
+
+  it('leaves out a third-person form with się and a dative but no subject', () => {
+    const items = drillItems(
+      present,
+      [
+        {
+          card: card({
+            id: 'spieszyc',
+            lemma: 'śpieszyć',
+            pos: 'verb',
+            formExamples: [
+              example('śpieszy', 'Tom powiedział, że nikomu się nie śpieszy.'),
+              example('śpieszy', 'Nie śpieszy mi się.'),
+              example('śpieszy', 'On się jej śpieszy.'),
+              example('śpieszy', 'Tom się śpieszy.'),
+              example('śpieszą', 'Nam się śpieszą zegarki.'),
+            ],
+          }),
+          forms: { tables: verbTables },
+        },
+      ],
+      { perCard: 10 },
+    )
+    expect(items.map((i) => i.pl).sort()).toEqual(
+      [`Nam się ${BLANK} zegarki.`, `On się jej ${BLANK}.`, `Tom się ${BLANK}.`].sort(),
+    )
+  })
+})
+
 describe('personHint', () => {
   it('names the person the way a learner thinks of it', () => {
     expect(
