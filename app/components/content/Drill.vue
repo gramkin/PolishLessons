@@ -47,6 +47,12 @@ async function start(next: 'fill' | 'listen' = mode.value) {
   round.value++
 }
 
+// The same sentences again, answers cleared: a round with mistakes is worth a second try.
+function retry() {
+  verdicts.value = session.value.map(() => null)
+  round.value++
+}
+
 function fullSentence(item: DrillItem): string {
   return item.pl.replace(BLANK, item.answer)
 }
@@ -123,7 +129,10 @@ const score = computed(() => scoreQuiz(verdicts.value.filter((v): v is Verdict =
     </ol>
     <div v-if="done" class="drill-summary" role="status">
       <strong>{{ score.correct }} из {{ score.total }}</strong>
-      <button type="button" @click="start(mode)">Ещё {{ SESSION }}</button>
+      <button v-if="score.correct < score.total" type="button" class="drill-retry" @click="retry">
+        Повторить эти {{ session.length }}
+      </button>
+      <button type="button" class="drill-more" @click="start(mode)">Ещё {{ SESSION }}</button>
       <button type="button" @click="start(mode === 'listen' ? 'fill' : 'listen')">
         {{ mode === 'listen' ? 'С пропуском' : 'На слух' }}
       </button>

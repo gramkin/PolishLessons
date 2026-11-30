@@ -60,10 +60,34 @@ describe('Drill', () => {
     for (let i = 0; i < 10; i++) await answer(wrapper, i, i < 7 ? 'książkę' : 'nie wiem')
     expect(wrapper.find('.drill-summary').text()).toContain('7 из 10')
 
-    await wrapper.find('.drill-summary button').trigger('click')
+    await wrapper.find('.drill-summary button.drill-more').trigger('click')
     await flushPromises()
     expect(wrapper.find('.drill-summary').exists()).toBe(false)
     expect(wrapper.findAll('form.quiz-text')).toHaveLength(10)
+  })
+
+  it('repeats the same sentences after a round with mistakes', async () => {
+    const wrapper = await mountSuspended(Drill, { props: { id: 'noun-acc-sg' } })
+    await wrapper.find('button').trigger('click')
+    await flushPromises()
+    const labels = wrapper.findAll('label').map((l) => l.text())
+    for (let i = 0; i < 10; i++) await answer(wrapper, i, i < 9 ? 'książkę' : 'nie wiem')
+
+    await wrapper.find('.drill-summary button.drill-retry').trigger('click')
+    await flushPromises()
+    expect(wrapper.find('.drill-summary').exists()).toBe(false)
+    expect(wrapper.findAll('label').map((l) => l.text())).toEqual(labels)
+    expect(wrapper.findAll('.quiz-feedback')).toHaveLength(0)
+    expect(wrapper.find('.drill-progress').text()).toBe('Отвечено: 0 из 10')
+  })
+
+  it('offers no repeat after a perfect round', async () => {
+    const wrapper = await mountSuspended(Drill, { props: { id: 'noun-acc-sg' } })
+    await wrapper.find('button').trigger('click')
+    await flushPromises()
+    for (let i = 0; i < 10; i++) await answer(wrapper, i, 'książkę')
+    expect(wrapper.find('.drill-summary').text()).toContain('10 из 10')
+    expect(wrapper.find('button.drill-retry').exists()).toBe(false)
   })
 
   it('says so when the file cannot be loaded', async () => {
