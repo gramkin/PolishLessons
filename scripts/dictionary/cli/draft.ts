@@ -1,9 +1,11 @@
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { parse as parseYaml } from 'yaml'
+import type { Aspect } from '../../../shared/dictionary'
 import type { RankedLemma } from '../lib/rank'
 import { stableJson } from '../lib/build'
 import { buildDraft, renderBatchReport } from '../lib/draft'
-import { DATA, SOURCES } from '../lib/paths'
+import { CONTENT, DATA, SOURCES } from '../lib/paths'
 import { readAllRegistries } from '../lib/registry'
 import { readPolimorf } from '../lib/polimorf'
 import { buildTokenIndex, readTatoeba } from '../lib/tatoeba'
@@ -49,8 +51,22 @@ const tokenIndex = buildTokenIndex(sentences)
 
 mkdirSync(DATA.drafts, { recursive: true })
 mkdirSync(DATA.batches, { recursive: true })
+// A card's `aspect:` stands in when Wiktionary does not tag the verb (see buildDraft).
+function cardAspect(id: string) {
+  const path = join(CONTENT.cards, `${id}.yml`)
+  if (!existsSync(path)) return null
+  return (parseYaml(readFileSync(path, 'utf8')) as { aspect?: Aspect }).aspect ?? null
+}
+
 const drafts = selected.map((entry) => {
-  const draft = buildDraft(entry, rows, wiki.get(entry.lemma) ?? [], sentences, tokenIndex)
+  const draft = buildDraft(
+    entry,
+    rows,
+    wiki.get(entry.lemma) ?? [],
+    sentences,
+    tokenIndex,
+    cardAspect(entry.id),
+  )
   writeFileSync(join(DATA.drafts, `${entry.id}.json`), stableJson(draft))
   return draft
 })

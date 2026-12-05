@@ -1,6 +1,11 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { buildDraft, draftFlags, renderBatchReport } from '../../scripts/dictionary/lib/draft'
+import {
+  aspectFromTags,
+  buildDraft,
+  draftFlags,
+  renderBatchReport,
+} from '../../scripts/dictionary/lib/draft'
 import { parsePolimorfText } from '../../scripts/dictionary/lib/polimorf'
 import { buildTokenIndex, readTatoeba } from '../../scripts/dictionary/lib/tatoeba'
 import { readWiktionary } from '../../scripts/dictionary/lib/wiktionary'
@@ -55,6 +60,27 @@ describe('buildDraft', () => {
     const miec = buildDraft(miecEntry, rows, wiki.get('mieć') ?? [], sentences, tokenIndex)
     expect(miec.aspect).toBe('imperf')
     expect(miec.allForms).toContain('miałem')
+  })
+
+  it('falls back to the card, then to PoliMorf, when Wiktionary has no aspect', () => {
+    const fromPolimorf = buildDraft(miecEntry, rows, [], sentences, tokenIndex)
+    expect(fromPolimorf.aspect).toBe('imperf')
+    const future = fromPolimorf.tables.find((t) => t.title === 'Будущее время')
+    expect(future?.rows[0]?.cells[0]).toContain('będę mieć')
+
+    const fromCard = buildDraft(miecEntry, rows, [], sentences, tokenIndex, 'perf')
+    expect(fromCard.aspect).toBe('perf')
+    expect(fromCard.allForms).toEqual(fromPolimorf.allForms)
+  })
+})
+
+describe('aspectFromTags', () => {
+  it("reads the aspect off a verb's infinitive tag", () => {
+    const row = (lemma: string, tag: string) => ({ form: lemma, lemma, tag })
+    expect(aspectFromTags([row('cenić', 'inf:imperf')], 'cenić')).toBe('imperf')
+    expect(aspectFromTags([row('ominąć', 'inf:perf')], 'ominąć')).toBe('perf')
+    expect(aspectFromTags([row('aresztować', 'inf:imperf.perf')], 'aresztować')).toBe('biaspectual')
+    expect(aspectFromTags([row('cenić', 'inf:imperf')], 'mieć')).toBeNull()
   })
 })
 

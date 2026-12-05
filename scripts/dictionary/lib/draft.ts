@@ -47,16 +47,35 @@ export function affirmativeForms(allForms: string[]): string[] {
   )
 }
 
+/** A verb's aspect from PoliMorf's infinitive tag: inf:imperf, inf:perf or inf:imperf.perf. */
+export function aspectFromTags(rows: MorphRow[], lemma: string): Aspect | null {
+  const tags = rows.filter((r) => r.lemma === lemma && r.tag.startsWith('inf:')).map((r) => r.tag)
+  const imperf = tags.some((t) => t.split(':')[1]!.split('.').includes('imperf'))
+  const perf = tags.some((t) => t.split(':')[1]!.split('.').includes('perf'))
+  if (imperf && perf) return 'biaspectual'
+  if (imperf) return 'imperf'
+  if (perf) return 'perf'
+  return null
+}
+
 export function buildDraft(
   entry: RankedLemma,
   rows: MorphRow[],
   wikiEntries: WikiEntry[],
   sentences: TatoebaSentence[],
   tokenIndex: Map<string, number[]>,
+  /** The card's own `aspect:`, used when Wiktionary has no aspect tag for the verb. */
+  cardAspect: Aspect | null = null,
 ): Draft {
   const selected = wikiEntries.length > 0 ? selectEntries(wikiEntries, entry.pos) : []
   const merged = mergeEntries(selected)
-  const aspect = entry.pos === 'verb' ? aspectOf(selected) : null
+  // Without an aspect the paradigm has no compound future and titles a perfective's future
+  // «Настоящее время», so a verb Wiktionary leaves untagged takes the aspect from its card,
+  // and failing that from PoliMorf.
+  const aspect =
+    entry.pos === 'verb'
+      ? (aspectOf(selected) ?? cardAspect ?? aspectFromTags(rows, entry.lemma))
+      : null
   const paradigm = buildParadigm(entry.pos, entry.lemma, rows, merged.forms, aspect)
   return {
     id: entry.id,
