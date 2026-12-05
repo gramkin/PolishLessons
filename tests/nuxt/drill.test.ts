@@ -81,6 +81,21 @@ describe('Drill', () => {
     expect(wrapper.find('.drill-progress').text()).toBe('Отвечено: 0 из 10')
   })
 
+  it('offers to repeat the same sentences midway, once one answer is wrong', async () => {
+    const wrapper = await mountSuspended(Drill, { props: { id: 'noun-acc-sg' } })
+    await wrapper.find('button').trigger('click')
+    await flushPromises()
+    const labels = wrapper.findAll('label').map((l) => l.text())
+    await answer(wrapper, 0, 'książkę')
+    expect(wrapper.find('.drill-toolbar button.drill-retry').exists()).toBe(false)
+    await answer(wrapper, 1, 'nie wiem')
+
+    await wrapper.find('.drill-toolbar button.drill-retry').trigger('click')
+    await flushPromises()
+    expect(wrapper.findAll('label').map((l) => l.text())).toEqual(labels)
+    expect(wrapper.find('.drill-progress').text()).toBe('Отвечено: 0 из 10')
+  })
+
   it('offers no repeat after a perfect round', async () => {
     const wrapper = await mountSuspended(Drill, { props: { id: 'noun-acc-sg' } })
     await wrapper.find('button').trigger('click')

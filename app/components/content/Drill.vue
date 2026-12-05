@@ -103,6 +103,14 @@ const score = computed(() => scoreQuiz(verdicts.value.filter((v): v is Verdict =
     </div>
     <div v-if="session.length > 0 && !done" class="drill-toolbar">
       <span class="drill-progress">Отвечено: {{ answered }} из {{ session.length }}</span>
+      <button
+        v-if="verdicts.includes('wrong')"
+        type="button"
+        class="drill-retry"
+        @click="retry"
+      >
+        Повторить эти {{ session.length }}
+      </button>
       <!-- Restart at any point, not only after the last answer: a round can be abandoned. -->
       <button type="button" @click="start(mode)">Новые {{ SESSION }} предложений</button>
       <button type="button" @click="start(mode === 'listen' ? 'fill' : 'listen')">

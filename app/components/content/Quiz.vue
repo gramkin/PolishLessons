@@ -31,6 +31,8 @@ watch(
 )
 
 const done = computed(() => verdicts.value.length > 0 && verdicts.value.every((v) => v !== null))
+// A wrong answer need not wait for the last question: the reader may start over at once.
+const hasMistake = computed(() => verdicts.value.includes('wrong'))
 const score = computed(() => scoreQuiz(verdicts.value.filter((v): v is Verdict => v !== null)))
 // An exam tags its questions by skill; the summary then gives a result for each.
 const skills = computed(() => scoreBySkill(list.value, verdicts.value))
@@ -82,6 +84,10 @@ function onAnswered(index: number, verdict: Verdict) {
         <QuizMatch v-else :question="question" @answered="onAnswered(i, $event)" />
       </li>
     </ol>
+    <div v-if="hasMistake && !done" class="quiz-restart">
+      <span>Есть ошибка — можно начать заново.</span>
+      <button type="button" @click="attempt++">Пройти ещё раз</button>
+    </div>
     <div v-if="done" class="quiz-summary" role="status">
       <strong>{{ score.correct }} из {{ score.total }}</strong>
       <span v-if="final && score.passed"> — урок пройден!</span>
@@ -126,6 +132,17 @@ function onAnswered(index: number, verdict: Verdict) {
   align-items: center;
   gap: 0.5rem;
 }
+.quiz-restart {
+  margin-top: 1.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--muted);
+}
+.quiz-restart button,
 .quiz-summary button {
   font: inherit;
   margin-left: auto;

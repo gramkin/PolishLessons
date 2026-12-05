@@ -87,6 +87,19 @@ describe('Quiz', () => {
     })
   })
 
+  it('offers a restart as soon as one answer is wrong, before the quiz ends', async () => {
+    const wrapper = await mountSuspended(Quiz, { props: { questions }, route })
+    await wrapper.findAll('.quiz-choice input[type="radio"]')[1]!.setValue(true)
+    expect(wrapper.find('.quiz-restart').exists()).toBe(false)
+
+    await wrapper.find('.quiz-text input').setValue('breg')
+    await wrapper.find('form.quiz-text').trigger('submit')
+    expect(wrapper.find('.quiz-summary').exists()).toBe(false)
+    await wrapper.find('.quiz-restart button').trigger('click')
+    expect(wrapper.findAll('.quiz-feedback')).toHaveLength(0)
+    expect(wrapper.find('.quiz-restart').exists()).toBe(false)
+  })
+
   it('does not record scores for non-final quizzes', async () => {
     const wrapper = await mountSuspended(Quiz, { props: { questions }, route })
     await answerAll(wrapper, 1)
