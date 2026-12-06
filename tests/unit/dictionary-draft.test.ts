@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import {
   aspectFromTags,
+  borrowedRows,
   buildDraft,
   draftFlags,
   renderBatchReport,
@@ -81,6 +82,51 @@ describe('aspectFromTags', () => {
     expect(aspectFromTags([row('ominąć', 'inf:perf')], 'ominąć')).toBe('perf')
     expect(aspectFromTags([row('aresztować', 'inf:imperf.perf')], 'aresztować')).toBe('biaspectual')
     expect(aspectFromTags([row('cenić', 'inf:imperf')], 'mieć')).toBeNull()
+  })
+})
+
+describe('borrowedRows', () => {
+  const row = (form: string, lemma: string, tag: string) => ({ form, lemma, tag })
+  const zepsuc = [
+    row('zepsuty', 'zepsuć', 'ppas:sg:nom.voc:m1.m2.m3:perf:aff'),
+    row('zepsutą', 'zepsuć', 'ppas:sg:acc.inst:f:perf:aff'),
+    row('niezepsuty', 'zepsuć', 'ppas:sg:nom.voc:m1.m2.m3:perf:neg'),
+    row('zepsuł', 'zepsuć', 'praet:sg:m1.m2.m3:perf'),
+  ]
+
+  it("re-tags a verb's participle as the adjective PoliMorf files under the verb", () => {
+    expect(borrowedRows(zepsuc, 'zepsuty', 'adj')).toEqual([
+      row('zepsuty', 'zepsuty', 'adj:sg:nom.voc:m1.m2.m3:pos'),
+      row('zepsutą', 'zepsuty', 'adj:sg:acc.inst:f:pos'),
+    ])
+  })
+
+  it("re-tags a verb's gerund as the noun", () => {
+    const pakowac = [
+      row('pakowanie', 'pakować', 'ger:sg:nom.acc:n2:imperf:aff'),
+      row('pakowania', 'pakować', 'ger:sg:gen:n2:imperf:aff'),
+    ]
+    expect(borrowedRows(pakowac, 'pakowanie', 'noun')).toEqual([
+      row('pakowanie', 'pakowanie', 'subst:sg:nom.acc:n2'),
+      row('pakowania', 'pakowanie', 'subst:sg:gen:n2'),
+    ])
+  })
+
+  it('borrows nothing when PoliMorf has the lemma itself', () => {
+    const own = [...zepsuc, row('zepsuty', 'zepsuty', 'adj:sg:nom.voc:m1.m2.m3:pos')]
+    expect(borrowedRows(own, 'zepsuty', 'adj')).toEqual([])
+    expect(borrowedRows(zepsuc, 'zepsuty', 'verb')).toEqual([])
+  })
+
+  it('gives the draft a full table', () => {
+    const draft = buildDraft(
+      { ...domEntry, id: 'zepsuty', lemma: 'zepsuty', pos: 'adj' },
+      zepsuc,
+      [],
+      [],
+      new Map(),
+    )
+    expect(draft.allForms).toEqual(['zepsutą', 'zepsuty'])
   })
 })
 

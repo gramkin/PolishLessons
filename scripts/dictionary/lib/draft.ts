@@ -1,6 +1,7 @@
 import type { Aspect, CardPos, FormsTable } from '../../../shared/dictionary'
 import { buildParadigm } from './paradigm'
-import type { MorphRow } from './polimorf'
+import { tagHead, type MorphRow } from './polimorf'
+import { posOfHead } from './pos'
 import type { RankedLemma } from './rank'
 import { candidatesForForm, pickCandidates, type TatoebaSentence } from './tatoeba'
 import {
@@ -47,6 +48,36 @@ export function affirmativeForms(allForms: string[]): string[] {
   )
 }
 
+// Heads whose rows can stand in for an adjective or noun lemma PoliMorf lacks.
+const BORROWED_HEADS: Partial<Record<CardPos, string[]>> = { adj: ['ppas', 'pact'], noun: ['ger'] }
+
+/**
+ * PoliMorf files some adjectives (zepsuty, wiodący) and nouns (pakowanie) only as a verb's
+ * participle or verbal noun, so the lemma has no rows of its own. Re-tag that verb's affirmative
+ * participle or gerund rows as the card's adj or subst rows; empty when the lemma has its own.
+ */
+export function borrowedRows(rows: MorphRow[], lemma: string, pos: CardPos): MorphRow[] {
+  const heads = BORROWED_HEADS[pos]
+  if (!heads) return []
+  if (rows.some((r) => r.lemma === lemma && posOfHead(tagHead(r.tag)) === pos)) return []
+  const source = rows.find((r) => {
+    const [head, num, cases] = r.tag.split(':')
+    return (
+      r.form === lemma && heads.includes(head!) && num === 'sg' && cases!.split('.').includes('nom')
+    )
+  })
+  if (!source) return []
+  const head = tagHead(source.tag)
+  return rows
+    .filter((r) => r.lemma === source.lemma && tagHead(r.tag) === head && r.tag.endsWith(':aff'))
+    .map((r) => {
+      const [, num, cases, gender] = r.tag.split(':')
+      const tag =
+        pos === 'adj' ? `adj:${num}:${cases}:${gender}:pos` : `subst:${num}:${cases}:${gender}`
+      return { form: r.form, lemma, tag }
+    })
+}
+
 /** A verb's aspect from PoliMorf's infinitive tag: inf:imperf, inf:perf or inf:imperf.perf. */
 export function aspectFromTags(rows: MorphRow[], lemma: string): Aspect | null {
   const tags = rows.filter((r) => r.lemma === lemma && r.tag.startsWith('inf:')).map((r) => r.tag)
@@ -76,7 +107,8 @@ export function buildDraft(
     entry.pos === 'verb'
       ? (aspectOf(selected) ?? cardAspect ?? aspectFromTags(rows, entry.lemma))
       : null
-  const paradigm = buildParadigm(entry.pos, entry.lemma, rows, merged.forms, aspect)
+  const own = [...rows, ...borrowedRows(rows, entry.lemma, entry.pos)]
+  const paradigm = buildParadigm(entry.pos, entry.lemma, own, merged.forms, aspect)
   return {
     id: entry.id,
     lemma: entry.lemma,

@@ -7,7 +7,8 @@ import { stableJson } from '../lib/build'
 import { buildDraft, renderBatchReport } from '../lib/draft'
 import { CONTENT, DATA, SOURCES } from '../lib/paths'
 import { readAllRegistries } from '../lib/registry'
-import { readPolimorf } from '../lib/polimorf'
+import { readPolimorf, tagHead } from '../lib/polimorf'
+import { posOfHead } from '../lib/pos'
 import { buildTokenIndex, readTatoeba } from '../lib/tatoeba'
 import { readWiktionary } from '../lib/wiktionary'
 
@@ -41,6 +42,24 @@ if (ids) {
 const lemmas = new Set(selected.map((r) => r.lemma))
 console.log(`… ${label}: ${selected.length} lemmas`)
 const rows = await readPolimorf(SOURCES.polimorf, (row) => lemmas.has(row.lemma))
+// An adjective or noun PoliMorf files only under a verb (zepsuty, pakowanie) borrows that
+// verb's participle or gerund rows (borrowedRows), so read the verb in two more passes.
+const orphans = new Set(
+  selected
+    .filter((e) => e.pos === 'adj' || e.pos === 'noun')
+    .filter((e) => !rows.some((r) => r.lemma === e.lemma && posOfHead(tagHead(r.tag)) === e.pos))
+    .map((e) => e.lemma),
+)
+if (orphans.size > 0) {
+  const heads = new Set(['ppas', 'pact', 'ger'])
+  const sources = await readPolimorf(
+    SOURCES.polimorf,
+    (row) => orphans.has(row.form) && heads.has(tagHead(row.tag)),
+  )
+  const verbs = new Set(sources.map((r) => r.lemma))
+  if (verbs.size > 0)
+    rows.push(...(await readPolimorf(SOURCES.polimorf, (row) => verbs.has(row.lemma))))
+}
 const wiki = await readWiktionary(SOURCES.wiktionary, lemmas)
 const sentences = await readTatoeba({
   pol: SOURCES.tatoebaPol,
