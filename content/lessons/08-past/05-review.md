@@ -59,7 +59,7 @@ rows:
 ---
 questions:
   - type: input
-    q: "Женщина говорит: Wczoraj ___ w kinie. (być)"
+    q: "Женщина говорит о себе: Wczoraj ___ w kinie. (być)"
     answer: byłam
     explain: "Женщина о себе: była + m = byłam, «я была». Byłem скажет мужчина."
   - type: choice
@@ -170,7 +170,7 @@ questions:
 final: true
 questions:
   - type: input
-    q: "Мужчина говорит: Wczoraj ___ dużo pracy. (mieć)"
+    q: "Мужчина говорит о себе: Wczoraj ___ dużo pracy. (mieć)"
     answer: miałem
     explain: "Мужчина о себе: miał + em = miałem. У глаголов на -eć перед -ł- стоит a."
   - type: choice
@@ -184,7 +184,7 @@ questions:
     answer: 0
     explain: "Лицо уже показывает mieszkałam («я жила»), так что kiedyś — наречие «когда-то», а -ś в нём часть слова."
   - type: input
-    q: "Мужчина говорит: Wczoraj ___ taksówkę. (wziąć)"
+    q: "Мужчина говорит о себе: Wczoraj ___ taksówkę. (wziąć)"
     answer: wziąłem
     explain: "Мужской род единственного числа — ą: wziął + em = wziąłem. Женщина скажет wzięłam."
   - type: translate

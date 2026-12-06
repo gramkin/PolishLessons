@@ -46,9 +46,9 @@ rows:
 ---
 questions:
   - type: input
-    q: "Женщина говорит: ___ do pracy. (iść)"
+    q: "Женщина говорит о себе: ___ do pracy. (iść)"
     answer: Szłam
-    explain: "szła + m = szłam, как «я шла»."
+    explain: "Женщина о себе: szła + m = szłam, «я шла». Szła — это «она шла»."
   - type: choice
     q: "Oni ___ do szkoły. (iść)"
     options: [szli, szły, szedli]
@@ -82,7 +82,7 @@ questions:
     answer: 1
     explain: "ó только в форме «он» (mógł). У женского рода o: mogła."
   - type: input
-    q: "Мужчина говорит: Nie ___ przyjść. (móc)"
+    q: "Мужчина говорит о себе: Nie ___ przyjść. (móc)"
     answer: mogłem
     explain: "В первом лице снова o: mogłem, хотя «он» — mógł."
   - type: choice
@@ -152,7 +152,7 @@ questions:
 ---
 questions:
   - type: input
-    q: "Женщина говорит: Nie ___, co powiedzieć. (wiedzieć)"
+    q: "Женщина говорит о себе: Nie ___, co powiedzieć. (wiedzieć)"
     answer: wiedziałam
     explain: "В единственном числе a: wiedziała + m = wiedziałam."
   - type: choice
@@ -206,7 +206,7 @@ questions:
     answer: jadły
     explain: "dzieci — не мужско-личная группа, поэтому -ły, а перед -ły у jeść остаётся a: jadły."
   - type: choice
-    q: "Мужчина говорит: Wczoraj ___ taksówkę. (wziąć)"
+    q: "Мужчина говорит о себе: Wczoraj ___ taksówkę. (wziąć)"
     options: [wziąłem, wzięłem, wziąłam]
     answer: 0
     explain: "Мужской род единственного числа — ą: wziął + em = wziąłem. Wziąłam — такой формы нет, женщина скажет wzięłam."
@@ -256,7 +256,7 @@ questions:
     answer: 1
     explain: "ó только в форме «он»: mógł. Формы mogł нет, а mogli — это «они»."
   - type: input
-    q: "Мужчина говорит: ___ do domu. (iść)"
+    q: "Мужчина говорит о себе: ___ do domu. (iść)"
     answer: Szedłem
     explain: "Основа iść заменяется целиком: szedł + em = szedłem, как «шёл»."
   - type: input

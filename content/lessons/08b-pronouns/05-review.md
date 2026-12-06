@@ -191,7 +191,7 @@ questions:
     answer: ["Zadzwonię do ciebie wieczorem.", "Wieczorem zadzwonię do ciebie.", "Wieczorem do ciebie zadzwonię."]
     explain: "zadzwonić — совершенный вид, поэтому zadzwonię — будущее, «позвоню». Звонят по-польски do + родительный: do ciebie. См. урок 10.2."
   - type: input
-    q: "Мужчина говорит: Nie ___ przyjść. (móc)"
+    q: "Мужчина говорит о себе: Nie ___ przyjść. (móc)"
     answer: mogłem
     explain: "ó только в форме «он» (mógł); у «я» — o: mogłem. См. урок 9.4."
   - type: listen

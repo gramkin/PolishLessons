@@ -96,7 +96,7 @@ rows:
 ---
 questions:
   - type: input
-    q: "Мужчина говорит: ___ książkę. (czytać)"
+    q: "Мужчина говорит о себе: ___ książkę. (czytać)"
     answer: Czytałem
     explain: "К форме czytał добавляется -em: czytałem — «я читал». Местоимение ja не нужно."
   - type: input
@@ -179,7 +179,7 @@ questions:
     answer: spało
     explain: "dziecko — среднего рода: spa-ć → spało, как «спало»."
   - type: choice
-    q: "Женщина говорит: ___ dużo pracy."
+    q: "Женщина говорит о себе: ___ dużo pracy."
     options: [Miałem, Miałam, Miała]
     answer: 1
     explain: "Женщина о себе: miała + m = miałam. Miałem скажет мужчина, а miała — «она имела»."
@@ -224,11 +224,11 @@ questions:
 final: true
 questions:
   - type: input
-    q: "Мужчина говорит: ___ w domu. (być)"
+    q: "Мужчина говорит о себе: ___ w domu. (być)"
     answer: Byłem
     explain: "Мужчина о себе: był + em = byłem."
   - type: input
-    q: "Женщина говорит: ___ w domu. (być)"
+    q: "Женщина говорит о себе: ___ w domu. (być)"
     answer: Byłam
     explain: "Женщина о себе: była + m = byłam."
   - type: choice
