@@ -4,6 +4,8 @@ format: 2
 lemma: "pukać"
 rank: 4194
 pos: verb
+aspect: imperf
+aspectPair: zapukac
 pron: { cyr: "пу́каць" }
 senses:
   - id: knock
@@ -38,7 +40,7 @@ collocations:
   - { pl: "pukać się w czoło", ru: "стучать себя по лбу" }
   - { pl: "pukać w niemalowane drewno", ru: "стучать по дереву (чтобы не сглазить)" }
 family:
-  - { pl: "zapukać", ru: "постучать", relation: aspect }
+  - { pl: "zapukać", ru: "постучать", relation: aspect, id: zapukac }
   - { pl: "drzwi", ru: "дверь", relation: root, id: drzwi }
   - { pl: "stukać", ru: "стучать, постукивать", relation: root }
 etymology: "Звукоподражательный корень PUK, передающий короткий стук, как русские «тук», «стук». Однократное — PUKNĄĆ «стукнуть»."
