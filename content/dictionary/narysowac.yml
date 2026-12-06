@@ -4,6 +4,8 @@ format: 2
 lemma: "narysować"
 rank: 4660
 pos: verb
+aspect: perf
+aspectPair: rysowac
 pron: { cyr: "нарысо́ваць" }
 senses:
   - id: draw
@@ -38,7 +40,7 @@ collocations:
   - { pl: "narysować mapę", ru: "нарисовать карту" }
   - { pl: "narysować scenariusz", ru: "обрисовать сценарий" }
 family:
-  - { pl: "rysować", ru: "рисовать", relation: aspect }
+  - { pl: "rysować", ru: "рисовать", relation: aspect, id: rysowac }
   - { pl: "rysunek", ru: "рисунок", relation: root, id: rysunek }
   - { pl: "namalować", ru: "нарисовать красками", relation: root }
 etymology: "Приставка NA- плюс RYSOWAĆ, из немецкого REISSEN «чертить», то же слово, что русское «рисовать». В русский пришло через польский."
