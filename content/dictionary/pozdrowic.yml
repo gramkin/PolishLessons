@@ -4,6 +4,8 @@ format: 2
 lemma: "pozdrowić"
 rank: 2717
 pos: verb
+aspect: perf
+aspectPair: pozdrawiac
 pron: { cyr: "поздро́виць" }
 senses:
   - id: greet
@@ -36,7 +38,7 @@ collocations:
   - { pl: "pozdrów ode mnie", ru: "передай от меня привет" }
   - { pl: "przesłać pozdrowienia", ru: "передать привет" }
 family:
-  - { pl: "pozdrawiać", ru: "приветствовать", relation: aspect }
+  - { pl: "pozdrawiać", ru: "приветствовать", relation: aspect, id: pozdrawiac }
   - { pl: "pozdrowienie", ru: "привет, приветствие", relation: derived }
   - { pl: "zdrowie", ru: "здоровье", relation: root, id: zdrowie }
 etymology: "От ZDROWIE «здоровье», из праславянского *sъdorvъ — того же корня, что русское «здоровье» и «здоровый». Поприветствовать значило пожелать здоровья, и русский сохранил этот исходный смысл в слове «здравствуй». Наше «поздравить» выросло из того же корня, но ушло к поздравлению, и потому польское pozdrowić, оставшееся при приветствии, сбивает с толку."

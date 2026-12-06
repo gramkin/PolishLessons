@@ -1,0 +1,802 @@
+# review
+id: pozdrawiac
+format: 2
+lemma: "pozdrawiać"
+rank: 6247
+pos: verb
+aspect: imperf
+aspectPair: pozdrowic
+pron: { cyr: "поздра́вяць" }
+senses:
+  - id: greet
+    ru: "передавать привет; приветствовать"
+    examples:
+      - pl: "Pozdrawiam serdecznie, Anna."
+        ru: "С сердечным приветом, Анна."
+        source: { kind: authored }
+      - pl: "Mama cię pozdrawia."
+        ru: "Мама передаёт тебе привет."
+        source: { kind: authored }
+      - pl: "Pozdrawiaj ode mnie rodziców!"
+        ru: "Передавай от меня привет родителям!"
+        source: { kind: authored }
+      - pl: "Kibice pozdrawiali piłkarzy brawami."
+        ru: "Болельщики приветствовали футболистов аплодисментами."
+        source: { kind: authored }
+      - pl: "Sąsiad zawsze pozdrawia mnie na schodach."
+        ru: "Сосед всегда здоровается со мной на лестнице."
+        source: { kind: authored }
+notes:
+  - { kind: false-friend, text: "POZDRAWIAĆ — не «поздравлять»! Поздравить с днём рождения — ZŁOŻYĆ ŻYCZENIA, POGRATULOWAĆ. POZDRAWIAĆ — «передавать привет, здороваться». Русский, который пишет POZDRAWIAM Z URODZINAMI, ошибается дважды: нужно WSZYSTKIEGO NAJLEPSZEGO Z OKAZJI URODZIN." }
+  - { kind: usage, text: "POZDRAWIAĆ — «передавать привет, приветствовать». Самое частое употребление — подпись письма: POZDRAWIAM «с приветом», SERDECZNIE POZDRAWIAM «сердечный привет». «Передай привет X» — POZDRÓW X (совершенный вид) или POZDRAWIAJ X OD MNIE. Совершенный вид — POZDROWIĆ." }
+  - { kind: usage, text: "Кого — винительный: POZDRAWIAĆ RODZICÓW, а не «родителям»: русское «передать привет кому» передаётся прямым дополнением. Привет — POZDROWIENIA: POZDROWIENIA Z GDAŃSKA «привет из Гданьска»." }
+  - { kind: pronunciation, text: "Читается «поздра́вяць»: WIA — «вя», ударение на предпоследнем слоге DRA." }
+collocations:
+  - { pl: "serdecznie pozdrawiam", ru: "сердечный привет (в письме)" }
+  - { pl: "pozdrawiać kogoś od kogoś", ru: "передавать кому-то привет от кого-то" }
+  - { pl: "pozdrawiać brawami", ru: "приветствовать аплодисментами" }
+family:
+  - { pl: "pozdrowić", ru: "передать привет, поприветствовать", relation: aspect, id: pozdrowic }
+  - { pl: "pozdrowienia", ru: "привет, приветы", relation: derived }
+  - { pl: "zdrowie", ru: "здоровье", relation: root, id: zdrowie }
+etymology: "От POZDROWIĆ, от ZDRÓW «здоров»: приветствовать — желать здоровья, как русское «здравствуй», «поздравлять». Польское POZDRAWIAĆ — не «поздравлять» (это GRATULOWAĆ, SKŁADAĆ ŻYCZENIA), а «передавать привет»."
+memory: "Pozdrawiać — «передавать привет» (не «поздравлять»!): pozdrawiam, mama cię pozdrawia. Поздравлять — gratulować."
+idioms:
+  - { pl: "pozdrowienia z wakacji", ru: "привет с отдыха" }
+formExamples:
+  - form: "pozdrawia"
+    pl: "Mama cię pozdrawia."
+    ru: "Мама передаёт тебе привет."
+    source: { kind: authored }
+  - form: "pozdrawia"
+    pl: "Sąsiad zawsze pozdrawia mnie na schodach."
+    ru: "Сосед всегда здоровается со мной на лестнице."
+    source: { kind: authored }
+  - form: "pozdrawia"
+    pl: "Cała rodzina pozdrawia was z Zakopanego."
+    ru: "Вся семья передаёт вам привет из Закопане."
+    source: { kind: authored }
+  - form: "pozdrawiacie"
+    pl: "Pozdrawiacie wszystkich znajomych na ulicy?"
+    ru: "Вы здороваетесь со всеми знакомыми на улице?"
+    source: { kind: authored }
+  - form: "pozdrawiacie"
+    pl: "Pozdrawiacie babcię w każdym liście?"
+    ru: "Вы передаёте привет бабушке в каждом письме?"
+    source: { kind: authored }
+  - form: "pozdrawiacie"
+    pl: "Dlaczego nie pozdrawiacie sąsiadów?"
+    ru: "Почему вы не здороваетесь с соседями?"
+    source: { kind: authored }
+  - form: "pozdrawiać"
+    pl: "Nie zapomnij pozdrawiać cioci."
+    ru: "Не забудь передать привет тёте."
+    source: { kind: authored }
+  - form: "pozdrawiać"
+    pl: "Nie musisz mnie pozdrawiać w każdym mailu."
+    ru: "Не обязательно передавать мне привет в каждом письме."
+    source: { kind: authored }
+  - form: "pozdrawiać"
+    pl: "Lubię pozdrawiać ludzi na szlaku."
+    ru: "Я люблю здороваться с людьми на тропе."
+    source: { kind: authored }
+  - form: "pozdrawiaj"
+    pl: "Pozdrawiaj ode mnie rodziców!"
+    ru: "Передавай от меня привет родителям!"
+    source: { kind: authored }
+  - form: "pozdrawiaj"
+    pl: "Pozdrawiaj Kasię!"
+    ru: "Передавай привет Касе!"
+    source: { kind: authored }
+  - form: "pozdrawiaj"
+    pl: "Pozdrawiaj wszystkich w domu."
+    ru: "Передавай всем дома привет."
+    source: { kind: authored }
+  - form: "pozdrawiają"
+    pl: "Dzieci pozdrawiają cię z obozu."
+    ru: "Дети передают тебе привет из лагеря."
+    source: { kind: authored }
+  - form: "pozdrawiają"
+    pl: "Na szlaku turyści pozdrawiają się nawzajem."
+    ru: "На тропе туристы здороваются друг с другом."
+    source: { kind: authored }
+  - form: "pozdrawiają"
+    pl: "Koledzy z pracy pozdrawiają."
+    ru: "Коллеги по работе передают привет."
+    source: { kind: authored }
+  - form: "pozdrawiając"
+    pl: "Pozdrawiając wszystkich, wszedł na scenę."
+    ru: "Приветствуя всех, он вышел на сцену."
+    source: { kind: authored }
+  - form: "pozdrawiając"
+    pl: "Kończę list, pozdrawiając serdecznie."
+    ru: "Заканчиваю письмо с сердечным приветом."
+    source: { kind: authored }
+  - form: "pozdrawiając"
+    pl: "Przeszła obok, pozdrawiając nas skinieniem głowy."
+    ru: "Она прошла мимо, кивнув нам в знак приветствия."
+    source: { kind: authored }
+  - form: "pozdrawiająca"
+    pl: "Pozdrawiająca tłum królowa stała na balkonie."
+    ru: "Королева, приветствующая толпу, стояла на балконе."
+    source: { kind: authored }
+  - form: "pozdrawiająca"
+    pl: "Na zdjęciu jest pozdrawiająca nas babcia."
+    ru: "На фото бабушка, которая машет нам."
+    source: { kind: authored }
+  - form: "pozdrawiająca"
+    pl: "Pozdrawiająca kibiców drużyna obiegła boisko."
+    ru: "Команда, приветствуя болельщиков, обежала поле."
+    source: { kind: authored }
+  - form: "pozdrawiającą"
+    pl: "Zobaczyłem pozdrawiającą mnie sąsiadkę."
+    ru: "Я увидел соседку, которая со мной поздоровалась."
+    source: { kind: authored }
+  - form: "pozdrawiającą"
+    pl: "Sfotografował pozdrawiającą tłum gwiazdę."
+    ru: "Он сфотографировал звезду, приветствующую толпу."
+    source: { kind: authored }
+  - form: "pozdrawiającą"
+    pl: "Odpowiedziałem na pozdrawiającą mnie wiadomość."
+    ru: "Я ответил на сообщение с приветом."
+    source: { kind: authored }
+  - form: "pozdrawiające"
+    pl: "Dostałem pozdrawiające SMS-y od całej rodziny."
+    ru: "Я получил приветственные эсэмэски от всей семьи."
+    source: { kind: authored }
+  - form: "pozdrawiające"
+    pl: "Pozdrawiające nas dzieci machały z okna."
+    ru: "Дети, приветствуя нас, махали из окна."
+    source: { kind: authored }
+  - form: "pozdrawiające"
+    pl: "Pozdrawiające gesty kibiców były serdeczne."
+    ru: "Приветственные жесты болельщиков были сердечными."
+    source: { kind: authored }
+  - form: "pozdrawiającego"
+    pl: "Nie znam pozdrawiającego mnie mężczyzny."
+    ru: "Я не знаю мужчину, который со мной поздоровался."
+    source: { kind: authored }
+  - form: "pozdrawiającego"
+    pl: "Zdjęcie pozdrawiającego papieża obiegło świat."
+    ru: "Фото приветствующего папы облетело мир."
+    source: { kind: authored }
+  - form: "pozdrawiającego"
+    pl: "Treść pozdrawiającego listu była krótka."
+    ru: "Текст приветственного письма был коротким."
+    source: { kind: authored }
+  - form: "pozdrawiającej"
+    pl: "Pomachał pozdrawiającej go dziewczynie."
+    ru: "Он помахал девушке, которая его приветствовала."
+    source: { kind: authored }
+  - form: "pozdrawiającej"
+    pl: "Z pozdrawiającej nas grupy wyszedł przewodnik."
+    ru: "Из приветствовавшей нас группы вышел экскурсовод."
+    source: { kind: authored }
+  - form: "pozdrawiającej"
+    pl: "Uśmiechnął się do pozdrawiającej go sąsiadki."
+    ru: "Он улыбнулся соседке, которая с ним поздоровалась."
+    source: { kind: authored }
+  - form: "pozdrawiającemu"
+    pl: "Odpowiedział pozdrawiającemu go kibicowi."
+    ru: "Он ответил болельщику, который его приветствовал."
+    source: { kind: authored }
+  - form: "pozdrawiającemu"
+    pl: "Pomachał pozdrawiającemu dziecku."
+    ru: "Он помахал приветствующему ребёнку."
+    source: { kind: authored }
+  - form: "pozdrawiającemu"
+    pl: "Kłaniał się każdemu pozdrawiającemu sąsiadowi."
+    ru: "Он кланялся каждому соседу, который с ним здоровался."
+    source: { kind: authored }
+  - form: "pozdrawiający"
+    pl: "Pozdrawiający tłum stał wzdłuż drogi."
+    ru: "Приветствующая толпа стояла вдоль дороги."
+    source: { kind: authored }
+  - form: "pozdrawiający"
+    pl: "Prezydent, pozdrawiający gości, wszedł do sali."
+    ru: "Президент, приветствуя гостей, вошёл в зал."
+    source: { kind: authored }
+  - form: "pozdrawiający"
+    pl: "Na kartce był pozdrawiający napis."
+    ru: "На открытке была приветственная надпись."
+    source: { kind: authored }
+  - form: "pozdrawiających"
+    pl: "Wśród pozdrawiających byli też uczniowie."
+    ru: "Среди приветствующих были и ученики."
+    source: { kind: authored }
+  - form: "pozdrawiających"
+    pl: "Tłum pozdrawiających kibiców czekał na lotnisku."
+    ru: "Толпа приветствующих болельщиков ждала в аэропорту."
+    source: { kind: authored }
+  - form: "pozdrawiających"
+    pl: "Dostała wiele pozdrawiających wiadomości."
+    ru: "Она получила много приветственных сообщений."
+    source: { kind: authored }
+  - form: "pozdrawiającym"
+    pl: "Odpowiedziała pozdrawiającym ją fanom."
+    ru: "Она ответила приветствовавшим её фанатам."
+    source: { kind: authored }
+  - form: "pozdrawiającym"
+    pl: "Pomachał wszystkim pozdrawiającym."
+    ru: "Он помахал всем приветствующим."
+    source: { kind: authored }
+  - form: "pozdrawiającym"
+    pl: "Mówiono o pozdrawiającym tłumie."
+    ru: "Говорили о приветствующей толпе."
+    source: { kind: authored }
+  - form: "pozdrawiającymi"
+    pl: "Szedł między pozdrawiającymi go ludźmi."
+    ru: "Он шёл среди приветствующих его людей."
+    source: { kind: authored }
+  - form: "pozdrawiającymi"
+    pl: "Zatrzymał się przed pozdrawiającymi dziećmi."
+    ru: "Он остановился перед приветствующими детьми."
+    source: { kind: authored }
+  - form: "pozdrawiającymi"
+    pl: "Autobus przejechał między pozdrawiającymi kibicami."
+    ru: "Автобус проехал между приветствующими болельщиками."
+    source: { kind: authored }
+  - form: "pozdrawiajcie"
+    pl: "Pozdrawiajcie ode mnie dziadków!"
+    ru: "Передавайте от меня привет дедушке и бабушке!"
+    source: { kind: authored }
+  - form: "pozdrawiajcie"
+    pl: "Pozdrawiajcie wszystkich w szkole."
+    ru: "Передавайте привет всем в школе."
+    source: { kind: authored }
+  - form: "pozdrawiajcie"
+    pl: "Pozdrawiajcie gości uśmiechem."
+    ru: "Встречайте гостей улыбкой."
+    source: { kind: authored }
+  - form: "pozdrawiajmy"
+    pl: "Pozdrawiajmy się na korytarzu."
+    ru: "Давайте здороваться в коридоре."
+    source: { kind: authored }
+  - form: "pozdrawiajmy"
+    pl: "Pozdrawiajmy wszystkich turystów na szlaku."
+    ru: "Давайте здороваться со всеми туристами на тропе."
+    source: { kind: authored }
+  - form: "pozdrawiajmy"
+    pl: "Pozdrawiajmy naszych gości brawami!"
+    ru: "Давайте поприветствуем гостей аплодисментами!"
+    source: { kind: authored }
+  - form: "pozdrawiali"
+    pl: "Kibice pozdrawiali piłkarzy brawami."
+    ru: "Болельщики приветствовали футболистов аплодисментами."
+    source: { kind: authored }
+  - form: "pozdrawiali"
+    pl: "Pozdrawiali nas z balkonu."
+    ru: "Они приветствовали нас с балкона."
+    source: { kind: authored }
+  - form: "pozdrawiali"
+    pl: "Studenci zawsze pozdrawiali profesora."
+    ru: "Студенты всегда здоровались с профессором."
+    source: { kind: authored }
+  - form: "pozdrawialiby"
+    pl: "Pozdrawialiby cię, gdyby wiedzieli, że jesteś."
+    ru: "Они бы поздоровались с тобой, если бы знали, что ты здесь."
+    source: { kind: authored }
+  - form: "pozdrawialiby"
+    pl: "Kibice pozdrawialiby drużynę mimo porażki."
+    ru: "Болельщики приветствовали бы команду, несмотря на поражение."
+    source: { kind: authored }
+  - form: "pozdrawialiby"
+    pl: "Sąsiedzi pozdrawialiby nas, gdybyśmy byli milsi."
+    ru: "Соседи здоровались бы с нами, если бы мы были приветливее."
+    source: { kind: authored }
+  - form: "pozdrawialibyście"
+    pl: "Pozdrawialibyście go po tym, co zrobił?"
+    ru: "Вы бы с ним здоровались после того, что он сделал?"
+    source: { kind: authored }
+  - form: "pozdrawialibyście"
+    pl: "Pozdrawialibyście obcych na ulicy?"
+    ru: "Вы бы здоровались с незнакомыми на улице?"
+    source: { kind: authored }
+  - form: "pozdrawialibyście"
+    pl: "Pozdrawialibyście się, gdybyście się znali."
+    ru: "Вы бы здоровались, если бы были знакомы."
+    source: { kind: authored }
+  - form: "pozdrawialibyśmy"
+    pl: "Pozdrawialibyśmy sąsiadów, ale oni się nie odzywają."
+    ru: "Мы бы здоровались с соседями, но они молчат."
+    source: { kind: authored }
+  - form: "pozdrawialibyśmy"
+    pl: "Pozdrawialibyśmy wszystkich, gdybyśmy ich znali."
+    ru: "Мы бы здоровались со всеми, если бы знали их."
+    source: { kind: authored }
+  - form: "pozdrawialibyśmy"
+    pl: "Pozdrawialibyśmy cię częściej, gdybyś pisał."
+    ru: "Мы бы чаще передавали тебе привет, если бы ты писал."
+    source: { kind: authored }
+  - form: "pozdrawialiście"
+    pl: "Pozdrawialiście go wczoraj?"
+    ru: "Вы с ним вчера здоровались?"
+    source: { kind: authored }
+  - form: "pozdrawialiście"
+    pl: "Pozdrawialiście się w szkole?"
+    ru: "Вы здоровались в школе?"
+    source: { kind: authored }
+  - form: "pozdrawialiście"
+    pl: "Pozdrawialiście babcię w kartkach?"
+    ru: "Вы передавали бабушке привет в открытках?"
+    source: { kind: authored }
+  - form: "pozdrawialiśmy"
+    pl: "Pozdrawialiśmy turystów na szlaku."
+    ru: "Мы здоровались с туристами на тропе."
+    source: { kind: authored }
+  - form: "pozdrawialiśmy"
+    pl: "Pozdrawialiśmy się codziennie przez lata."
+    ru: "Мы годами каждый день здоровались."
+    source: { kind: authored }
+  - form: "pozdrawialiśmy"
+    pl: "Pozdrawialiśmy zwycięzców oklaskami."
+    ru: "Мы приветствовали победителей аплодисментами."
+    source: { kind: authored }
+  - form: "pozdrawiał"
+    pl: "Zawsze pozdrawiał mnie uśmiechem."
+    ru: "Он всегда приветствовал меня улыбкой."
+    source: { kind: authored }
+  - form: "pozdrawiał"
+    pl: "Papież pozdrawiał wiernych z okna."
+    ru: "Папа приветствовал верующих из окна."
+    source: { kind: authored }
+  - form: "pozdrawiał"
+    pl: "Pozdrawiał wszystkich na ulicy."
+    ru: "Он здоровался со всеми на улице."
+    source: { kind: authored }
+  - form: "pozdrawiała"
+    pl: "Babcia pozdrawiała nas w każdym liście."
+    ru: "Бабушка передавала нам привет в каждом письме."
+    source: { kind: authored }
+  - form: "pozdrawiała"
+    pl: "Pozdrawiała sąsiadów skinieniem głowy."
+    ru: "Она здоровалась с соседями кивком."
+    source: { kind: authored }
+  - form: "pozdrawiała"
+    pl: "Królowa pozdrawiała tłum."
+    ru: "Королева приветствовала толпу."
+    source: { kind: authored }
+  - form: "pozdrawiałaby"
+    pl: "Pozdrawiałaby cię, gdyby cię lubiła."
+    ru: "Она бы с тобой здоровалась, если бы ты ей нравился."
+    source: { kind: authored }
+  - form: "pozdrawiałaby"
+    pl: "Pozdrawiałaby sąsiadów, ale ich nie zna."
+    ru: "Она бы здоровалась с соседями, но не знает их."
+    source: { kind: authored }
+  - form: "pozdrawiałaby"
+    pl: "Pozdrawiałaby nas, gdyby nas zauważyła."
+    ru: "Она бы поздоровалась с нами, если бы заметила."
+    source: { kind: authored }
+  - form: "pozdrawiałabym"
+    pl: "Pozdrawiałabym go, ale on mnie unika."
+    ru: "Я бы с ним здоровалась, но он меня избегает."
+    source: { kind: authored }
+  - form: "pozdrawiałabym"
+    pl: "Pozdrawiałabym was częściej, gdybym miała czas."
+    ru: "Я бы чаще передавала вам привет, если бы было время."
+    source: { kind: authored }
+  - form: "pozdrawiałabym"
+    pl: "Na twoim miejscu pozdrawiałabym wszystkich."
+    ru: "На твоём месте я бы здоровалась со всеми."
+    source: { kind: authored }
+  - form: "pozdrawiałabyś"
+    pl: "Pozdrawiałabyś go po tej kłótni?"
+    ru: "Ты бы с ним здоровалась после той ссоры?"
+    source: { kind: authored }
+  - form: "pozdrawiałabyś"
+    pl: "Pozdrawiałabyś obcych w windzie?"
+    ru: "Ты бы здоровалась с незнакомыми в лифте?"
+    source: { kind: authored }
+  - form: "pozdrawiałabyś"
+    pl: "Pozdrawiałabyś babcię w liście?"
+    ru: "Ты бы передала бабушке привет в письме?"
+    source: { kind: authored }
+  - form: "pozdrawiałam"
+    pl: "Pozdrawiałam go codziennie."
+    ru: "Я здоровалась с ним каждый день."
+    source: { kind: authored }
+  - form: "pozdrawiałam"
+    pl: "Pozdrawiałam wszystkich w mailach."
+    ru: "Я передавала всем привет в письмах."
+    source: { kind: authored }
+  - form: "pozdrawiałam"
+    pl: "Pozdrawiałam sąsiadów z balkonu."
+    ru: "Я приветствовала соседей с балкона."
+    source: { kind: authored }
+  - form: "pozdrawiałaś"
+    pl: "Pozdrawiałaś go?"
+    ru: "Ты с ним здоровалась?"
+    source: { kind: authored }
+  - form: "pozdrawiałaś"
+    pl: "Pozdrawiałaś nas w każdej kartce."
+    ru: "Ты передавала нам привет в каждой открытке."
+    source: { kind: authored }
+  - form: "pozdrawiałaś"
+    pl: "Kogo tak pozdrawiałaś?"
+    ru: "С кем ты так здоровалась?"
+    source: { kind: authored }
+  - form: "pozdrawiałby"
+    pl: "Pozdrawiałby nas, gdyby nas pamiętał."
+    ru: "Он бы с нами здоровался, если бы помнил нас."
+    source: { kind: authored }
+  - form: "pozdrawiałby"
+    pl: "Pozdrawiałby sąsiadów, ale jest nieśmiały."
+    ru: "Он бы здоровался с соседями, но стеснительный."
+    source: { kind: authored }
+  - form: "pozdrawiałby"
+    pl: "Szef pozdrawiałby pracowników, gdyby był milszy."
+    ru: "Начальник здоровался бы с сотрудниками, будь он приветливее."
+    source: { kind: authored }
+  - form: "pozdrawiałbym"
+    pl: "Pozdrawiałbym ją, ale się obraziła."
+    ru: "Я бы с ней здоровался, но она обиделась."
+    source: { kind: authored }
+  - form: "pozdrawiałbym"
+    pl: "Pozdrawiałbym wszystkich, gdybym ich znał."
+    ru: "Я бы со всеми здоровался, если бы знал их."
+    source: { kind: authored }
+  - form: "pozdrawiałbym"
+    pl: "Na twoim miejscu pozdrawiałbym szefa."
+    ru: "На твоём месте я бы здоровался с начальником."
+    source: { kind: authored }
+  - form: "pozdrawiałbyś"
+    pl: "Pozdrawiałbyś go po tym wszystkim?"
+    ru: "Ты бы с ним здоровался после всего этого?"
+    source: { kind: authored }
+  - form: "pozdrawiałbyś"
+    pl: "Pozdrawiałbyś mnie, gdybyś mnie spotkał?"
+    ru: "Ты бы поздоровался со мной, если бы встретил?"
+    source: { kind: authored }
+  - form: "pozdrawiałbyś"
+    pl: "Pozdrawiałbyś rodziców w listach?"
+    ru: "Ты бы передавал привет родителям в письмах?"
+    source: { kind: authored }
+  - form: "pozdrawiałem"
+    pl: "Pozdrawiałem wszystkich na korytarzu."
+    ru: "Я здоровался со всеми в коридоре."
+    source: { kind: authored }
+  - form: "pozdrawiałem"
+    pl: "Pozdrawiałem go przez lata."
+    ru: "Я годами с ним здоровался."
+    source: { kind: authored }
+  - form: "pozdrawiałem"
+    pl: "Pozdrawiałem kibiców z autobusu."
+    ru: "Я приветствовал болельщиков из автобуса."
+    source: { kind: authored }
+  - form: "pozdrawiałeś"
+    pl: "Pozdrawiałeś go wczoraj?"
+    ru: "Ты с ним вчера здоровался?"
+    source: { kind: authored }
+  - form: "pozdrawiałeś"
+    pl: "Kogo pozdrawiałeś w liście?"
+    ru: "Кому ты передавал привет в письме?"
+    source: { kind: authored }
+  - form: "pozdrawiałeś"
+    pl: "Pozdrawiałeś sąsiadów?"
+    ru: "Ты здоровался с соседями?"
+    source: { kind: authored }
+  - form: "pozdrawiało"
+    pl: "Dziecko pozdrawiało nas z okna."
+    ru: "Ребёнок махал нам из окна."
+    source: { kind: authored }
+  - form: "pozdrawiało"
+    pl: "Miasto pozdrawiało olimpijczyków."
+    ru: "Город приветствовал олимпийцев."
+    source: { kind: authored }
+  - form: "pozdrawiało"
+    pl: "Całe miasteczko pozdrawiało nowego księdza."
+    ru: "Весь городок приветствовал нового ксёндза."
+    source: { kind: authored }
+  - form: "pozdrawiałoby"
+    pl: "Dziecko pozdrawiałoby wszystkich, gdyby mogło."
+    ru: "Ребёнок здоровался бы со всеми, если бы мог."
+    source: { kind: authored }
+  - form: "pozdrawiałoby"
+    pl: "Miasto pozdrawiałoby drużynę nawet po porażce."
+    ru: "Город приветствовал бы команду даже после поражения."
+    source: { kind: authored }
+  - form: "pozdrawiałoby"
+    pl: "Dziecko pozdrawiałoby sąsiadów, gdyby nie było nieśmiałe."
+    ru: "Ребёнок здоровался бы с соседями, если бы не стеснялся."
+    source: { kind: authored }
+  - form: "pozdrawiały"
+    pl: "Dziewczyny pozdrawiały nas z balkonu."
+    ru: "Девушки махали нам с балкона."
+    source: { kind: authored }
+  - form: "pozdrawiały"
+    pl: "Kibicki pozdrawiały siatkarzy."
+    ru: "Болельщицы приветствовали волейболистов."
+    source: { kind: authored }
+  - form: "pozdrawiały"
+    pl: "Siostry pozdrawiały nas w każdym mailu."
+    ru: "Сёстры передавали нам привет в каждом письме."
+    source: { kind: authored }
+  - form: "pozdrawiałyby"
+    pl: "Pozdrawiałyby nas, gdyby nas znały."
+    ru: "Они бы с нами здоровались, если бы знали нас."
+    source: { kind: authored }
+  - form: "pozdrawiałyby"
+    pl: "Sąsiadki pozdrawiałyby cię, gdybyś był milszy."
+    ru: "Соседки здоровались бы с тобой, если бы ты был приветливее."
+    source: { kind: authored }
+  - form: "pozdrawiałyby"
+    pl: "Dziewczynki pozdrawiałyby każdego przechodnia."
+    ru: "Девочки здоровались бы с каждым прохожим."
+    source: { kind: authored }
+  - form: "pozdrawiałybyście"
+    pl: "Pozdrawiałybyście go po tym, co powiedział?"
+    ru: "Вы бы с ним здоровались после того, что он сказал?"
+    source: { kind: authored }
+  - form: "pozdrawiałybyście"
+    pl: "Pozdrawiałybyście sąsiadów?"
+    ru: "Вы бы здоровались с соседями?"
+    source: { kind: authored }
+  - form: "pozdrawiałybyście"
+    pl: "Pozdrawiałybyście nas w listach?"
+    ru: "Вы бы передавали нам привет в письмах?"
+    source: { kind: authored }
+  - form: "pozdrawiałybyśmy"
+    pl: "Pozdrawiałybyśmy ją, ale się wyprowadziła."
+    ru: "Мы бы с ней здоровались, но она переехала."
+    source: { kind: authored }
+  - form: "pozdrawiałybyśmy"
+    pl: "Pozdrawiałybyśmy wszystkich, gdybyśmy mogły."
+    ru: "Мы бы со всеми здоровались, если бы могли."
+    source: { kind: authored }
+  - form: "pozdrawiałybyśmy"
+    pl: "Pozdrawiałybyśmy cię częściej."
+    ru: "Мы бы чаще передавали тебе привет."
+    source: { kind: authored }
+  - form: "pozdrawiałyście"
+    pl: "Pozdrawiałyście go?"
+    ru: "Вы с ним здоровались?"
+    source: { kind: authored }
+  - form: "pozdrawiałyście"
+    pl: "Kogo pozdrawiałyście z okna?"
+    ru: "Кому вы махали из окна?"
+    source: { kind: authored }
+  - form: "pozdrawiałyście"
+    pl: "Pozdrawiałyście babcię w kartce?"
+    ru: "Вы передали бабушке привет в открытке?"
+    source: { kind: authored }
+  - form: "pozdrawiałyśmy"
+    pl: "Pozdrawiałyśmy się przez płot."
+    ru: "Мы здоровались через забор."
+    source: { kind: authored }
+  - form: "pozdrawiałyśmy"
+    pl: "Pozdrawiałyśmy turystów w górach."
+    ru: "Мы здоровались с туристами в горах."
+    source: { kind: authored }
+  - form: "pozdrawiałyśmy"
+    pl: "Pozdrawiałyśmy ciocię w każdym liście."
+    ru: "Мы передавали тёте привет в каждом письме."
+    source: { kind: authored }
+  - form: "pozdrawiam"
+    pl: "Pozdrawiam serdecznie, Anna."
+    ru: "С сердечным приветом, Анна."
+    source: { kind: authored }
+  - form: "pozdrawiam"
+    pl: "Pozdrawiam z Krakowa!"
+    ru: "Привет из Кракова!"
+    source: { kind: authored }
+  - form: "pozdrawiam"
+    pl: "Pozdrawiam całą rodzinę."
+    ru: "Передаю привет всей семье."
+    source: { kind: authored }
+  - form: "pozdrawiamy"
+    pl: "Pozdrawiamy z wakacji nad morzem!"
+    ru: "Привет с моря!"
+    source: { kind: authored }
+  - form: "pozdrawiamy"
+    pl: "Pozdrawiamy wszystkich słuchaczy."
+    ru: "Приветствуем всех слушателей."
+    source: { kind: authored }
+  - form: "pozdrawiamy"
+    pl: "Pozdrawiamy i dziękujemy za list."
+    ru: "Передаём привет и благодарим за письмо."
+    source: { kind: authored }
+  - form: "pozdrawiana"
+    pl: "Była pozdrawiana przez wszystkich sąsiadów."
+    ru: "С ней здоровались все соседи."
+    source: { kind: authored }
+  - form: "pozdrawiana"
+    pl: "Królowa była pozdrawiana okrzykami."
+    ru: "Королеву приветствовали возгласами."
+    source: { kind: authored }
+  - form: "pozdrawiana"
+    pl: "Drużyna była pozdrawiana po powrocie."
+    ru: "Команду приветствовали после возвращения."
+    source: { kind: authored }
+  - form: "pozdrawianą"
+    pl: "Widziałem pozdrawianą przez tłum aktorkę."
+    ru: "Я видел актрису, которую приветствовала толпа."
+    source: { kind: authored }
+  - form: "pozdrawianą"
+    pl: "Fotografowie otoczyli pozdrawianą parę."
+    ru: "Фотографы окружили пару, которую приветствовали."
+    source: { kind: authored }
+  - form: "pozdrawianą"
+    pl: "Kamera pokazała pozdrawianą przez kibiców bramkarkę."
+    ru: "Камера показала вратаря, которую приветствовали болельщики."
+    source: { kind: authored }
+  - form: "pozdrawiane"
+    pl: "Dzieci były pozdrawiane przez dyrektora."
+    ru: "Детей приветствовал директор."
+    source: { kind: authored }
+  - form: "pozdrawiane"
+    pl: "Gwiazdy były pozdrawiane okrzykami."
+    ru: "Звёзд встречали возгласами."
+    source: { kind: authored }
+  - form: "pozdrawiane"
+    pl: "Pozdrawiane drużyny weszły na boisko."
+    ru: "Команды под приветственные крики вышли на поле."
+    source: { kind: authored }
+  - form: "pozdrawianego"
+    pl: "Zdjęcie pozdrawianego przez tłum papieża obiegło świat."
+    ru: "Фото папы, приветствуемого толпой, облетело мир."
+    source: { kind: authored }
+  - form: "pozdrawianego"
+    pl: "Nie znałem pozdrawianego przez wszystkich człowieka."
+    ru: "Я не знал человека, с которым все здоровались."
+    source: { kind: authored }
+  - form: "pozdrawianego"
+    pl: "Nazwisko pozdrawianego słuchacza przeczytano w radiu."
+    ru: "Фамилию слушателя, которому передавали привет, прочитали по радио."
+    source: { kind: authored }
+  - form: "pozdrawianej"
+    pl: "Wokół pozdrawianej gwiazdy zebrał się tłum."
+    ru: "Вокруг приветствуемой звезды собралась толпа."
+    source: { kind: authored }
+  - form: "pozdrawianej"
+    pl: "Nie widziałem pozdrawianej przez kibiców zawodniczki."
+    ru: "Я не видел спортсменку, которую приветствовали болельщики."
+    source: { kind: authored }
+  - form: "pozdrawianej"
+    pl: "Imię pozdrawianej solenizantki skandowała cała sala."
+    ru: "Имя именинницы, которую поздравляли, скандировал весь зал."
+    source: { kind: authored }
+  - form: "pozdrawianemu"
+    pl: "Pozdrawianemu przez tłum prezydentowi wręczono kwiaty."
+    ru: "Президенту, которого приветствовала толпа, вручили цветы."
+    source: { kind: authored }
+  - form: "pozdrawianemu"
+    pl: "Pozdrawianemu zwycięzcy łzy płynęły po twarzy."
+    ru: "У победителя, которого приветствовали, по лицу текли слёзы."
+    source: { kind: authored }
+  - form: "pozdrawianemu"
+    pl: "Przyglądał się pozdrawianemu przez tłum kolarzowi."
+    ru: "Он смотрел на велогонщика, которого приветствовала толпа."
+    source: { kind: authored }
+  - form: "pozdrawiani"
+    pl: "Zawodnicy byli pozdrawiani przez kibiców."
+    ru: "Спортсменов приветствовали болельщики."
+    source: { kind: authored }
+  - form: "pozdrawiani"
+    pl: "Pozdrawiani goście weszli do sali."
+    ru: "Под приветствия гости вошли в зал."
+    source: { kind: authored }
+  - form: "pozdrawiani"
+    pl: "Żołnierze byli pozdrawiani jak bohaterowie."
+    ru: "Солдат встречали как героев."
+    source: { kind: authored }
+  - form: "pozdrawiania"
+    pl: "Nie ma zwyczaju pozdrawiania obcych."
+    ru: "Нет обычая здороваться с незнакомыми."
+    source: { kind: authored }
+  - form: "pozdrawiania"
+    pl: "Zwyczaj pozdrawiania na szlaku jest stary."
+    ru: "Обычай здороваться на тропе — старый."
+    source: { kind: authored }
+  - form: "pozdrawiania"
+    pl: "Formuła pozdrawiania w listach zmieniła się."
+    ru: "Формула приветствия в письмах изменилась."
+    source: { kind: authored }
+  - form: "pozdrawianie"
+    pl: "Pozdrawianie sąsiadów to podstawa dobrych relacji."
+    ru: "Здороваться с соседями — основа хороших отношений."
+    source: { kind: authored }
+  - form: "pozdrawianie"
+    pl: "Pozdrawianie w górach to tradycja."
+    ru: "Здороваться в горах — традиция."
+    source: { kind: authored }
+  - form: "pozdrawianie"
+    pl: "Pozdrawianie każdego przechodnia jest męczące."
+    ru: "Здороваться с каждым прохожим утомительно."
+    source: { kind: authored }
+  - form: "pozdrawianiem"
+    pl: "Zmęczony pozdrawianiem gości, usiadł."
+    ru: "Устав приветствовать гостей, он сел."
+    source: { kind: authored }
+  - form: "pozdrawianiem"
+    pl: "Zajął się pozdrawianiem kibiców."
+    ru: "Он занялся приветствием болельщиков."
+    source: { kind: authored }
+  - form: "pozdrawianiem"
+    pl: "Problem z pozdrawianiem ma tylko on."
+    ru: "Проблема со здорованием только у него."
+    source: { kind: authored }
+  - form: "pozdrawianiu"
+    pl: "Po pozdrawianiu gości zaczęła się kolacja."
+    ru: "После приветствия гостей начался ужин."
+    source: { kind: authored }
+  - form: "pozdrawianiu"
+    pl: "W pozdrawianiu sąsiadów nie ma nic dziwnego."
+    ru: "В том, чтобы здороваться с соседями, нет ничего странного."
+    source: { kind: authored }
+  - form: "pozdrawianiu"
+    pl: "Myślał o pozdrawianiu przez okno, ale wyszedł."
+    ru: "Он хотел помахать из окна, но вышел."
+    source: { kind: authored }
+  - form: "pozdrawiano"
+    pl: "Pozdrawiano go jak bohatera."
+    ru: "Его приветствовали как героя."
+    source: { kind: authored }
+  - form: "pozdrawiano"
+    pl: "Na szlaku pozdrawiano się nawzajem."
+    ru: "На тропе все здоровались друг с другом."
+    source: { kind: authored }
+  - form: "pozdrawiano"
+    pl: "Kiedyś pozdrawiano się słowami „Szczęść Boże”."
+    ru: "Раньше здоровались словами «Бог в помощь»."
+    source: { kind: authored }
+  - form: "pozdrawiany"
+    pl: "Był pozdrawiany przez całą wieś."
+    ru: "С ним здоровалась вся деревня."
+    source: { kind: authored }
+  - form: "pozdrawiany"
+    pl: "Pozdrawiany przez kibiców piłkarz się uśmiechnął."
+    ru: "Футболист, которого приветствовали болельщики, улыбнулся."
+    source: { kind: authored }
+  - form: "pozdrawiany"
+    pl: "Papież był pozdrawiany przez tysiące wiernych."
+    ru: "Папу приветствовали тысячи верующих."
+    source: { kind: authored }
+  - form: "pozdrawianych"
+    pl: "Lista pozdrawianych osób była długa."
+    ru: "Список тех, кому передавали привет, был длинным."
+    source: { kind: authored }
+  - form: "pozdrawianych"
+    pl: "Wśród pozdrawianych gości był burmistrz."
+    ru: "Среди приветствуемых гостей был мэр."
+    source: { kind: authored }
+  - form: "pozdrawianych"
+    pl: "Imiona pozdrawianych słuchaczy czytano na antenie."
+    ru: "Имена слушателей, которым передавали привет, читали в эфире."
+    source: { kind: authored }
+  - form: "pozdrawianym"
+    pl: "Rozmawiała z pozdrawianym przez wszystkich lekarzem."
+    ru: "Она поговорила с врачом, с которым все здоровались."
+    source: { kind: authored }
+  - form: "pozdrawianym"
+    pl: "Pozdrawianym gościom podano kawę."
+    ru: "Приветствуемым гостям подали кофе."
+    source: { kind: authored }
+  - form: "pozdrawianym"
+    pl: "Mówiono o pozdrawianym przez tłum bohaterze."
+    ru: "Говорили о герое, которого приветствовала толпа."
+    source: { kind: authored }
+  - form: "pozdrawianymi"
+    pl: "Szedł między pozdrawianymi zawodnikami."
+    ru: "Он шёл среди приветствуемых спортсменов."
+    source: { kind: authored }
+  - form: "pozdrawianymi"
+    pl: "Zrobił zdjęcie z pozdrawianymi gośćmi."
+    ru: "Он сфотографировался с приветствуемыми гостями."
+    source: { kind: authored }
+  - form: "pozdrawianymi"
+    pl: "Rozmawiał z pozdrawianymi przez publiczność aktorami."
+    ru: "Он говорил с актёрами, которых приветствовала публика."
+    source: { kind: authored }
+  - form: "pozdrawiasz"
+    pl: "Pozdrawiasz go jeszcze?"
+    ru: "Ты с ним ещё здороваешься?"
+    source: { kind: authored }
+  - form: "pozdrawiasz"
+    pl: "Pozdrawiasz wszystkich sąsiadów?"
+    ru: "Ты здороваешься со всеми соседями?"
+    source: { kind: authored }
+  - form: "pozdrawiasz"
+    pl: "Kogo pozdrawiasz w tym liście?"
+    ru: "Кому ты передаёшь привет в этом письме?"
+    source: { kind: authored }
