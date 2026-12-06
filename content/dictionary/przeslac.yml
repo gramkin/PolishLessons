@@ -4,6 +4,8 @@ format: 2
 lemma: "przesłać"
 rank: 2398
 pos: verb
+aspect: perf
+aspectPair: przesylac
 pron: { cyr: "пше́суаць" }
 senses:
   - id: forward
@@ -46,6 +48,7 @@ collocations:
   - { pl: "przesłać pozdrowienia", ru: "передать привет" }
   - { pl: "prześcielić łóżko", ru: "перестелить кровать" }
 family:
+  - { pl: "przesyłać", ru: "пересылать", relation: aspect, id: przesylac }
   - { pl: "posłać", ru: "послать; постелить", relation: root, id: poslac }
   - { pl: "wysłać", ru: "выслать, отправить", relation: root, id: wyslac }
   - { pl: "przesyłka", ru: "посылка, отправление", relation: derived }
