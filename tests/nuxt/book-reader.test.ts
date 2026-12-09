@@ -93,11 +93,12 @@ describe('BookReader', () => {
     expect(wrapper.find('.gloss').text()).toContain('Кроличья нора')
   })
 
-  it('drops the glosses entirely in hide mode, leaving plain Polish', async () => {
+  it('keeps only the clean paragraph in hide mode, so the text is not shown twice', async () => {
     const wrapper = await mountSuspended(BookReader, { props: { book, initialMode: 'hide' } })
     expect(wrapper.find('.gloss').exists()).toBe(false)
     expect(wrapper.find('button.reveal').exists()).toBe(false)
-    expect(wrapper.find('p.glossed').text()).toContain('Królicza nora przypominała tunel.')
+    expect(wrapper.find('p.glossed').exists()).toBe(false)
+    expect(wrapper.find('p.clean').text()).toContain('Królicza nora przypominała tunel.')
   })
 })
 

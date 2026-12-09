@@ -99,7 +99,9 @@ function toggle(index: number) {
         * * *
       </div>
       <section v-else class="para">
+        <!-- Without glosses this would repeat the clean paragraph word for word. -->
         <p
+          v-if="mode !== 'hide'"
           class="glossed"
           lang="pl"
           :class="{ tappable: mode === 'tap', verse: p.verse }"
@@ -125,7 +127,7 @@ function toggle(index: number) {
             <span class="sr-only">Показать перевод</span>
           </button>
         </p>
-        <p class="clean" lang="pl" :class="{ verse: p.verse }">
+        <p class="clean" lang="pl" :class="{ verse: p.verse, alone: mode === 'hide' }">
           <template v-for="(token, k) in p.tokens" :key="k">
             <NuxtLink
               v-if="token.wordId"
@@ -202,6 +204,12 @@ function toggle(index: number) {
   padding-top: 0.5rem;
   border-top: 1px solid var(--border);
   line-height: 1.7;
+}
+/* With the glossed pass gone there is nothing to separate it from. */
+.clean.alone {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
 }
 .book-word {
   color: inherit;
