@@ -273,6 +273,7 @@ export const BOOK_PRONUNCIATION: Readonly<Record<string, Readonly<Record<string,
     Armitage: 'Armitidż',
     Percy: 'Persi',
     Eley: 'Ili',
+    Pritchard: 'Pritczard',
     // Places
     Baker: 'Bejker',
     Street: 'Strit',
