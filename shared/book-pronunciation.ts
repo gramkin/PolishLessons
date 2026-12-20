@@ -330,6 +330,12 @@ export const BOOK_PRONUNCIATION: Readonly<Record<string, Readonly<Record<string,
     Square: 'Skłer',
     Street: 'Strit',
   },
+  'london-barleycorn': {
+    // People
+    John: 'Dżon',
+    Barleycorn: 'Barlikorn',
+    Charmian: 'Czarmian',
+  },
   wells: {
     // People
     Weena: 'Łina',
