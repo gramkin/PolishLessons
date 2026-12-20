@@ -260,6 +260,28 @@ export const BOOK_PRONUNCIATION: Readonly<Record<string, Readonly<Record<string,
     Sao: 'Sau',
     Paulo: 'Paulu',
   },
+  'doyle-wstega': {
+    // People
+    Holmes: 'Holms',
+    Watson: 'Łotson',
+    Hudson: 'Hadson',
+    Roylott: 'Rojlot',
+    Grimesby: 'Grimzbi',
+    Stoner: 'Stouner',
+    Farintosh: 'Farintosz',
+    Westphail: 'Łestfejl',
+    // Places
+    Baker: 'Bejker',
+    Street: 'Strit',
+    Stoke: 'Stouk',
+    Surrey: 'Sarej',
+    Leatherhead: 'Leterhed',
+    Waterloo: 'Łoterlu',
+    Berkshire: 'Berkszir',
+    Hampshire: 'Hempszir',
+    Crewe: 'Kru',
+    Harrow: 'Herou',
+  },
   stevenson: {
     // People
     Utterson: 'Aterson',
