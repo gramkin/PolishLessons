@@ -1,0 +1,793 @@
+# review
+id: zabraniac
+format: 2
+lemma: "zabraniać"
+rank: 6495
+pos: verb
+aspect: imperf
+pron: { cyr: "забра́ньяць" }
+senses:
+  - id: forbid
+    ru: "запрещать (komuś czegoś — кому-л. что-л.)"
+    examples:
+      - pl: "Rodzice zabraniają mi wychodzić wieczorem."
+        ru: "Родители запрещают мне выходить вечером."
+        source: { kind: authored }
+      - pl: "Lekarz zabrania mu palenia."
+        ru: "Врач запрещает ему курить."
+        source: { kind: authored }
+      - pl: "Prawo zabrania jazdy po alkoholu."
+        ru: "Закон запрещает езду в нетрезвом виде."
+        source: { kind: authored }
+  - id: prohibit
+    ru: "запрещать (о правилах, табличках)"
+    examples:
+      - pl: "Regulamin zabrania wnoszenia jedzenia."
+        ru: "Правила запрещают проносить еду."
+        source: { kind: authored }
+      - pl: "Kto ci zabrania?"
+        ru: "Кто тебе запрещает?"
+        source: { kind: authored }
+notes:
+  - { kind: usage, text: "ZABRANIAĆ KOMUŚ CZEGOŚ — «запрещать кому-то что-то»: человек в дательном, запрет — в родительном: ZABRANIAĆ DZIECKU SŁODYCZY. С инфинитивом: ZABRANIAM CI TAM IŚĆ «запрещаю тебе туда ходить». Совершенный вид — ZABRONIĆ." }
+  - { kind: usage, text: "На табличках — безличное ZABRANIA SIĘ… «запрещается…»: ZABRANIA SIĘ PALENIA «курить запрещается». Чаще встречается ZAKAZ: ZAKAZ PALENIA, ZAKAZ WJAZDU." }
+  - { kind: pronunciation, text: "Читается «забра́ньяць»: NI — «нь». ZABRANIAM — «забра́ньям»." }
+collocations:
+  - { pl: "zabraniać komuś czegoś", ru: "запрещать кому-то что-то" }
+  - { pl: "zabrania się palenia", ru: "курить запрещается" }
+  - { pl: "prawo zabrania", ru: "закон запрещает" }
+family:
+  - { pl: "zabronić", ru: "запретить", relation: aspect, id: zabronic }
+  - { pl: "bronić", ru: "защищать", relation: root, id: bronic }
+  - { pl: "zakaz", ru: "запрет", relation: root }
+etymology: "ZA- + BRANIAĆ, от BRONIĆ «защищать, оборонять» (праславянское *borniti, русские «оборонять», «брань»): «заградить, не пустить» → «запретить»."
+memory: "Zabraniać komuś czegoś — «запрещать кому-то что-то»: lekarz zabrania mu palenia. Корень bronić «защищать»: запрет «защищает» от чего-то."
+idioms:
+  - { pl: "nikt ci nie zabrania", ru: "никто тебе не запрещает" }
+formExamplesSkip:
+  - { form: "zabraniani", reason: "мужско-личной формы нет: запрещают что-то кому-то (дательный), а не кого-то" }
+formExamples:
+  - form: "zabraniać"
+    pl: "Nie można dzieciom wszystkiego zabraniać."
+    ru: "Нельзя детям всё запрещать."
+    source: { kind: authored }
+  - form: "zabraniać"
+    pl: "Nie mam prawa ci zabraniać."
+    ru: "Я не вправе тебе запрещать."
+    source: { kind: authored }
+  - form: "zabraniać"
+    pl: "Zaczęli zabraniać wszystkiego."
+    ru: "Они начали всё запрещать."
+    source: { kind: authored }
+  - form: "zabraniam"
+    pl: "Zabraniam ci tam iść!"
+    ru: "Я запрещаю тебе туда идти!"
+    source: { kind: authored }
+  - form: "zabraniam"
+    pl: "Nie zabraniam ci niczego."
+    ru: "Я тебе ничего не запрещаю."
+    source: { kind: authored }
+  - form: "zabraniam"
+    pl: "Zabraniam dzieciom grać w nocy."
+    ru: "Я запрещаю детям играть ночью."
+    source: { kind: authored }
+  - form: "zabraniasz"
+    pl: "Czemu mi zabraniasz?"
+    ru: "Почему ты мне запрещаешь?"
+    source: { kind: authored }
+  - form: "zabraniasz"
+    pl: "Zabraniasz mu wszystkiego."
+    ru: "Ты ему всё запрещаешь."
+    source: { kind: authored }
+  - form: "zabraniasz"
+    pl: "Nie zabraniasz psu wchodzić na kanapę?"
+    ru: "Ты не запрещаешь собаке залезать на диван?"
+    source: { kind: authored }
+  - form: "zabrania"
+    pl: "Lekarz zabrania mu palenia."
+    ru: "Врач запрещает ему курить."
+    source: { kind: authored }
+  - form: "zabrania"
+    pl: "Prawo zabrania jazdy po alkoholu."
+    ru: "Закон запрещает езду в нетрезвом виде."
+    source: { kind: authored }
+  - form: "zabrania"
+    pl: "Kto ci zabrania?"
+    ru: "Кто тебе запрещает?"
+    source: { kind: authored }
+  - form: "zabraniamy"
+    pl: "Zabraniamy wnoszenia napojów."
+    ru: "Мы запрещаем проносить напитки."
+    source: { kind: authored }
+  - form: "zabraniamy"
+    pl: "Nie zabraniamy niczego."
+    ru: "Мы ничего не запрещаем."
+    source: { kind: authored }
+  - form: "zabraniamy"
+    pl: "Zabraniamy dzieciom korzystać z telefonu przy stole."
+    ru: "Мы запрещаем детям пользоваться телефоном за столом."
+    source: { kind: authored }
+  - form: "zabraniacie"
+    pl: "Zabraniacie mu wychodzić?"
+    ru: "Вы запрещаете ему выходить?"
+    source: { kind: authored }
+  - form: "zabraniacie"
+    pl: "Czemu nam zabraniacie?"
+    ru: "Почему вы нам запрещаете?"
+    source: { kind: authored }
+  - form: "zabraniacie"
+    pl: "Zabraniacie palenia w domu?"
+    ru: "Вы запрещаете курить дома?"
+    source: { kind: authored }
+  - form: "zabraniają"
+    pl: "Rodzice zabraniają mi wychodzić wieczorem."
+    ru: "Родители запрещают мне выходить вечером."
+    source: { kind: authored }
+  - form: "zabraniają"
+    pl: "Przepisy zabraniają tego."
+    ru: "Правила это запрещают."
+    source: { kind: authored }
+  - form: "zabraniają"
+    pl: "Nie zabraniają nam niczego."
+    ru: "Нам ничего не запрещают."
+    source: { kind: authored }
+  - form: "zabraniaj"
+    pl: "Nie zabraniaj mu marzyć."
+    ru: "Не запрещай ему мечтать."
+    source: { kind: authored }
+  - form: "zabraniaj"
+    pl: "Nie zabraniaj dziecku zabawy."
+    ru: "Не запрещай ребёнку играть."
+    source: { kind: authored }
+  - form: "zabraniaj"
+    pl: "Zabraniaj mu słodyczy przed obiadem."
+    ru: "Запрещай ему сладкое перед обедом."
+    source: { kind: authored }
+  - form: "zabraniajmy"
+    pl: "Nie zabraniajmy dzieciom marzyć."
+    ru: "Не будем запрещать детям мечтать."
+    source: { kind: authored }
+  - form: "zabraniajmy"
+    pl: "Nie zabraniajmy wszystkiego."
+    ru: "Не будем запрещать всё подряд."
+    source: { kind: authored }
+  - form: "zabraniajmy"
+    pl: "Zabraniajmy tylko tego, co groźne."
+    ru: "Давайте запрещать только опасное."
+    source: { kind: authored }
+  - form: "zabraniajcie"
+    pl: "Nie zabraniajcie mu grać."
+    ru: "Не запрещайте ему играть."
+    source: { kind: authored }
+  - form: "zabraniajcie"
+    pl: "Nie zabraniajcie dzieciom wychodzić."
+    ru: "Не запрещайте детям выходить."
+    source: { kind: authored }
+  - form: "zabraniajcie"
+    pl: "Zabraniajcie tylko w ostateczności."
+    ru: "Запрещайте только в крайнем случае."
+    source: { kind: authored }
+  - form: "zabraniał"
+    pl: "Ojciec zabraniał mi spotykać się z nim."
+    ru: "Отец запрещал мне с ним встречаться."
+    source: { kind: authored }
+  - form: "zabraniał"
+    pl: "Zabraniał wszystkiego."
+    ru: "Он всё запрещал."
+    source: { kind: authored }
+  - form: "zabraniał"
+    pl: "Regulamin zabraniał palenia."
+    ru: "Правила запрещали курение."
+    source: { kind: authored }
+  - form: "zabraniała"
+    pl: "Mama zabraniała mi słodyczy."
+    ru: "Мама запрещала мне сладкое."
+    source: { kind: authored }
+  - form: "zabraniała"
+    pl: "Zabraniała dzieciom wychodzić."
+    ru: "Она запрещала детям выходить."
+    source: { kind: authored }
+  - form: "zabraniała"
+    pl: "Ustawa zabraniała handlu w niedziele."
+    ru: "Закон запрещал торговлю по воскресеньям."
+    source: { kind: authored }
+  - form: "zabraniało"
+    pl: "Prawo zabraniało tego."
+    ru: "Закон это запрещал."
+    source: { kind: authored }
+  - form: "zabraniało"
+    pl: "Państwo zabraniało wyjazdów."
+    ru: "Государство запрещало выезды."
+    source: { kind: authored }
+  - form: "zabraniało"
+    pl: "Sumienie zabraniało mu kłamać."
+    ru: "Совесть запрещала ему лгать."
+    source: { kind: authored }
+  - form: "zabraniali"
+    pl: "Zabraniali nam rozmawiać po polsku."
+    ru: "Нам запрещали говорить по-польски."
+    source: { kind: authored }
+  - form: "zabraniali"
+    pl: "Rodzice zabraniali mu grać."
+    ru: "Родители запрещали ему играть."
+    source: { kind: authored }
+  - form: "zabraniali"
+    pl: "Zabraniali wszystkiego."
+    ru: "Они всё запрещали."
+    source: { kind: authored }
+  - form: "zabraniały"
+    pl: "Przepisy zabraniały wjazdu."
+    ru: "Правила запрещали въезд."
+    source: { kind: authored }
+  - form: "zabraniały"
+    pl: "Zakonnice zabraniały nam biegać."
+    ru: "Монахини запрещали нам бегать."
+    source: { kind: authored }
+  - form: "zabraniały"
+    pl: "Matki zabraniały dzieciom pływać w rzece."
+    ru: "Матери запрещали детям купаться в реке."
+    source: { kind: authored }
+  - form: "zabraniałem"
+    pl: "Zabraniałem synowi grać w nocy."
+    ru: "Я запрещал сыну играть ночью."
+    source: { kind: authored }
+  - form: "zabraniałem"
+    pl: "Nie zabraniałem jej niczego."
+    ru: "Я ей ничего не запрещал."
+    source: { kind: authored }
+  - form: "zabraniałem"
+    pl: "Zabraniałem palenia w domu."
+    ru: "Я запрещал курить дома."
+    source: { kind: authored }
+  - form: "zabraniałam"
+    pl: "Zabraniałam dzieciom słodyczy."
+    ru: "Я запрещала детям сладкое."
+    source: { kind: authored }
+  - form: "zabraniałam"
+    pl: "Nie zabraniałam mu niczego."
+    ru: "Я ему ничего не запрещала."
+    source: { kind: authored }
+  - form: "zabraniałam"
+    pl: "Zabraniałam psu wchodzić do kuchni."
+    ru: "Я запрещала собаке заходить на кухню."
+    source: { kind: authored }
+  - form: "zabraniałeś"
+    pl: "Zabraniałeś jej wychodzić?"
+    ru: "Ты запрещал ей выходить?"
+    source: { kind: authored }
+  - form: "zabraniałeś"
+    pl: "Zabraniałeś mu wszystkiego."
+    ru: "Ты ему всё запрещал."
+    source: { kind: authored }
+  - form: "zabraniałeś"
+    pl: "Czemu nam zabraniałeś?"
+    ru: "Почему ты нам запрещал?"
+    source: { kind: authored }
+  - form: "zabraniałaś"
+    pl: "Zabraniałaś mu grać?"
+    ru: "Ты запрещала ему играть?"
+    source: { kind: authored }
+  - form: "zabraniałaś"
+    pl: "Zabraniałaś dzieciom telewizji."
+    ru: "Ты запрещала детям телевизор."
+    source: { kind: authored }
+  - form: "zabraniałaś"
+    pl: "Nie zabraniałaś nam niczego."
+    ru: "Ты нам ничего не запрещала."
+    source: { kind: authored }
+  - form: "zabranialiśmy"
+    pl: "Zabranialiśmy dzieciom wychodzić."
+    ru: "Мы запрещали детям выходить."
+    source: { kind: authored }
+  - form: "zabranialiśmy"
+    pl: "Nie zabranialiśmy im niczego."
+    ru: "Мы им ничего не запрещали."
+    source: { kind: authored }
+  - form: "zabranialiśmy"
+    pl: "Zabranialiśmy palenia w biurze."
+    ru: "Мы запрещали курить в офисе."
+    source: { kind: authored }
+  - form: "zabraniałyśmy"
+    pl: "Zabraniałyśmy dzieciom słodyczy."
+    ru: "Мы запрещали детям сладкое."
+    source: { kind: authored }
+  - form: "zabraniałyśmy"
+    pl: "Nie zabraniałyśmy im zabawy."
+    ru: "Мы не запрещали им играть."
+    source: { kind: authored }
+  - form: "zabraniałyśmy"
+    pl: "Zabraniałyśmy chłopakom wchodzić."
+    ru: "Мы запрещали парням входить."
+    source: { kind: authored }
+  - form: "zabranialiście"
+    pl: "Zabranialiście mu wychodzić?"
+    ru: "Вы запрещали ему выходить?"
+    source: { kind: authored }
+  - form: "zabranialiście"
+    pl: "Zabranialiście palenia?"
+    ru: "Вы запрещали курить?"
+    source: { kind: authored }
+  - form: "zabranialiście"
+    pl: "Czemu nam zabranialiście?"
+    ru: "Почему вы нам запрещали?"
+    source: { kind: authored }
+  - form: "zabraniałyście"
+    pl: "Zabraniałyście dzieciom słodyczy?"
+    ru: "Вы запрещали детям сладкое?"
+    source: { kind: authored }
+  - form: "zabraniałyście"
+    pl: "Zabraniałyście im wychodzić?"
+    ru: "Вы запрещали им выходить?"
+    source: { kind: authored }
+  - form: "zabraniałyście"
+    pl: "Nie zabraniałyście niczego."
+    ru: "Вы ничего не запрещали."
+    source: { kind: authored }
+  - form: "zabraniałbym"
+    pl: "Nie zabraniałbym mu grać."
+    ru: "Я бы не запрещал ему играть."
+    source: { kind: authored }
+  - form: "zabraniałbym"
+    pl: "Zabraniałbym palenia wszędzie."
+    ru: "Я бы запретил курение повсюду."
+    source: { kind: authored }
+  - form: "zabraniałbym"
+    pl: "Nie zabraniałbym dzieciom marzyć."
+    ru: "Я бы не запрещал детям мечтать."
+    source: { kind: authored }
+  - form: "zabraniałabym"
+    pl: "Zabraniałabym słodyczy przed obiadem."
+    ru: "Я бы запрещала сладкое перед обедом."
+    source: { kind: authored }
+  - form: "zabraniałabym"
+    pl: "Nie zabraniałabym mu wychodzić."
+    ru: "Я бы не запрещала ему выходить."
+    source: { kind: authored }
+  - form: "zabraniałabym"
+    pl: "Zabraniałabym telefonu w szkole."
+    ru: "Я бы запрещала телефон в школе."
+    source: { kind: authored }
+  - form: "zabraniałbyś"
+    pl: "Zabraniałbyś dziecku grać?"
+    ru: "Ты бы запрещал ребёнку играть?"
+    source: { kind: authored }
+  - form: "zabraniałbyś"
+    pl: "Zabraniałbyś palenia?"
+    ru: "Ты бы запрещал курение?"
+    source: { kind: authored }
+  - form: "zabraniałbyś"
+    pl: "Nie zabraniałbyś mi niczego."
+    ru: "Ты бы мне ничего не запрещал."
+    source: { kind: authored }
+  - form: "zabraniałabyś"
+    pl: "Zabraniałabyś mu wychodzić?"
+    ru: "Ты бы запрещала ему выходить?"
+    source: { kind: authored }
+  - form: "zabraniałabyś"
+    pl: "Zabraniałabyś słodyczy?"
+    ru: "Ты бы запрещала сладкое?"
+    source: { kind: authored }
+  - form: "zabraniałabyś"
+    pl: "Nie zabraniałabyś dzieciom zabawy."
+    ru: "Ты бы не запрещала детям играть."
+    source: { kind: authored }
+  - form: "zabraniałby"
+    pl: "Ojciec zabraniałby mi wychodzić."
+    ru: "Отец запрещал бы мне выходить."
+    source: { kind: authored }
+  - form: "zabraniałby"
+    pl: "Regulamin zabraniałby tego."
+    ru: "Правила запрещали бы это."
+    source: { kind: authored }
+  - form: "zabraniałby"
+    pl: "Nie zabraniałby nikomu."
+    ru: "Он бы никому не запрещал."
+    source: { kind: authored }
+  - form: "zabraniałaby"
+    pl: "Mama zabraniałaby słodyczy."
+    ru: "Мама запрещала бы сладкое."
+    source: { kind: authored }
+  - form: "zabraniałaby"
+    pl: "Ustawa zabraniałaby handlu."
+    ru: "Закон запрещал бы торговлю."
+    source: { kind: authored }
+  - form: "zabraniałaby"
+    pl: "Nie zabraniałaby dzieciom zabawy."
+    ru: "Она бы не запрещала детям играть."
+    source: { kind: authored }
+  - form: "zabraniałoby"
+    pl: "Prawo zabraniałoby tego."
+    ru: "Закон запрещал бы это."
+    source: { kind: authored }
+  - form: "zabraniałoby"
+    pl: "Państwo zabraniałoby wyjazdów."
+    ru: "Государство запрещало бы выезды."
+    source: { kind: authored }
+  - form: "zabraniałoby"
+    pl: "Sumienie zabraniałoby mu kłamać."
+    ru: "Совесть запрещала бы ему лгать."
+    source: { kind: authored }
+  - form: "zabranialibyśmy"
+    pl: "Zabranialibyśmy palenia."
+    ru: "Мы бы запрещали курение."
+    source: { kind: authored }
+  - form: "zabranialibyśmy"
+    pl: "Nie zabranialibyśmy dzieciom zabawy."
+    ru: "Мы бы не запрещали детям играть."
+    source: { kind: authored }
+  - form: "zabranialibyśmy"
+    pl: "Zabranialibyśmy wjazdu samochodom."
+    ru: "Мы бы запрещали въезд машинам."
+    source: { kind: authored }
+  - form: "zabraniałybyśmy"
+    pl: "Zabraniałybyśmy dzieciom słodyczy."
+    ru: "Мы бы запрещали детям сладкое."
+    source: { kind: authored }
+  - form: "zabraniałybyśmy"
+    pl: "Nie zabraniałybyśmy im niczego."
+    ru: "Мы бы им ничего не запрещали."
+    source: { kind: authored }
+  - form: "zabraniałybyśmy"
+    pl: "Zabraniałybyśmy telefonów przy stole."
+    ru: "Мы бы запрещали телефоны за столом."
+    source: { kind: authored }
+  - form: "zabranialibyście"
+    pl: "Zabranialibyście mu grać?"
+    ru: "Вы бы запрещали ему играть?"
+    source: { kind: authored }
+  - form: "zabranialibyście"
+    pl: "Zabranialibyście palenia?"
+    ru: "Вы бы запрещали курение?"
+    source: { kind: authored }
+  - form: "zabranialibyście"
+    pl: "Nie zabranialibyście nam niczego."
+    ru: "Вы бы нам ничего не запрещали."
+    source: { kind: authored }
+  - form: "zabraniałybyście"
+    pl: "Zabraniałybyście dzieciom słodyczy?"
+    ru: "Вы бы запрещали детям сладкое?"
+    source: { kind: authored }
+  - form: "zabraniałybyście"
+    pl: "Zabraniałybyście im wychodzić?"
+    ru: "Вы бы запрещали им выходить?"
+    source: { kind: authored }
+  - form: "zabraniałybyście"
+    pl: "Nie zabraniałybyście niczego."
+    ru: "Вы бы ничего не запрещали."
+    source: { kind: authored }
+  - form: "zabranialiby"
+    pl: "Zabranialiby nam wszystkiego."
+    ru: "Они бы нам всё запрещали."
+    source: { kind: authored }
+  - form: "zabranialiby"
+    pl: "Rodzice zabranialiby mu grać."
+    ru: "Родители запрещали бы ему играть."
+    source: { kind: authored }
+  - form: "zabranialiby"
+    pl: "Zabranialiby wjazdu."
+    ru: "Они бы запрещали въезд."
+    source: { kind: authored }
+  - form: "zabraniałyby"
+    pl: "Przepisy zabraniałyby tego."
+    ru: "Правила запрещали бы это."
+    source: { kind: authored }
+  - form: "zabraniałyby"
+    pl: "Matki zabraniałyby dzieciom pływać."
+    ru: "Матери запрещали бы детям купаться."
+    source: { kind: authored }
+  - form: "zabraniałyby"
+    pl: "Zakonnice zabraniałyby biegać."
+    ru: "Монахини запрещали бы бегать."
+    source: { kind: authored }
+  - form: "zabraniano"
+    pl: "Zabraniano nam rozmawiać na lekcjach."
+    ru: "Нам запрещали разговаривать на уроках."
+    source: { kind: authored }
+  - form: "zabraniano"
+    pl: "Dawniej zabraniano kobietom głosować."
+    ru: "Раньше женщинам запрещали голосовать."
+    source: { kind: authored }
+  - form: "zabraniano"
+    pl: "Zabraniano wstępu do parku po zmroku."
+    ru: "Вход в парк после наступления темноты запрещали."
+    source: { kind: authored }
+  - form: "zabraniając"
+    pl: "Zabraniając dziecku wszystkiego, zrobisz mu krzywdę."
+    ru: "Запрещая ребёнку всё, ты ему навредишь."
+    source: { kind: authored }
+  - form: "zabraniając"
+    pl: "Zabraniając palenia, chronimy zdrowie."
+    ru: "Запрещая курение, мы бережём здоровье."
+    source: { kind: authored }
+  - form: "zabraniając"
+    pl: "Krzyczał, zabraniając jej wyjść."
+    ru: "Он кричал, запрещая ей выйти."
+    source: { kind: authored }
+  - form: "zabraniający"
+    pl: "To przepis zabraniający palenia."
+    ru: "Это правило, запрещающее курение."
+    source: { kind: authored }
+  - form: "zabraniający"
+    pl: "Zabraniający wszystkiego ojciec był surowy."
+    ru: "Отец, всё запрещавший, был строгим."
+    source: { kind: authored }
+  - form: "zabraniający"
+    pl: "Znak zabraniający wjazdu stoi przy bramie."
+    ru: "Знак, запрещающий въезд, стоит у ворот."
+    source: { kind: authored }
+  - form: "zabraniająca"
+    pl: "To ustawa zabraniająca handlu w niedziele."
+    ru: "Это закон, запрещающий торговлю по воскресеньям."
+    source: { kind: authored }
+  - form: "zabraniająca"
+    pl: "Zabraniająca słodyczy mama była nieugięta."
+    ru: "Мама, запрещавшая сладкое, была непреклонна."
+    source: { kind: authored }
+  - form: "zabraniająca"
+    pl: "Tabliczka zabraniająca kąpieli wisiała nad jeziorem."
+    ru: "Табличка, запрещающая купание, висела у озера."
+    source: { kind: authored }
+  - form: "zabraniające"
+    pl: "Przepisy zabraniające palenia są surowe."
+    ru: "Правила, запрещающие курение, строгие."
+    source: { kind: authored }
+  - form: "zabraniające"
+    pl: "Znaki zabraniające wjazdu stoją wszędzie."
+    ru: "Знаки, запрещающие въезд, стоят повсюду."
+    source: { kind: authored }
+  - form: "zabraniające"
+    pl: "Zabraniające wszystkiego prawo budzi sprzeciw."
+    ru: "Закон, всё запрещающий, вызывает протест."
+    source: { kind: authored }
+  - form: "zabraniającego"
+    pl: "Nie ma przepisu zabraniającego tego."
+    ru: "Нет правила, запрещающего это."
+    source: { kind: authored }
+  - form: "zabraniającego"
+    pl: "Bał się zabraniającego wszystkiego ojca."
+    ru: "Он боялся отца, всё запрещавшего."
+    source: { kind: authored }
+  - form: "zabraniającego"
+    pl: "Nie zauważył znaku zabraniającego skrętu."
+    ru: "Он не заметил знака, запрещающего поворот."
+    source: { kind: authored }
+  - form: "zabraniającej"
+    pl: "Szukał ustawy zabraniającej handlu."
+    ru: "Он искал закон, запрещающий торговлю."
+    source: { kind: authored }
+  - form: "zabraniającej"
+    pl: "Nie było tabliczki zabraniającej kąpieli."
+    ru: "Не было таблички, запрещающей купание."
+    source: { kind: authored }
+  - form: "zabraniającej"
+    pl: "Wbrew zabraniającej mamie poszedł na imprezę."
+    ru: "Наперекор маме, которая запрещала, он пошёл на вечеринку."
+    source: { kind: authored }
+  - form: "zabraniającemu"
+    pl: "Zabraniającemu wjazdu znakowi nikt się nie podporządkował."
+    ru: "Знаку, запрещающему въезд, никто не подчинился."
+    source: { kind: authored }
+  - form: "zabraniającemu"
+    pl: "Nie podporządkował się zabraniającemu przepisowi."
+    ru: "Он не подчинился запрещающему правилу."
+    source: { kind: authored }
+  - form: "zabraniającemu"
+    pl: "Zabraniającemu wszystkiego ojcu nikt nie przeciwstawiał się."
+    ru: "Отцу, всё запрещавшему, никто не перечил."
+    source: { kind: authored }
+  - form: "zabraniającą"
+    pl: "Wprowadzono ustawę zabraniającą palenia."
+    ru: "Ввели закон, запрещающий курение."
+    source: { kind: authored }
+  - form: "zabraniającą"
+    pl: "Zignorował tabliczkę zabraniającą wstępu."
+    ru: "Он проигнорировал табличку, запрещающую вход."
+    source: { kind: authored }
+  - form: "zabraniającą"
+    pl: "Krytykował matkę zabraniającą wszystkiego."
+    ru: "Он критиковал мать, всё запрещавшую."
+    source: { kind: authored }
+  - form: "zabraniających"
+    pl: "Lista przepisów zabraniających wjazdu jest długa."
+    ru: "Список правил, запрещающих въезд, длинный."
+    source: { kind: authored }
+  - form: "zabraniających"
+    pl: "Pełno tu znaków zabraniających parkowania."
+    ru: "Здесь полно знаков, запрещающих парковку."
+    source: { kind: authored }
+  - form: "zabraniających"
+    pl: "Nie lubię ludzi zabraniających wszystkiego."
+    ru: "Не люблю людей, которые всё запрещают."
+    source: { kind: authored }
+  - form: "zabraniającym"
+    pl: "Mówił o przepisie zabraniającym palenia."
+    ru: "Он говорил о правиле, запрещающем курение."
+    source: { kind: authored }
+  - form: "zabraniającym"
+    pl: "Zabraniającym wszystkiego rodzicom trudno ufać."
+    ru: "Родителям, всё запрещающим, трудно доверять."
+    source: { kind: authored }
+  - form: "zabraniającym"
+    pl: "Stał pod znakiem zabraniającym postoju."
+    ru: "Он стоял под знаком, запрещающим стоянку."
+    source: { kind: authored }
+  - form: "zabraniającymi"
+    pl: "Walczy z przepisami zabraniającymi handlu."
+    ru: "Он борется с правилами, запрещающими торговлю."
+    source: { kind: authored }
+  - form: "zabraniającymi"
+    pl: "Dzieci kłóciły się z zabraniającymi wszystkiego dziadkami."
+    ru: "Дети спорили с бабушкой и дедушкой, которые всё запрещали."
+    source: { kind: authored }
+  - form: "zabraniającymi"
+    pl: "Otoczony znakami zabraniającymi wjazdu, zawrócił."
+    ru: "Окружённый знаками, запрещающими въезд, он развернулся."
+    source: { kind: authored }
+  - form: "zabraniany"
+    pl: "Wjazd jest zabraniany ciężarówkom."
+    ru: "Въезд запрещён грузовикам."
+    source: { kind: authored }
+  - form: "zabraniany"
+    pl: "Zabraniany przez rodziców film obejrzał w tajemnicy."
+    ru: "Фильм, запрещённый родителями, он посмотрел тайком."
+    source: { kind: authored }
+  - form: "zabraniany"
+    pl: "Handel był zabraniany w niedziele."
+    ru: "Торговлю по воскресеньям запрещали."
+    source: { kind: authored }
+  - form: "zabraniana"
+    pl: "Kąpiel była zabraniana w tym jeziorze."
+    ru: "Купание в этом озере запрещали."
+    source: { kind: authored }
+  - form: "zabraniana"
+    pl: "Zabraniana przez szkołę gra była popularna."
+    ru: "Игра, запрещённая школой, была популярна."
+    source: { kind: authored }
+  - form: "zabraniana"
+    pl: "Ta książka była zabraniana przez cenzurę."
+    ru: "Эту книгу запрещала цензура."
+    source: { kind: authored }
+  - form: "zabraniane"
+    pl: "Palenie jest zabraniane w budynku."
+    ru: "Курение в здании запрещено."
+    source: { kind: authored }
+  - form: "zabraniane"
+    pl: "Zabraniane słodycze smakują najlepiej."
+    ru: "Запретные сладости вкуснее всего."
+    source: { kind: authored }
+  - form: "zabraniane"
+    pl: "Wszystko było zabraniane przez ojca."
+    ru: "Отец запрещал всё."
+    source: { kind: authored }
+  - form: "zabranianego"
+    pl: "Smak zabranianego owocu jest słodki."
+    ru: "Вкус запретного плода сладок."
+    source: { kind: authored }
+  - form: "zabranianego"
+    pl: "Nie mógł się doczekać zabranianego seansu."
+    ru: "Он не мог дождаться запретного киносеанса."
+    source: { kind: authored }
+  - form: "zabranianego"
+    pl: "Pragnienie zabranianego zawsze kusi."
+    ru: "Тяга к запретному всегда манит."
+    source: { kind: authored }
+  - form: "zabranianej"
+    pl: "Smak zabranianej czekolady był wspaniały."
+    ru: "Вкус запретного шоколада был чудесным."
+    source: { kind: authored }
+  - form: "zabranianej"
+    pl: "Urok zabranianej przyjaźni był silny."
+    ru: "Очарование запретной дружбы было сильным."
+    source: { kind: authored }
+  - form: "zabranianej"
+    pl: "Treść zabranianej przez cenzurę gazety krążyła w odpisach."
+    ru: "Содержание газеты, запрещённой цензурой, ходило в списках."
+    source: { kind: authored }
+  - form: "zabranianemu"
+    pl: "Zabranianemu przez rodziców filmowi nie mógł się oprzeć."
+    ru: "Фильму, запрещённому родителями, он не мог противиться."
+    source: { kind: authored }
+  - form: "zabranianemu"
+    pl: "Zabranianemu owocowi trudno się oprzeć."
+    ru: "Запретному плоду трудно противиться."
+    source: { kind: authored }
+  - form: "zabranianemu"
+    pl: "Zabranianemu jedzeniu przyglądał się z tęsknotą."
+    ru: "На запретную еду он смотрел с тоской."
+    source: { kind: authored }
+  - form: "zabranianą"
+    pl: "Zjadł zabranianą czekoladę."
+    ru: "Он съел запретный шоколад."
+    source: { kind: authored }
+  - form: "zabranianą"
+    pl: "Przeczytał zabranianą przez cenzurę książkę."
+    ru: "Он прочитал книгу, запрещённую цензурой."
+    source: { kind: authored }
+  - form: "zabranianą"
+    pl: "Obejrzał zabranianą bajkę."
+    ru: "Он посмотрел запрещённый мультфильм."
+    source: { kind: authored }
+  - form: "zabranianych"
+    pl: "Lista zabranianych przedmiotów jest długa."
+    ru: "Список запрещённых предметов длинный."
+    source: { kind: authored }
+  - form: "zabranianych"
+    pl: "Pełno było zabranianych przyjemności."
+    ru: "Было полно запретных удовольствий."
+    source: { kind: authored }
+  - form: "zabranianych"
+    pl: "Smak zabranianych słodyczy pamięta do dziś."
+    ru: "Вкус запретных сладостей он помнит до сих пор."
+    source: { kind: authored }
+  - form: "zabranianym"
+    pl: "Mówił o zabranianym przez rodziców filmie."
+    ru: "Он говорил о фильме, запрещённом родителями."
+    source: { kind: authored }
+  - form: "zabranianym"
+    pl: "Zabranianym przyjemnościom trudno się oprzeć."
+    ru: "Запретным удовольствиям трудно противиться."
+    source: { kind: authored }
+  - form: "zabranianym"
+    pl: "Ulegał zabranianym pokusom."
+    ru: "Он поддавался запретным соблазнам."
+    source: { kind: authored }
+  - form: "zabranianymi"
+    pl: "Bawił się zabranianymi zabawkami."
+    ru: "Он играл запрещёнными игрушками."
+    source: { kind: authored }
+  - form: "zabranianymi"
+    pl: "Handlował zabranianymi towarami."
+    ru: "Он торговал запрещёнными товарами."
+    source: { kind: authored }
+  - form: "zabranianymi"
+    pl: "Zachwycał się zabranianymi książkami."
+    ru: "Он восхищался запрещёнными книгами."
+    source: { kind: authored }
+  - form: "zabranianie"
+    pl: "Zabranianie dzieciom wszystkiego nie działa."
+    ru: "Запрещать детям всё не работает."
+    source: { kind: authored }
+  - form: "zabranianie"
+    pl: "Zabranianie palenia w barach to dobry pomysł."
+    ru: "Запрет курения в барах — хорошая идея."
+    source: { kind: authored }
+  - form: "zabranianie"
+    pl: "Ciągłe zabranianie rodzi bunt."
+    ru: "Постоянные запреты рождают бунт."
+    source: { kind: authored }
+  - form: "zabraniania"
+    pl: "Nie ma powodu do zabraniania tego."
+    ru: "Нет причин это запрещать."
+    source: { kind: authored }
+  - form: "zabraniania"
+    pl: "Ma skłonność do zabraniania wszystkiego."
+    ru: "Он склонен всё запрещать."
+    source: { kind: authored }
+  - form: "zabraniania"
+    pl: "Prawo do zabraniania mają rodzice."
+    ru: "Право запрещать есть у родителей."
+    source: { kind: authored }
+  - form: "zabranianiu"
+    pl: "Mowa o zabranianiu dzieciom telefonów."
+    ru: "Речь о запрете телефонов для детей."
+    source: { kind: authored }
+  - form: "zabranianiu"
+    pl: "W zabranianiu jest konsekwentny."
+    ru: "В запретах он последователен."
+    source: { kind: authored }
+  - form: "zabranianiu"
+    pl: "Po zabranianiu słodyczy dziecko się zbuntowało."
+    ru: "После запрета сладостей ребёнок взбунтовался."
+    source: { kind: authored }
+  - form: "zabranianiem"
+    pl: "Zajmuje się zabranianiem i nakazywaniem."
+    ru: "Он занимается запретами и приказами."
+    source: { kind: authored }
+  - form: "zabranianiem"
+    pl: "Przesadza z zabranianiem."
+    ru: "Он перебарщивает с запретами."
+    source: { kind: authored }
+  - form: "zabranianiem"
+    pl: "Nic nie zdziałasz zabranianiem."
+    ru: "Запретами ничего не добьёшься."
+    source: { kind: authored }
