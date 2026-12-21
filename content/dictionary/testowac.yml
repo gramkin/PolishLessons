@@ -1,0 +1,803 @@
+# review
+id: testowac
+format: 2
+lemma: "testować"
+rank: 6524
+pos: verb
+aspect: imperf
+pron: { cyr: "тэсто́ваць" }
+senses:
+  - id: test
+    ru: "тестировать, испытывать, проверять"
+    examples:
+      - pl: "Firma testuje nowy samochód."
+        ru: "Фирма испытывает новый автомобиль."
+        source: { kind: authored }
+      - pl: "Testujemy aplikację przed premierą."
+        ru: "Мы тестируем приложение перед запуском."
+        source: { kind: authored }
+      - pl: "Lekarze testują nowy lek."
+        ru: "Врачи испытывают новое лекарство."
+        source: { kind: authored }
+  - id: try
+    ru: "пробовать (на себе); проверять (чьё-то терпение)"
+    examples:
+      - pl: "Testuję nowy krem do twarzy."
+        ru: "Я пробую новый крем для лица."
+        source: { kind: authored }
+      - pl: "Dzieci testują cierpliwość rodziców."
+        ru: "Дети испытывают терпение родителей."
+        source: { kind: authored }
+notes:
+  - { kind: usage, text: "TESTOWAĆ COŚ / KOGOŚ — «тестировать, испытывать»: TESTOWAĆ PROGRAM, SPRZĘT, UCZNIÓW, PACJENTÓW. TESTOWAĆ NA ZWIERZĘTACH — «испытывать на животных». Совершенный вид — PRZETESTOWAĆ: PRZETESTUJ TO «проверь это»." }
+  - { kind: usage, text: "Переносно — «испытывать, проверять»: TESTOWAĆ CZYJĄŚ CIERPLIWOŚĆ, GRANICE. Близкое — SPRAWDZAĆ «проверять», BADAĆ «исследовать». TESTER — «тестировщик» и «пробник»." }
+  - { kind: pronunciation, text: "Читается «тэсто́ваць», ударение на TO. Настоящее время на -UJĘ: TESTUJĘ — «тэсту́йэ»." }
+collocations:
+  - { pl: "testować nowy produkt", ru: "испытывать новый продукт" }
+  - { pl: "testować na zwierzętach", ru: "испытывать на животных" }
+  - { pl: "testować czyjąś cierpliwość", ru: "испытывать чьё-то терпение" }
+family:
+  - { pl: "przetestować", ru: "протестировать, испытать", relation: aspect, id: przetestowac }
+  - { pl: "test", ru: "тест", relation: root, id: test }
+  - { pl: "sprawdzać", ru: "проверять", relation: root, id: sprawdzac }
+etymology: "От TEST «тест», через английское test из старофранцузского test «глиняный тигель» (латинское testum «горшок»): «проверять в тигле»."
+memory: "Testować — «тестировать»: testujemy aplikację. Dzieci testują cierpliwość rodziców."
+idioms:
+  - { pl: "testować granice", ru: "проверять границы дозволенного" }
+formExamples:
+  - form: "testować"
+    pl: "Trzeba testować każdą zmianę."
+    ru: "Нужно тестировать каждое изменение."
+    source: { kind: authored }
+  - form: "testować"
+    pl: "Nie lubię testować na sobie."
+    ru: "Не люблю испытывать на себе."
+    source: { kind: authored }
+  - form: "testować"
+    pl: "Zaczęli testować nowy system."
+    ru: "Они начали испытывать новую систему."
+    source: { kind: authored }
+  - form: "testuję"
+    pl: "Testuję nowy krem do twarzy."
+    ru: "Я пробую новый крем для лица."
+    source: { kind: authored }
+  - form: "testuję"
+    pl: "Testuję programy w pracy."
+    ru: "Я тестирую программы на работе."
+    source: { kind: authored }
+  - form: "testuję"
+    pl: "Testuję, czy to działa."
+    ru: "Я проверяю, работает ли это."
+    source: { kind: authored }
+  - form: "testujesz"
+    pl: "Testujesz moją cierpliwość."
+    ru: "Ты испытываешь моё терпение."
+    source: { kind: authored }
+  - form: "testujesz"
+    pl: "Co testujesz?"
+    ru: "Что ты тестируешь?"
+    source: { kind: authored }
+  - form: "testujesz"
+    pl: "Testujesz nową grę?"
+    ru: "Ты тестируешь новую игру?"
+    source: { kind: authored }
+  - form: "testuje"
+    pl: "Firma testuje nowy samochód."
+    ru: "Фирма испытывает новый автомобиль."
+    source: { kind: authored }
+  - form: "testuje"
+    pl: "Laboratorium testuje próbki wody."
+    ru: "Лаборатория проверяет пробы воды."
+    source: { kind: authored }
+  - form: "testuje"
+    pl: "Nauczyciel testuje uczniów co tydzień."
+    ru: "Учитель тестирует учеников каждую неделю."
+    source: { kind: authored }
+  - form: "testujemy"
+    pl: "Testujemy aplikację przed premierą."
+    ru: "Мы тестируем приложение перед запуском."
+    source: { kind: authored }
+  - form: "testujemy"
+    pl: "Testujemy nowe przepisy kulinarne."
+    ru: "Мы пробуем новые рецепты."
+    source: { kind: authored }
+  - form: "testujemy"
+    pl: "Nie testujemy na zwierzętach."
+    ru: "Мы не испытываем на животных."
+    source: { kind: authored }
+  - form: "testujecie"
+    pl: "Testujecie to na ludziach?"
+    ru: "Вы испытываете это на людях?"
+    source: { kind: authored }
+  - form: "testujecie"
+    pl: "Testujecie nowe opony?"
+    ru: "Вы испытываете новые шины?"
+    source: { kind: authored }
+  - form: "testujecie"
+    pl: "Jak testujecie bezpieczeństwo?"
+    ru: "Как вы проверяете безопасность?"
+    source: { kind: authored }
+  - form: "testują"
+    pl: "Lekarze testują nowy lek."
+    ru: "Врачи испытывают новое лекарство."
+    source: { kind: authored }
+  - form: "testują"
+    pl: "Dzieci testują cierpliwość rodziców."
+    ru: "Дети испытывают терпение родителей."
+    source: { kind: authored }
+  - form: "testują"
+    pl: "Inżynierowie testują most."
+    ru: "Инженеры испытывают мост."
+    source: { kind: authored }
+  - form: "testuj"
+    pl: "Testuj każdą funkcję."
+    ru: "Тестируй каждую функцию."
+    source: { kind: authored }
+  - form: "testuj"
+    pl: "Nie testuj mojej cierpliwości!"
+    ru: "Не испытывай моё терпение!"
+    source: { kind: authored }
+  - form: "testuj"
+    pl: "Testuj krem na małym kawałku skóry."
+    ru: "Проверь крем на небольшом участке кожи."
+    source: { kind: authored }
+  - form: "testujmy"
+    pl: "Testujmy dalej."
+    ru: "Давайте тестировать дальше."
+    source: { kind: authored }
+  - form: "testujmy"
+    pl: "Testujmy na prawdziwych danych."
+    ru: "Давайте тестировать на реальных данных."
+    source: { kind: authored }
+  - form: "testujmy"
+    pl: "Testujmy nowe pomysły."
+    ru: "Давайте проверять новые идеи."
+    source: { kind: authored }
+  - form: "testujcie"
+    pl: "Testujcie wszystko dokładnie."
+    ru: "Тестируйте всё тщательно."
+    source: { kind: authored }
+  - form: "testujcie"
+    pl: "Testujcie aplikację na telefonach."
+    ru: "Тестируйте приложение на телефонах."
+    source: { kind: authored }
+  - form: "testujcie"
+    pl: "Nie testujcie na zwierzętach."
+    ru: "Не испытывайте на животных."
+    source: { kind: authored }
+  - form: "testował"
+    pl: "Testował nowe samochody dla gazety."
+    ru: "Он тестировал новые машины для газеты."
+    source: { kind: authored }
+  - form: "testował"
+    pl: "Testował moją cierpliwość."
+    ru: "Он испытывал моё терпение."
+    source: { kind: authored }
+  - form: "testował"
+    pl: "Testował program całą noc."
+    ru: "Он всю ночь тестировал программу."
+    source: { kind: authored }
+  - form: "testowała"
+    pl: "Testowała kosmetyki dla bloga."
+    ru: "Она тестировала косметику для блога."
+    source: { kind: authored }
+  - form: "testowała"
+    pl: "Testowała nowe przepisy."
+    ru: "Она пробовала новые рецепты."
+    source: { kind: authored }
+  - form: "testowała"
+    pl: "Firma testowała prototyp."
+    ru: "Фирма испытывала прототип."
+    source: { kind: authored }
+  - form: "testowało"
+    pl: "Laboratorium testowało próbki."
+    ru: "Лаборатория проверяла пробы."
+    source: { kind: authored }
+  - form: "testowało"
+    pl: "Dziecko testowało granice."
+    ru: "Ребёнок проверял границы дозволенного."
+    source: { kind: authored }
+  - form: "testowało"
+    pl: "Wojsko testowało nową broń."
+    ru: "Армия испытывала новое оружие."
+    source: { kind: authored }
+  - form: "testowali"
+    pl: "Testowali system przez miesiąc."
+    ru: "Они месяц тестировали систему."
+    source: { kind: authored }
+  - form: "testowali"
+    pl: "Testowali lek na ochotnikach."
+    ru: "Они испытывали лекарство на добровольцах."
+    source: { kind: authored }
+  - form: "testowali"
+    pl: "Testowali nas na każdym kroku."
+    ru: "Нас испытывали на каждом шагу."
+    source: { kind: authored }
+  - form: "testowały"
+    pl: "Firmy testowały nowe technologie."
+    ru: "Фирмы испытывали новые технологии."
+    source: { kind: authored }
+  - form: "testowały"
+    pl: "Testowały nowe kremy."
+    ru: "Они пробовали новые кремы."
+    source: { kind: authored }
+  - form: "testowały"
+    pl: "Szkoły testowały nowy program."
+    ru: "Школы опробовали новую программу."
+    source: { kind: authored }
+  - form: "testowałem"
+    pl: "Testowałem tę aplikację tydzień."
+    ru: "Я тестировал это приложение неделю."
+    source: { kind: authored }
+  - form: "testowałem"
+    pl: "Testowałem nowy rower."
+    ru: "Я испытывал новый велосипед."
+    source: { kind: authored }
+  - form: "testowałem"
+    pl: "Testowałem gry dla firmy."
+    ru: "Я тестировал игры для фирмы."
+    source: { kind: authored }
+  - form: "testowałam"
+    pl: "Testowałam przepis trzy razy."
+    ru: "Я пробовала рецепт три раза."
+    source: { kind: authored }
+  - form: "testowałam"
+    pl: "Testowałam nowe buty w górach."
+    ru: "Я испытывала новые ботинки в горах."
+    source: { kind: authored }
+  - form: "testowałam"
+    pl: "Testowałam stronę na telefonie."
+    ru: "Я тестировала сайт на телефоне."
+    source: { kind: authored }
+  - form: "testowałeś"
+    pl: "Testowałeś to?"
+    ru: "Ты это тестировал?"
+    source: { kind: authored }
+  - form: "testowałeś"
+    pl: "Testowałeś nowy program?"
+    ru: "Ты тестировал новую программу?"
+    source: { kind: authored }
+  - form: "testowałeś"
+    pl: "Testowałeś moją cierpliwość."
+    ru: "Ты испытывал моё терпение."
+    source: { kind: authored }
+  - form: "testowałaś"
+    pl: "Testowałaś ten krem?"
+    ru: "Ты пробовала этот крем?"
+    source: { kind: authored }
+  - form: "testowałaś"
+    pl: "Testowałaś aplikację?"
+    ru: "Ты тестировала приложение?"
+    source: { kind: authored }
+  - form: "testowałaś"
+    pl: "Testowałaś przepis?"
+    ru: "Ты пробовала рецепт?"
+    source: { kind: authored }
+  - form: "testowaliśmy"
+    pl: "Testowaliśmy prototyp na torze."
+    ru: "Мы испытывали прототип на трассе."
+    source: { kind: authored }
+  - form: "testowaliśmy"
+    pl: "Testowaliśmy nowe gry."
+    ru: "Мы тестировали новые игры."
+    source: { kind: authored }
+  - form: "testowaliśmy"
+    pl: "Testowaliśmy wszystko dwa razy."
+    ru: "Мы всё проверяли дважды."
+    source: { kind: authored }
+  - form: "testowałyśmy"
+    pl: "Testowałyśmy kosmetyki."
+    ru: "Мы тестировали косметику."
+    source: { kind: authored }
+  - form: "testowałyśmy"
+    pl: "Testowałyśmy nowe przepisy."
+    ru: "Мы пробовали новые рецепты."
+    source: { kind: authored }
+  - form: "testowałyśmy"
+    pl: "Testowałyśmy aplikację."
+    ru: "Мы тестировали приложение."
+    source: { kind: authored }
+  - form: "testowaliście"
+    pl: "Testowaliście system?"
+    ru: "Вы тестировали систему?"
+    source: { kind: authored }
+  - form: "testowaliście"
+    pl: "Testowaliście to na ludziach?"
+    ru: "Вы испытывали это на людях?"
+    source: { kind: authored }
+  - form: "testowaliście"
+    pl: "Testowaliście nowe opony?"
+    ru: "Вы испытывали новые шины?"
+    source: { kind: authored }
+  - form: "testowałyście"
+    pl: "Testowałyście krem?"
+    ru: "Вы пробовали крем?"
+    source: { kind: authored }
+  - form: "testowałyście"
+    pl: "Testowałyście przepis?"
+    ru: "Вы пробовали рецепт?"
+    source: { kind: authored }
+  - form: "testowałyście"
+    pl: "Testowałyście aplikację?"
+    ru: "Вы тестировали приложение?"
+    source: { kind: authored }
+  - form: "testowałbym"
+    pl: "Testowałbym dłużej."
+    ru: "Я бы тестировал дольше."
+    source: { kind: authored }
+  - form: "testowałbym"
+    pl: "Nie testowałbym na zwierzętach."
+    ru: "Я бы не испытывал на животных."
+    source: { kind: authored }
+  - form: "testowałbym"
+    pl: "Testowałbym każdą zmianę."
+    ru: "Я бы тестировал каждое изменение."
+    source: { kind: authored }
+  - form: "testowałabym"
+    pl: "Testowałabym nowe kosmetyki."
+    ru: "Я бы тестировала новую косметику."
+    source: { kind: authored }
+  - form: "testowałabym"
+    pl: "Testowałabym przepis jeszcze raz."
+    ru: "Я бы ещё раз опробовала рецепт."
+    source: { kind: authored }
+  - form: "testowałabym"
+    pl: "Testowałabym dokładniej."
+    ru: "Я бы тестировала тщательнее."
+    source: { kind: authored }
+  - form: "testowałbyś"
+    pl: "Testowałbyś to na sobie?"
+    ru: "Ты бы испытал это на себе?"
+    source: { kind: authored }
+  - form: "testowałbyś"
+    pl: "Testowałbyś nowe gry?"
+    ru: "Ты бы тестировал новые игры?"
+    source: { kind: authored }
+  - form: "testowałbyś"
+    pl: "Testowałbyś dłużej?"
+    ru: "Ты бы тестировал дольше?"
+    source: { kind: authored }
+  - form: "testowałabyś"
+    pl: "Testowałabyś ten krem?"
+    ru: "Ты бы пробовала этот крем?"
+    source: { kind: authored }
+  - form: "testowałabyś"
+    pl: "Testowałabyś aplikację?"
+    ru: "Ты бы тестировала приложение?"
+    source: { kind: authored }
+  - form: "testowałabyś"
+    pl: "Testowałabyś na sobie?"
+    ru: "Ты бы испытывала на себе?"
+    source: { kind: authored }
+  - form: "testowałby"
+    pl: "Testowałby samochody."
+    ru: "Он бы тестировал машины."
+    source: { kind: authored }
+  - form: "testowałby"
+    pl: "Testowałby program dłużej."
+    ru: "Он бы тестировал программу дольше."
+    source: { kind: authored }
+  - form: "testowałby"
+    pl: "Nie testowałby na zwierzętach."
+    ru: "Он бы не испытывал на животных."
+    source: { kind: authored }
+  - form: "testowałaby"
+    pl: "Testowałaby kosmetyki."
+    ru: "Она бы тестировала косметику."
+    source: { kind: authored }
+  - form: "testowałaby"
+    pl: "Firma testowałaby prototyp."
+    ru: "Фирма испытывала бы прототип."
+    source: { kind: authored }
+  - form: "testowałaby"
+    pl: "Testowałaby przepisy."
+    ru: "Она бы пробовала рецепты."
+    source: { kind: authored }
+  - form: "testowałoby"
+    pl: "Laboratorium testowałoby próbki."
+    ru: "Лаборатория проверяла бы пробы."
+    source: { kind: authored }
+  - form: "testowałoby"
+    pl: "Wojsko testowałoby broń."
+    ru: "Армия испытывала бы оружие."
+    source: { kind: authored }
+  - form: "testowałoby"
+    pl: "Dziecko testowałoby granice."
+    ru: "Ребёнок проверял бы границы."
+    source: { kind: authored }
+  - form: "testowalibyśmy"
+    pl: "Testowalibyśmy system dłużej."
+    ru: "Мы бы тестировали систему дольше."
+    source: { kind: authored }
+  - form: "testowalibyśmy"
+    pl: "Testowalibyśmy na ochotnikach."
+    ru: "Мы бы испытывали на добровольцах."
+    source: { kind: authored }
+  - form: "testowalibyśmy"
+    pl: "Testowalibyśmy każdy pomysł."
+    ru: "Мы бы проверяли каждую идею."
+    source: { kind: authored }
+  - form: "testowałybyśmy"
+    pl: "Testowałybyśmy kosmetyki."
+    ru: "Мы бы тестировали косметику."
+    source: { kind: authored }
+  - form: "testowałybyśmy"
+    pl: "Testowałybyśmy przepisy."
+    ru: "Мы бы пробовали рецепты."
+    source: { kind: authored }
+  - form: "testowałybyśmy"
+    pl: "Testowałybyśmy aplikacje."
+    ru: "Мы бы тестировали приложения."
+    source: { kind: authored }
+  - form: "testowalibyście"
+    pl: "Testowalibyście to?"
+    ru: "Вы бы это тестировали?"
+    source: { kind: authored }
+  - form: "testowalibyście"
+    pl: "Testowalibyście na ludziach?"
+    ru: "Вы бы испытывали на людях?"
+    source: { kind: authored }
+  - form: "testowalibyście"
+    pl: "Testowalibyście dłużej?"
+    ru: "Вы бы тестировали дольше?"
+    source: { kind: authored }
+  - form: "testowałybyście"
+    pl: "Testowałybyście krem?"
+    ru: "Вы бы пробовали крем?"
+    source: { kind: authored }
+  - form: "testowałybyście"
+    pl: "Testowałybyście aplikację?"
+    ru: "Вы бы тестировали приложение?"
+    source: { kind: authored }
+  - form: "testowałybyście"
+    pl: "Testowałybyście przepis?"
+    ru: "Вы бы пробовали рецепт?"
+    source: { kind: authored }
+  - form: "testowaliby"
+    pl: "Testowaliby system."
+    ru: "Они бы тестировали систему."
+    source: { kind: authored }
+  - form: "testowaliby"
+    pl: "Testowaliby lek na ochotnikach."
+    ru: "Они бы испытывали лекарство на добровольцах."
+    source: { kind: authored }
+  - form: "testowaliby"
+    pl: "Testowaliby nowe opony."
+    ru: "Они бы испытывали новые шины."
+    source: { kind: authored }
+  - form: "testowałyby"
+    pl: "Firmy testowałyby technologie."
+    ru: "Фирмы испытывали бы технологии."
+    source: { kind: authored }
+  - form: "testowałyby"
+    pl: "Szkoły testowałyby program."
+    ru: "Школы опробовали бы программу."
+    source: { kind: authored }
+  - form: "testowałyby"
+    pl: "Testowałyby kremy."
+    ru: "Они бы пробовали кремы."
+    source: { kind: authored }
+  - form: "testowano"
+    pl: "Lek testowano na myszach."
+    ru: "Лекарство испытывали на мышах."
+    source: { kind: authored }
+  - form: "testowano"
+    pl: "Testowano nowy system kolejowy."
+    ru: "Испытывали новую железнодорожную систему."
+    source: { kind: authored }
+  - form: "testowano"
+    pl: "Testowano uczniów co semestr."
+    ru: "Учеников тестировали каждый семестр."
+    source: { kind: authored }
+  - form: "testując"
+    pl: "Testując aplikację, znalazł błąd."
+    ru: "Тестируя приложение, он нашёл ошибку."
+    source: { kind: authored }
+  - form: "testując"
+    pl: "Testując przepis, spaliła ciasto."
+    ru: "Пробуя рецепт, она сожгла пирог."
+    source: { kind: authored }
+  - form: "testując"
+    pl: "Testując granice, dzieci uczą się świata."
+    ru: "Проверяя границы, дети познают мир."
+    source: { kind: authored }
+  - form: "testujący"
+    pl: "Testujący program inżynier znalazł usterkę."
+    ru: "Инженер, тестировавший программу, нашёл неисправность."
+    source: { kind: authored }
+  - form: "testujący"
+    pl: "To zespół testujący nowe gry."
+    ru: "Это команда, тестирующая новые игры."
+    source: { kind: authored }
+  - form: "testujący"
+    pl: "Testujący samochody dziennikarz był zachwycony."
+    ru: "Журналист, тестировавший машины, был в восторге."
+    source: { kind: authored }
+  - form: "testująca"
+    pl: "Testująca kosmetyki blogerka ma tysiące fanów."
+    ru: "У блогерши, тестирующей косметику, тысячи поклонников."
+    source: { kind: authored }
+  - form: "testująca"
+    pl: "To firma testująca oprogramowanie."
+    ru: "Это фирма, тестирующая программное обеспечение."
+    source: { kind: authored }
+  - form: "testująca"
+    pl: "Testująca przepis kucharka była zadowolona."
+    ru: "Повариха, опробовавшая рецепт, была довольна."
+    source: { kind: authored }
+  - form: "testujące"
+    pl: "Testujące laboratorium wydało raport."
+    ru: "Лаборатория, проводившая испытания, выпустила отчёт."
+    source: { kind: authored }
+  - form: "testujące"
+    pl: "To urządzenie testujące jakość wody."
+    ru: "Это прибор, проверяющий качество воды."
+    source: { kind: authored }
+  - form: "testujące"
+    pl: "Testujące granice dziecko wołało o uwagę."
+    ru: "Ребёнок, проверявший границы, требовал внимания."
+    source: { kind: authored }
+  - form: "testującego"
+    pl: "Opinia testującego samochód dziennikarza była dobra."
+    ru: "Отзыв журналиста, тестировавшего машину, был хорошим."
+    source: { kind: authored }
+  - form: "testującego"
+    pl: "Komentarz testującego grę ucznia był zabawny."
+    ru: "Комментарий ученика, тестировавшего игру, был забавным."
+    source: { kind: authored }
+  - form: "testującego"
+    pl: "Raport testującego lek zespołu jest gotowy."
+    ru: "Отчёт команды, испытывавшей лекарство, готов."
+    source: { kind: authored }
+  - form: "testującej"
+    pl: "Wyniki testującej kremy blogerki są ciekawe."
+    ru: "Результаты блогерши, тестировавшей кремы, интересны."
+    source: { kind: authored }
+  - form: "testującej"
+    pl: "Raport testującej sprzęt firmy jest tajny."
+    ru: "Отчёт фирмы, испытывавшей оборудование, засекречен."
+    source: { kind: authored }
+  - form: "testującej"
+    pl: "Komentarze testującej grupy pomogły."
+    ru: "Комментарии тестовой группы помогли."
+    source: { kind: authored }
+  - form: "testującemu"
+    pl: "Testującemu program informatykowi zabrakło czasu."
+    ru: "Информатику, тестировавшему программу, не хватило времени."
+    source: { kind: authored }
+  - form: "testującemu"
+    pl: "Testującemu auto kierowcy pękła opona."
+    ru: "У водителя, испытывавшего машину, лопнула шина."
+    source: { kind: authored }
+  - form: "testującemu"
+    pl: "Testującemu lek lekarzowi zaufali pacjenci."
+    ru: "Врачу, испытывавшему лекарство, доверились пациенты."
+    source: { kind: authored }
+  - form: "testującą"
+    pl: "Zatrudnił firmę testującą oprogramowanie."
+    ru: "Он нанял фирму, тестирующую ПО."
+    source: { kind: authored }
+  - form: "testującą"
+    pl: "Obserwował grupę testującą prototyp."
+    ru: "Он наблюдал за группой, испытывавшей прототип."
+    source: { kind: authored }
+  - form: "testującą"
+    pl: "Poznał blogerkę testującą kosmetyki."
+    ru: "Он познакомился с блогершей, тестирующей косметику."
+    source: { kind: authored }
+  - form: "testujących"
+    pl: "Liczba testujących aplikację rośnie."
+    ru: "Число тестирующих приложение растёт."
+    source: { kind: authored }
+  - form: "testujących"
+    pl: "Wśród testujących był student."
+    ru: "Среди тестировщиков был студент."
+    source: { kind: authored }
+  - form: "testujących"
+    pl: "Opinie testujących użytkowników są pozytywne."
+    ru: "Отзывы тестирующих пользователей положительные."
+    source: { kind: authored }
+  - form: "testującym"
+    pl: "Testującym grę graczom dano nagrody."
+    ru: "Игрокам, тестировавшим игру, дали призы."
+    source: { kind: authored }
+  - form: "testującym"
+    pl: "Mówił o urządzeniu testującym powietrze."
+    ru: "Он говорил о приборе, проверяющем воздух."
+    source: { kind: authored }
+  - form: "testującym"
+    pl: "Testującym lek ochotnikom płacono."
+    ru: "Добровольцам, испытывавшим лекарство, платили."
+    source: { kind: authored }
+  - form: "testującymi"
+    pl: "Rozmawiał z testującymi program użytkownikami."
+    ru: "Он говорил с пользователями, тестировавшими программу."
+    source: { kind: authored }
+  - form: "testującymi"
+    pl: "Pracuje z testującymi sprzęt inżynierami."
+    ru: "Он работает с инженерами, испытывающими оборудование."
+    source: { kind: authored }
+  - form: "testującymi"
+    pl: "Współpracuje z testującymi kosmetyki blogerkami."
+    ru: "Он сотрудничает с блогершами, тестирующими косметику."
+    source: { kind: authored }
+  - form: "testowany"
+    pl: "Nowy lek jest testowany na myszach."
+    ru: "Новое лекарство испытывают на мышах."
+    source: { kind: authored }
+  - form: "testowany"
+    pl: "Program był testowany miesiąc."
+    ru: "Программу тестировали месяц."
+    source: { kind: authored }
+  - form: "testowany"
+    pl: "Testowany prototyp się zepsuł."
+    ru: "Испытываемый прототип сломался."
+    source: { kind: authored }
+  - form: "testowana"
+    pl: "Aplikacja jest testowana przez użytkowników."
+    ru: "Приложение тестируют пользователи."
+    source: { kind: authored }
+  - form: "testowana"
+    pl: "Testowana szczepionka okazała się skuteczna."
+    ru: "Испытываемая вакцина оказалась эффективной."
+    source: { kind: authored }
+  - form: "testowana"
+    pl: "Moja cierpliwość była testowana."
+    ru: "Моё терпение испытывали."
+    source: { kind: authored }
+  - form: "testowane"
+    pl: "Kosmetyki nie są testowane na zwierzętach."
+    ru: "Косметику не испытывают на животных."
+    source: { kind: authored }
+  - form: "testowane"
+    pl: "Opony są testowane w zimie."
+    ru: "Шины испытывают зимой."
+    source: { kind: authored }
+  - form: "testowane"
+    pl: "Testowane rozwiązanie działa."
+    ru: "Испытываемое решение работает."
+    source: { kind: authored }
+  - form: "testowani"
+    pl: "Uczniowie są testowani co miesiąc."
+    ru: "Учеников тестируют каждый месяц."
+    source: { kind: authored }
+  - form: "testowani"
+    pl: "Pacjenci byli testowani na wirusa."
+    ru: "Пациентов тестировали на вирус."
+    source: { kind: authored }
+  - form: "testowani"
+    pl: "Kandydaci są testowani psychologicznie."
+    ru: "Кандидатов проверяют психологически."
+    source: { kind: authored }
+  - form: "testowanego"
+    pl: "Wyniki testowanego leku są obiecujące."
+    ru: "Результаты испытываемого лекарства обнадёживают."
+    source: { kind: authored }
+  - form: "testowanego"
+    pl: "Kod testowanego programu jest tajny."
+    ru: "Код тестируемой программы секретен."
+    source: { kind: authored }
+  - form: "testowanego"
+    pl: "Silnik testowanego auta się przegrzał."
+    ru: "Двигатель испытываемой машины перегрелся."
+    source: { kind: authored }
+  - form: "testowanej"
+    pl: "Skuteczność testowanej szczepionki jest wysoka."
+    ru: "Эффективность испытываемой вакцины высокая."
+    source: { kind: authored }
+  - form: "testowanej"
+    pl: "Wersja testowanej aplikacji jest stabilna."
+    ru: "Версия тестируемого приложения стабильна."
+    source: { kind: authored }
+  - form: "testowanej"
+    pl: "Bateria testowanej kamery wysiadła."
+    ru: "Батарея тестируемой камеры села."
+    source: { kind: authored }
+  - form: "testowanemu"
+    pl: "Testowanemu prototypowi zabrakło mocy."
+    ru: "Испытываемому прототипу не хватило мощности."
+    source: { kind: authored }
+  - form: "testowanemu"
+    pl: "Testowanemu lekowi wróżą sukces."
+    ru: "Испытываемому лекарству пророчат успех."
+    source: { kind: authored }
+  - form: "testowanemu"
+    pl: "Testowanemu kandydatowi zadano trudne pytania."
+    ru: "Проверяемому кандидату задали трудные вопросы."
+    source: { kind: authored }
+  - form: "testowaną"
+    pl: "Opisał testowaną aplikację."
+    ru: "Он описал тестируемое приложение."
+    source: { kind: authored }
+  - form: "testowaną"
+    pl: "Pochwalił testowaną szczepionkę."
+    ru: "Он похвалил испытываемую вакцину."
+    source: { kind: authored }
+  - form: "testowaną"
+    pl: "Zepsuł testowaną kamerę."
+    ru: "Он сломал тестируемую камеру."
+    source: { kind: authored }
+  - form: "testowanych"
+    pl: "Liczba testowanych leków rośnie."
+    ru: "Число испытываемых лекарств растёт."
+    source: { kind: authored }
+  - form: "testowanych"
+    pl: "Wśród testowanych aut był elektryk."
+    ru: "Среди испытываемых машин был электромобиль."
+    source: { kind: authored }
+  - form: "testowanych"
+    pl: "Wyniki testowanych uczniów są dobre."
+    ru: "Результаты протестированных учеников хорошие."
+    source: { kind: authored }
+  - form: "testowanym"
+    pl: "Mówił o testowanym leku."
+    ru: "Он говорил об испытываемом лекарстве."
+    source: { kind: authored }
+  - form: "testowanym"
+    pl: "W testowanym programie jest błąd."
+    ru: "В тестируемой программе есть ошибка."
+    source: { kind: authored }
+  - form: "testowanym"
+    pl: "Testowanym ochotnikom płacono."
+    ru: "Добровольцам, на которых испытывали, платили."
+    source: { kind: authored }
+  - form: "testowanymi"
+    pl: "Zajmuje się testowanymi lekami."
+    ru: "Он занимается испытываемыми лекарствами."
+    source: { kind: authored }
+  - form: "testowanymi"
+    pl: "Pracuje z testowanymi prototypami."
+    ru: "Он работает с испытываемыми прототипами."
+    source: { kind: authored }
+  - form: "testowanymi"
+    pl: "Rozmawiał z testowanymi pacjentami."
+    ru: "Он говорил с протестированными пациентами."
+    source: { kind: authored }
+  - form: "testowanie"
+    pl: "Testowanie aplikacji trwa tydzień."
+    ru: "Тестирование приложения длится неделю."
+    source: { kind: authored }
+  - form: "testowanie"
+    pl: "Testowanie na zwierzętach jest zakazane."
+    ru: "Испытания на животных запрещены."
+    source: { kind: authored }
+  - form: "testowanie"
+    pl: "Testowanie nowych przepisów to frajda."
+    ru: "Пробовать новые рецепты — удовольствие."
+    source: { kind: authored }
+  - form: "testowania"
+    pl: "Etap testowania się kończy."
+    ru: "Этап тестирования заканчивается."
+    source: { kind: authored }
+  - form: "testowania"
+    pl: "Zakaz testowania kosmetyków na zwierzętach obowiązuje."
+    ru: "Действует запрет на испытание косметики на животных."
+    source: { kind: authored }
+  - form: "testowania"
+    pl: "Metody testowania się zmieniają."
+    ru: "Методы тестирования меняются."
+    source: { kind: authored }
+  - form: "testowaniu"
+    pl: "Testowaniu programu poświęcono miesiąc."
+    ru: "Тестированию программы посвятили месяц."
+    source: { kind: authored }
+  - form: "testowaniu"
+    pl: "Mowa o testowaniu leków."
+    ru: "Речь об испытании лекарств."
+    source: { kind: authored }
+  - form: "testowaniu"
+    pl: "Przy testowaniu znaleziono błędy."
+    ru: "При тестировании нашли ошибки."
+    source: { kind: authored }
+  - form: "testowaniem"
+    pl: "Zajmuje się testowaniem gier."
+    ru: "Он занимается тестированием игр."
+    source: { kind: authored }
+  - form: "testowaniem"
+    pl: "Ma problem z testowaniem kodu."
+    ru: "У него проблема с тестированием кода."
+    source: { kind: authored }
+  - form: "testowaniem"
+    pl: "Zmęczył się testowaniem przepisów."
+    ru: "Он устал пробовать рецепты."
+    source: { kind: authored }
