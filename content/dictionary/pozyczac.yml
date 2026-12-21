@@ -1,0 +1,793 @@
+# review
+id: pozyczac
+format: 2
+lemma: "pożyczać"
+rank: 6604
+pos: verb
+aspect: imperf
+pron: { cyr: "пожы́чаць" }
+senses:
+  - id: lend
+    ru: "одалживать, давать взаймы (кому-л.)"
+    examples:
+      - pl: "Nigdy nie pożyczam pieniędzy znajomym."
+        ru: "Я никогда не даю денег в долг знакомым."
+        source: { kind: authored }
+      - pl: "Biblioteka pożycza książki za darmo."
+        ru: "Библиотека бесплатно выдаёт книги."
+        source: { kind: authored }
+      - pl: "Nie pożyczaj mu samochodu!"
+        ru: "Не одалживай ему машину!"
+        source: { kind: authored }
+  - id: borrow
+    ru: "брать взаймы, одалживать (у кого-л.)"
+    examples:
+      - pl: "Ciągle pożycza ode mnie długopis."
+        ru: "Он постоянно берёт у меня ручку."
+        source: { kind: authored }
+      - pl: "Pożyczamy pieniądze od rodziców."
+        ru: "Мы занимаем деньги у родителей."
+        source: { kind: authored }
+notes:
+  - { kind: usage, text: "Одно слово на «давать» и «брать» взаймы: POŻYCZAĆ KOMUŚ COŚ — «одалживать кому-то», POŻYCZAĆ COŚ OD KOGOŚ — «занимать у кого-то». Различает предлог: POŻYCZAM CI / POŻYCZAM OD CIEBIE. Совершенный вид — POŻYCZYĆ." }
+  - { kind: usage, text: "POŻYCZKA — «заём, ссуда»; кредит в банке — KREDYT (BRAĆ KREDYT). POŻYCZAĆ SŁOWA Z ANGIELSKIEGO — «заимствовать слова из английского». В шутку POŻYCZYĆ BEZ PYTANIA — «стащить»." }
+  - { kind: pronunciation, text: "Читается «пожы́чаць»: Ż — «ж», CZ — «ч», ударение на ŻY. POŻYCZAM — «пожы́чам»." }
+collocations:
+  - { pl: "pożyczać pieniądze", ru: "одалживать деньги" }
+  - { pl: "pożyczać od kogoś", ru: "занимать у кого-то" }
+  - { pl: "pożyczać książki", ru: "брать / давать книги" }
+family:
+  - { pl: "pożyczyć", ru: "одолжить; занять", relation: aspect, id: pozyczyc }
+  - { pl: "pożyczka", ru: "заём, ссуда", relation: derived, id: pozyczka }
+  - { pl: "oddawać", ru: "отдавать, возвращать", relation: root, id: oddawac }
+etymology: "PO- + ŻYCZAĆ, к ŻYCZYĆ «желать», которое в старопольском значило и «уступать, давать на время»: «давать по доброй воле»."
+memory: "Pożyczać — и «одалживать», и «занимать»: pożyczam ci (даю тебе), pożyczam od ciebie (беру у тебя)."
+idioms:
+  - { pl: "pożyczać na wieczne nieoddanie", ru: "брать в долг без отдачи" }
+formExamplesSkip:
+  - { form: "pożyczani", reason: "мужско-личной формы нет: одалживают вещи и деньги, а не людей" }
+formExamples:
+  - form: "pożyczać"
+    pl: "Nie lubię pożyczać pieniędzy."
+    ru: "Не люблю одалживать деньги."
+    source: { kind: authored }
+  - form: "pożyczać"
+    pl: "Musiał pożyczać od sąsiadów."
+    ru: "Ему приходилось занимать у соседей."
+    source: { kind: authored }
+  - form: "pożyczać"
+    pl: "Język lubi pożyczać słowa."
+    ru: "Язык любит заимствовать слова."
+    source: { kind: authored }
+  - form: "pożyczam"
+    pl: "Nigdy nie pożyczam pieniędzy znajomym."
+    ru: "Я никогда не даю денег в долг знакомым."
+    source: { kind: authored }
+  - form: "pożyczam"
+    pl: "Pożyczam książki z biblioteki."
+    ru: "Я беру книги в библиотеке."
+    source: { kind: authored }
+  - form: "pożyczam"
+    pl: "Pożyczam ci rower na weekend."
+    ru: "Одалживаю тебе велосипед на выходные."
+    source: { kind: authored }
+  - form: "pożyczasz"
+    pl: "Komu pożyczasz samochód?"
+    ru: "Кому ты одалживаешь машину?"
+    source: { kind: authored }
+  - form: "pożyczasz"
+    pl: "Znowu pożyczasz od mamy?"
+    ru: "Ты опять занимаешь у мамы?"
+    source: { kind: authored }
+  - form: "pożyczasz"
+    pl: "Pożyczasz mi ładowarkę?"
+    ru: "Одолжишь мне зарядку?"
+    source: { kind: authored }
+  - form: "pożycza"
+    pl: "Ciągle pożycza ode mnie długopis."
+    ru: "Он постоянно берёт у меня ручку."
+    source: { kind: authored }
+  - form: "pożycza"
+    pl: "Biblioteka pożycza książki za darmo."
+    ru: "Библиотека бесплатно выдаёт книги."
+    source: { kind: authored }
+  - form: "pożycza"
+    pl: "Bank pożycza firmom pieniądze."
+    ru: "Банк даёт фирмам деньги в долг."
+    source: { kind: authored }
+  - form: "pożyczamy"
+    pl: "Pożyczamy sobie ubrania."
+    ru: "Мы одалживаем друг другу одежду."
+    source: { kind: authored }
+  - form: "pożyczamy"
+    pl: "Pożyczamy narzędzia od sąsiada."
+    ru: "Мы берём инструменты у соседа."
+    source: { kind: authored }
+  - form: "pożyczamy"
+    pl: "Pożyczamy rowery w wypożyczalni."
+    ru: "Мы берём велосипеды напрокат."
+    source: { kind: authored }
+  - form: "pożyczacie"
+    pl: "Pożyczacie mu pieniądze?"
+    ru: "Вы даёте ему деньги в долг?"
+    source: { kind: authored }
+  - form: "pożyczacie"
+    pl: "Od kogo pożyczacie?"
+    ru: "У кого вы занимаете?"
+    source: { kind: authored }
+  - form: "pożyczacie"
+    pl: "Pożyczacie sobie płyty?"
+    ru: "Вы одалживаете друг другу диски?"
+    source: { kind: authored }
+  - form: "pożyczają"
+    pl: "Studenci pożyczają notatki."
+    ru: "Студенты одалживают друг другу конспекты."
+    source: { kind: authored }
+  - form: "pożyczają"
+    pl: "Sąsiedzi pożyczają nam drabinę."
+    ru: "Соседи одалживают нам лестницу."
+    source: { kind: authored }
+  - form: "pożyczają"
+    pl: "Ludzie coraz częściej pożyczają w banku."
+    ru: "Люди всё чаще берут взаймы в банке."
+    source: { kind: authored }
+  - form: "pożyczaj"
+    pl: "Nie pożyczaj mu samochodu!"
+    ru: "Не одалживай ему машину!"
+    source: { kind: authored }
+  - form: "pożyczaj"
+    pl: "Nie pożyczaj pieniędzy od obcych."
+    ru: "Не занимай деньги у чужих."
+    source: { kind: authored }
+  - form: "pożyczaj"
+    pl: "Pożyczaj książki z biblioteki."
+    ru: "Бери книги в библиотеке."
+    source: { kind: authored }
+  - form: "pożyczajmy"
+    pl: "Pożyczajmy sobie narzędzia."
+    ru: "Давайте одалживать друг другу инструменты."
+    source: { kind: authored }
+  - form: "pożyczajmy"
+    pl: "Nie pożyczajmy więcej, niż oddamy."
+    ru: "Давайте не занимать больше, чем вернём."
+    source: { kind: authored }
+  - form: "pożyczajmy"
+    pl: "Pożyczajmy książki zamiast kupować."
+    ru: "Давайте брать книги вместо того, чтобы покупать."
+    source: { kind: authored }
+  - form: "pożyczajcie"
+    pl: "Nie pożyczajcie pieniędzy na procent."
+    ru: "Не давайте деньги в рост."
+    source: { kind: authored }
+  - form: "pożyczajcie"
+    pl: "Pożyczajcie sobie zeszyty."
+    ru: "Одалживайте друг другу тетради."
+    source: { kind: authored }
+  - form: "pożyczajcie"
+    pl: "Nie pożyczajcie od nieznajomych."
+    ru: "Не занимайте у незнакомых."
+    source: { kind: authored }
+  - form: "pożyczał"
+    pl: "Pożyczał od wszystkich."
+    ru: "Он занимал у всех."
+    source: { kind: authored }
+  - form: "pożyczał"
+    pl: "Pożyczał mi swój aparat."
+    ru: "Он одалживал мне свой фотоаппарат."
+    source: { kind: authored }
+  - form: "pożyczał"
+    pl: "Pożyczał i nie oddawał."
+    ru: "Он брал и не возвращал."
+    source: { kind: authored }
+  - form: "pożyczała"
+    pl: "Pożyczała sukienki od siostry."
+    ru: "Она брала платья у сестры."
+    source: { kind: authored }
+  - form: "pożyczała"
+    pl: "Pożyczała sąsiadom cukier."
+    ru: "Она одалживала соседям сахар."
+    source: { kind: authored }
+  - form: "pożyczała"
+    pl: "Pożyczała książki z biblioteki."
+    ru: "Она брала книги в библиотеке."
+    source: { kind: authored }
+  - form: "pożyczało"
+    pl: "Państwo pożyczało od banków."
+    ru: "Государство занимало у банков."
+    source: { kind: authored }
+  - form: "pożyczało"
+    pl: "Dziecko pożyczało kredki od kolegi."
+    ru: "Ребёнок брал карандаши у товарища."
+    source: { kind: authored }
+  - form: "pożyczało"
+    pl: "Miasto pożyczało pieniądze na budowę."
+    ru: "Город занимал деньги на строительство."
+    source: { kind: authored }
+  - form: "pożyczali"
+    pl: "Pożyczali od rodziny na dom."
+    ru: "Они занимали у родных на дом."
+    source: { kind: authored }
+  - form: "pożyczali"
+    pl: "Pożyczali nam auto na wakacje."
+    ru: "Они одалживали нам машину на отпуск."
+    source: { kind: authored }
+  - form: "pożyczali"
+    pl: "Pożyczali sobie płyty."
+    ru: "Они одалживали друг другу диски."
+    source: { kind: authored }
+  - form: "pożyczały"
+    pl: "Siostry pożyczały sobie ubrania."
+    ru: "Сёстры одалживали друг другу одежду."
+    source: { kind: authored }
+  - form: "pożyczały"
+    pl: "Banki pożyczały chętnie."
+    ru: "Банки охотно давали в долг."
+    source: { kind: authored }
+  - form: "pożyczały"
+    pl: "Pożyczały książki od nauczycielki."
+    ru: "Они брали книги у учительницы."
+    source: { kind: authored }
+  - form: "pożyczałem"
+    pl: "Pożyczałem od kolegów na obiady."
+    ru: "Я занимал у коллег на обеды."
+    source: { kind: authored }
+  - form: "pożyczałem"
+    pl: "Pożyczałem bratu samochód."
+    ru: "Я одалживал брату машину."
+    source: { kind: authored }
+  - form: "pożyczałem"
+    pl: "Pożyczałem płyty z biblioteki."
+    ru: "Я брал диски в библиотеке."
+    source: { kind: authored }
+  - form: "pożyczałam"
+    pl: "Pożyczałam koleżance notatki."
+    ru: "Я одалживала подруге конспекты."
+    source: { kind: authored }
+  - form: "pożyczałam"
+    pl: "Pożyczałam od mamy na czynsz."
+    ru: "Я занимала у мамы на квартплату."
+    source: { kind: authored }
+  - form: "pożyczałam"
+    pl: "Pożyczałam sukienki na wesela."
+    ru: "Я брала платья на свадьбы."
+    source: { kind: authored }
+  - form: "pożyczałeś"
+    pl: "Pożyczałeś mu pieniądze?"
+    ru: "Ты давал ему деньги в долг?"
+    source: { kind: authored }
+  - form: "pożyczałeś"
+    pl: "Od kogo pożyczałeś?"
+    ru: "У кого ты занимал?"
+    source: { kind: authored }
+  - form: "pożyczałeś"
+    pl: "Pożyczałeś to auto?"
+    ru: "Ты брал эту машину?"
+    source: { kind: authored }
+  - form: "pożyczałaś"
+    pl: "Pożyczałaś jej sukienkę?"
+    ru: "Ты одалживала ей платье?"
+    source: { kind: authored }
+  - form: "pożyczałaś"
+    pl: "Pożyczałaś od sąsiadki?"
+    ru: "Ты занимала у соседки?"
+    source: { kind: authored }
+  - form: "pożyczałaś"
+    pl: "Pożyczałaś książki?"
+    ru: "Ты брала книги?"
+    source: { kind: authored }
+  - form: "pożyczaliśmy"
+    pl: "Pożyczaliśmy od banku na mieszkanie."
+    ru: "Мы брали в банке на квартиру."
+    source: { kind: authored }
+  - form: "pożyczaliśmy"
+    pl: "Pożyczaliśmy sobie rowery."
+    ru: "Мы одалживали друг другу велосипеды."
+    source: { kind: authored }
+  - form: "pożyczaliśmy"
+    pl: "Pożyczaliśmy sprzęt od klubu."
+    ru: "Мы брали снаряжение в клубе."
+    source: { kind: authored }
+  - form: "pożyczałyśmy"
+    pl: "Pożyczałyśmy sobie kosmetyki."
+    ru: "Мы одалживали друг другу косметику."
+    source: { kind: authored }
+  - form: "pożyczałyśmy"
+    pl: "Pożyczałyśmy od babci na wycieczki."
+    ru: "Мы занимали у бабушки на экскурсии."
+    source: { kind: authored }
+  - form: "pożyczałyśmy"
+    pl: "Pożyczałyśmy książki z biblioteki."
+    ru: "Мы брали книги в библиотеке."
+    source: { kind: authored }
+  - form: "pożyczaliście"
+    pl: "Pożyczaliście mu pieniądze?"
+    ru: "Вы давали ему деньги в долг?"
+    source: { kind: authored }
+  - form: "pożyczaliście"
+    pl: "Od kogo pożyczaliście?"
+    ru: "У кого вы занимали?"
+    source: { kind: authored }
+  - form: "pożyczaliście"
+    pl: "Pożyczaliście sobie auto?"
+    ru: "Вы одалживали друг другу машину?"
+    source: { kind: authored }
+  - form: "pożyczałyście"
+    pl: "Pożyczałyście jej sukienki?"
+    ru: "Вы одалживали ей платья?"
+    source: { kind: authored }
+  - form: "pożyczałyście"
+    pl: "Pożyczałyście od mamy?"
+    ru: "Вы занимали у мамы?"
+    source: { kind: authored }
+  - form: "pożyczałyście"
+    pl: "Pożyczałyście książki?"
+    ru: "Вы брали книги?"
+    source: { kind: authored }
+  - form: "pożyczałbym"
+    pl: "Nie pożyczałbym mu pieniędzy."
+    ru: "Я бы не давал ему денег в долг."
+    source: { kind: authored }
+  - form: "pożyczałbym"
+    pl: "Pożyczałbym książki z biblioteki."
+    ru: "Я бы брал книги в библиотеке."
+    source: { kind: authored }
+  - form: "pożyczałbym"
+    pl: "Nie pożyczałbym od obcych."
+    ru: "Я бы не занимал у чужих."
+    source: { kind: authored }
+  - form: "pożyczałabym"
+    pl: "Nie pożyczałabym mu auta."
+    ru: "Я бы не одалживала ему машину."
+    source: { kind: authored }
+  - form: "pożyczałabym"
+    pl: "Pożyczałabym sukienki od siostry."
+    ru: "Я бы брала платья у сестры."
+    source: { kind: authored }
+  - form: "pożyczałabym"
+    pl: "Pożyczałabym ci chętnie."
+    ru: "Я бы охотно тебе одалживала."
+    source: { kind: authored }
+  - form: "pożyczałbyś"
+    pl: "Pożyczałbyś mu pieniądze?"
+    ru: "Ты бы давал ему деньги в долг?"
+    source: { kind: authored }
+  - form: "pożyczałbyś"
+    pl: "Pożyczałbyś od banku?"
+    ru: "Ты бы брал в банке?"
+    source: { kind: authored }
+  - form: "pożyczałbyś"
+    pl: "Pożyczałbyś mi auto?"
+    ru: "Ты бы одалживал мне машину?"
+    source: { kind: authored }
+  - form: "pożyczałabyś"
+    pl: "Pożyczałabyś jej sukienkę?"
+    ru: "Ты бы одалживала ей платье?"
+    source: { kind: authored }
+  - form: "pożyczałabyś"
+    pl: "Pożyczałabyś od mamy?"
+    ru: "Ты бы занимала у мамы?"
+    source: { kind: authored }
+  - form: "pożyczałabyś"
+    pl: "Pożyczałabyś książki?"
+    ru: "Ты бы брала книги?"
+    source: { kind: authored }
+  - form: "pożyczałby"
+    pl: "Pożyczałby od wszystkich."
+    ru: "Он бы занимал у всех."
+    source: { kind: authored }
+  - form: "pożyczałby"
+    pl: "Bank pożyczałby chętniej."
+    ru: "Банк охотнее давал бы в долг."
+    source: { kind: authored }
+  - form: "pożyczałby"
+    pl: "Pożyczałby mi aparat."
+    ru: "Он бы одалживал мне фотоаппарат."
+    source: { kind: authored }
+  - form: "pożyczałaby"
+    pl: "Pożyczałaby sukienki."
+    ru: "Она бы брала платья."
+    source: { kind: authored }
+  - form: "pożyczałaby"
+    pl: "Pożyczałaby sąsiadom cukier."
+    ru: "Она бы одалживала соседям сахар."
+    source: { kind: authored }
+  - form: "pożyczałaby"
+    pl: "Biblioteka pożyczałaby więcej książek."
+    ru: "Библиотека выдавала бы больше книг."
+    source: { kind: authored }
+  - form: "pożyczałoby"
+    pl: "Państwo pożyczałoby od banków."
+    ru: "Государство занимало бы у банков."
+    source: { kind: authored }
+  - form: "pożyczałoby"
+    pl: "Dziecko pożyczałoby kredki."
+    ru: "Ребёнок брал бы карандаши."
+    source: { kind: authored }
+  - form: "pożyczałoby"
+    pl: "Miasto pożyczałoby na budowę."
+    ru: "Город занимал бы на строительство."
+    source: { kind: authored }
+  - form: "pożyczalibyśmy"
+    pl: "Pożyczalibyśmy od banku."
+    ru: "Мы бы брали в банке."
+    source: { kind: authored }
+  - form: "pożyczalibyśmy"
+    pl: "Pożyczalibyśmy sobie rowery."
+    ru: "Мы бы одалживали друг другу велосипеды."
+    source: { kind: authored }
+  - form: "pożyczalibyśmy"
+    pl: "Pożyczalibyśmy sprzęt."
+    ru: "Мы бы брали снаряжение."
+    source: { kind: authored }
+  - form: "pożyczałybyśmy"
+    pl: "Pożyczałybyśmy sobie kosmetyki."
+    ru: "Мы бы одалживали друг другу косметику."
+    source: { kind: authored }
+  - form: "pożyczałybyśmy"
+    pl: "Pożyczałybyśmy od babci."
+    ru: "Мы бы занимали у бабушки."
+    source: { kind: authored }
+  - form: "pożyczałybyśmy"
+    pl: "Pożyczałybyśmy książki."
+    ru: "Мы бы брали книги."
+    source: { kind: authored }
+  - form: "pożyczalibyście"
+    pl: "Pożyczalibyście mu pieniądze?"
+    ru: "Вы бы давали ему деньги в долг?"
+    source: { kind: authored }
+  - form: "pożyczalibyście"
+    pl: "Pożyczalibyście od banku?"
+    ru: "Вы бы брали в банке?"
+    source: { kind: authored }
+  - form: "pożyczalibyście"
+    pl: "Pożyczalibyście sobie auto?"
+    ru: "Вы бы одалживали друг другу машину?"
+    source: { kind: authored }
+  - form: "pożyczałybyście"
+    pl: "Pożyczałybyście jej sukienki?"
+    ru: "Вы бы одалживали ей платья?"
+    source: { kind: authored }
+  - form: "pożyczałybyście"
+    pl: "Pożyczałybyście od mamy?"
+    ru: "Вы бы занимали у мамы?"
+    source: { kind: authored }
+  - form: "pożyczałybyście"
+    pl: "Pożyczałybyście książki?"
+    ru: "Вы бы брали книги?"
+    source: { kind: authored }
+  - form: "pożyczaliby"
+    pl: "Pożyczaliby od rodziny."
+    ru: "Они бы занимали у родных."
+    source: { kind: authored }
+  - form: "pożyczaliby"
+    pl: "Pożyczaliby nam auto."
+    ru: "Они бы одалживали нам машину."
+    source: { kind: authored }
+  - form: "pożyczaliby"
+    pl: "Pożyczaliby sobie płyty."
+    ru: "Они бы одалживали друг другу диски."
+    source: { kind: authored }
+  - form: "pożyczałyby"
+    pl: "Siostry pożyczałyby sobie ubrania."
+    ru: "Сёстры одалживали бы друг другу одежду."
+    source: { kind: authored }
+  - form: "pożyczałyby"
+    pl: "Banki pożyczałyby chętniej."
+    ru: "Банки охотнее давали бы в долг."
+    source: { kind: authored }
+  - form: "pożyczałyby"
+    pl: "Pożyczałyby książki."
+    ru: "Они бы брали книги."
+    source: { kind: authored }
+  - form: "pożyczano"
+    pl: "Pożyczano sobie narzędzia."
+    ru: "Друг другу одалживали инструменты."
+    source: { kind: authored }
+  - form: "pożyczano"
+    pl: "Pożyczano pieniądze na procent."
+    ru: "Деньги давали в рост."
+    source: { kind: authored }
+  - form: "pożyczano"
+    pl: "W bibliotece pożyczano też płyty."
+    ru: "В библиотеке выдавали и диски."
+    source: { kind: authored }
+  - form: "pożyczając"
+    pl: "Pożyczając pieniądze, straciłem przyjaciela."
+    ru: "Давая деньги в долг, я потерял друга."
+    source: { kind: authored }
+  - form: "pożyczając"
+    pl: "Pożyczając książki, oszczędzam."
+    ru: "Беря книги в библиотеке, я экономлю."
+    source: { kind: authored }
+  - form: "pożyczając"
+    pl: "Pożyczając od banku, sprawdź oprocentowanie."
+    ru: "Беря кредит в банке, проверь процент."
+    source: { kind: authored }
+  - form: "pożyczający"
+    pl: "Pożyczający pieniądze bank stawia warunki."
+    ru: "Банк, дающий деньги в долг, ставит условия."
+    source: { kind: authored }
+  - form: "pożyczający"
+    pl: "Pożyczający ode mnie kolega nigdy nie oddaje."
+    ru: "Коллега, занимающий у меня, никогда не возвращает."
+    source: { kind: authored }
+  - form: "pożyczający"
+    pl: "To ktoś pożyczający na wieczne nieoddanie."
+    ru: "Это человек, берущий в долг без отдачи."
+    source: { kind: authored }
+  - form: "pożyczająca"
+    pl: "Pożyczająca książki biblioteka ma długie kolejki."
+    ru: "В библиотеке, выдающей книги, длинные очереди."
+    source: { kind: authored }
+  - form: "pożyczająca"
+    pl: "Pożyczająca sukienki siostra była hojna."
+    ru: "Сестра, одалживавшая платья, была щедрой."
+    source: { kind: authored }
+  - form: "pożyczająca"
+    pl: "Pożyczająca na procent firma zbankrutowała."
+    ru: "Фирма, дававшая деньги в рост, обанкротилась."
+    source: { kind: authored }
+  - form: "pożyczające"
+    pl: "Pożyczające pieniądze instytucje są kontrolowane."
+    ru: "Учреждения, дающие деньги в долг, контролируются."
+    source: { kind: authored }
+  - form: "pożyczające"
+    pl: "Pożyczające sprzęt koło sportowe jest popularne."
+    ru: "Спортивный клуб, выдающий снаряжение, популярен."
+    source: { kind: authored }
+  - form: "pożyczające"
+    pl: "Pożyczające od kolegów dziecko zostało upomniane."
+    ru: "Ребёнка, занимавшего у товарищей, отругали."
+    source: { kind: authored }
+  - form: "pożyczającego"
+    pl: "Warunki pożyczającego banku są twarde."
+    ru: "Условия банка-кредитора жёсткие."
+    source: { kind: authored }
+  - form: "pożyczającego"
+    pl: "Nie lubię pożyczającego bez oddawania kolegi."
+    ru: "Не люблю коллегу, который занимает без отдачи."
+    source: { kind: authored }
+  - form: "pożyczającego"
+    pl: "Nazwisko pożyczającego jest w umowie."
+    ru: "Фамилия заёмщика указана в договоре."
+    source: { kind: authored }
+  - form: "pożyczającej"
+    pl: "Regulamin pożyczającej książki biblioteki jest prosty."
+    ru: "Правила библиотеки, выдающей книги, просты."
+    source: { kind: authored }
+  - form: "pożyczającej"
+    pl: "Zaufanie pożyczającej pieniądze ciotki się skończyło."
+    ru: "Доверие тёти, одалживавшей деньги, кончилось."
+    source: { kind: authored }
+  - form: "pożyczającej"
+    pl: "Oferta pożyczającej firmy była podejrzana."
+    ru: "Предложение кредитующей фирмы было подозрительным."
+    source: { kind: authored }
+  - form: "pożyczającemu"
+    pl: "Pożyczającemu ode mnie bratu przypomniałem o długu."
+    ru: "Брату, занимавшему у меня, я напомнил о долге."
+    source: { kind: authored }
+  - form: "pożyczającemu"
+    pl: "Pożyczającemu pieniądze bankowi płaci się odsetki."
+    ru: "Банку, дающему в долг, платят проценты."
+    source: { kind: authored }
+  - form: "pożyczającemu"
+    pl: "Pożyczającemu sprzęt klubowi dziękujemy."
+    ru: "Благодарим клуб, выдающий снаряжение."
+    source: { kind: authored }
+  - form: "pożyczającą"
+    pl: "Znalazł firmę pożyczającą bez zaświadczeń."
+    ru: "Он нашёл фирму, дающую в долг без справок."
+    source: { kind: authored }
+  - form: "pożyczającą"
+    pl: "Ma siostrę pożyczającą mu ubrania."
+    ru: "У него сестра, одалживающая ему одежду."
+    source: { kind: authored }
+  - form: "pożyczającą"
+    pl: "Odwiedził bibliotekę pożyczającą gry planszowe."
+    ru: "Он посетил библиотеку, выдающую настольные игры."
+    source: { kind: authored }
+  - form: "pożyczających"
+    pl: "Liczba pożyczających w bankach rośnie."
+    ru: "Число берущих кредиты в банках растёт."
+    source: { kind: authored }
+  - form: "pożyczających"
+    pl: "Wśród pożyczających od niego był burmistrz."
+    ru: "Среди занимавших у него был мэр."
+    source: { kind: authored }
+  - form: "pożyczających"
+    pl: "Lista pożyczających książki jest długa."
+    ru: "Список берущих книги длинный."
+    source: { kind: authored }
+  - form: "pożyczającym"
+    pl: "Pożyczającym książki dzieciom dano zakładki."
+    ru: "Детям, бравшим книги, дали закладки."
+    source: { kind: authored }
+  - form: "pożyczającym"
+    pl: "Mówił o koledze pożyczającym bez oddawania."
+    ru: "Он говорил о коллеге, занимающем без отдачи."
+    source: { kind: authored }
+  - form: "pożyczającym"
+    pl: "Pożyczającym w banku grozi zadłużenie."
+    ru: "Берущим в банке грозит задолженность."
+    source: { kind: authored }
+  - form: "pożyczającymi"
+    pl: "Uważaj z pożyczającymi na procent."
+    ru: "Будь осторожен с ростовщиками."
+    source: { kind: authored }
+  - form: "pożyczającymi"
+    pl: "Współpracuje z pożyczającymi sprzęt firmami."
+    ru: "Он сотрудничает с фирмами, сдающими снаряжение напрокат."
+    source: { kind: authored }
+  - form: "pożyczającymi"
+    pl: "Rozmawiał z pożyczającymi książki czytelnikami."
+    ru: "Он говорил с читателями, бравшими книги."
+    source: { kind: authored }
+  - form: "pożyczany"
+    pl: "Samochód był pożyczany co weekend."
+    ru: "Машину одалживали каждые выходные."
+    source: { kind: authored }
+  - form: "pożyczany"
+    pl: "Ten film jest często pożyczany."
+    ru: "Этот фильм часто берут."
+    source: { kind: authored }
+  - form: "pożyczany"
+    pl: "Pożyczany od sąsiada młotek zginął."
+    ru: "Молоток, который брали у соседа, пропал."
+    source: { kind: authored }
+  - form: "pożyczana"
+    pl: "Książka jest pożyczana na dwa tygodnie."
+    ru: "Книгу выдают на две недели."
+    source: { kind: authored }
+  - form: "pożyczana"
+    pl: "Sukienka była pożyczana na każde wesele."
+    ru: "Платье брали на каждую свадьбу."
+    source: { kind: authored }
+  - form: "pożyczana"
+    pl: "Pożyczana od babci kurtka była za duża."
+    ru: "Куртка, которую брали у бабушки, была велика."
+    source: { kind: authored }
+  - form: "pożyczane"
+    pl: "Pieniądze są pożyczane na procent."
+    ru: "Деньги дают в рост."
+    source: { kind: authored }
+  - form: "pożyczane"
+    pl: "Narzędzia były pożyczane między sąsiadami."
+    ru: "Инструменты одалживали друг другу соседи."
+    source: { kind: authored }
+  - form: "pożyczane"
+    pl: "Pożyczane z angielskiego słowa szybko się przyjmują."
+    ru: "Слова, заимствованные из английского, быстро приживаются."
+    source: { kind: authored }
+  - form: "pożyczanego"
+    pl: "Zwrot pożyczanego sprzętu jest obowiązkowy."
+    ru: "Возврат взятого снаряжения обязателен."
+    source: { kind: authored }
+  - form: "pożyczanego"
+    pl: "Kwota pożyczanego kapitału rośnie."
+    ru: "Сумма заёмного капитала растёт."
+    source: { kind: authored }
+  - form: "pożyczanego"
+    pl: "Stan pożyczanego auta był dobry."
+    ru: "Состояние одалживаемой машины было хорошим."
+    source: { kind: authored }
+  - form: "pożyczanej"
+    pl: "Zwrot pożyczanej książki minął wczoraj."
+    ru: "Срок возврата книги истёк вчера."
+    source: { kind: authored }
+  - form: "pożyczanej"
+    pl: "Kwota pożyczanej sumy była duża."
+    ru: "Одалживаемая сумма была большой."
+    source: { kind: authored }
+  - form: "pożyczanej"
+    pl: "Stan pożyczanej sukienki się pogorszył."
+    ru: "Состояние одалживаемого платья ухудшилось."
+    source: { kind: authored }
+  - form: "pożyczanemu"
+    pl: "Pożyczanemu autu przybyło rys."
+    ru: "На одалживаемой машине прибавилось царапин."
+    source: { kind: authored }
+  - form: "pożyczanemu"
+    pl: "Pożyczanemu sprzętowi brakuje części."
+    ru: "Взятому снаряжению не хватает деталей."
+    source: { kind: authored }
+  - form: "pożyczanemu"
+    pl: "Pożyczanemu słowu nadano polską pisownię."
+    ru: "Заимствованному слову дали польское написание."
+    source: { kind: authored }
+  - form: "pożyczaną"
+    pl: "Oddał pożyczaną książkę."
+    ru: "Он вернул взятую книгу."
+    source: { kind: authored }
+  - form: "pożyczaną"
+    pl: "Zgubił pożyczaną od siostry parasolkę."
+    ru: "Он потерял зонтик, который брал у сестры."
+    source: { kind: authored }
+  - form: "pożyczaną"
+    pl: "Prał pożyczaną od brata kurtkę."
+    ru: "Он стирал куртку, которую брал у брата."
+    source: { kind: authored }
+  - form: "pożyczanych"
+    pl: "Liczba pożyczanych książek rośnie."
+    ru: "Число выдаваемых книг растёт."
+    source: { kind: authored }
+  - form: "pożyczanych"
+    pl: "Część pożyczanych pieniędzy wraca."
+    ru: "Часть одалживаемых денег возвращается."
+    source: { kind: authored }
+  - form: "pożyczanych"
+    pl: "Wśród pożyczanych słów jest wiele angielskich."
+    ru: "Среди заимствованных слов много английских."
+    source: { kind: authored }
+  - form: "pożyczanym"
+    pl: "Mówił o pożyczanym aucie."
+    ru: "Он говорил об одалживаемой машине."
+    source: { kind: authored }
+  - form: "pożyczanym"
+    pl: "W pożyczanym garniturze wyglądał śmiesznie."
+    ru: "В чужом костюме он выглядел смешно."
+    source: { kind: authored }
+  - form: "pożyczanym"
+    pl: "Pożyczanym książkom brakowało okładek."
+    ru: "У выдаваемых книг не хватало обложек."
+    source: { kind: authored }
+  - form: "pożyczanymi"
+    pl: "Jeździ pożyczanymi samochodami."
+    ru: "Он ездит на одалживаемых машинах."
+    source: { kind: authored }
+  - form: "pożyczanymi"
+    pl: "Płaci pożyczanymi pieniędzmi."
+    ru: "Он платит одолженными деньгами."
+    source: { kind: authored }
+  - form: "pożyczanymi"
+    pl: "Pisze pożyczanymi słowami."
+    ru: "Он пишет заимствованными словами."
+    source: { kind: authored }
+  - form: "pożyczanie"
+    pl: "Pożyczanie pieniędzy psuje przyjaźnie."
+    ru: "Деньги в долг портят дружбу."
+    source: { kind: authored }
+  - form: "pożyczanie"
+    pl: "Pożyczanie książek jest darmowe."
+    ru: "Выдача книг бесплатная."
+    source: { kind: authored }
+  - form: "pożyczanie"
+    pl: "Pożyczanie od banku wymaga zaświadczeń."
+    ru: "Чтобы взять кредит в банке, нужны справки."
+    source: { kind: authored }
+  - form: "pożyczania"
+    pl: "Zasady pożyczania książek są proste."
+    ru: "Правила выдачи книг просты."
+    source: { kind: authored }
+  - form: "pożyczania"
+    pl: "Ma zwyczaj pożyczania bez oddawania."
+    ru: "У него привычка брать без отдачи."
+    source: { kind: authored }
+  - form: "pożyczania"
+    pl: "Unikam pożyczania pieniędzy."
+    ru: "Я избегаю одалживать деньги."
+    source: { kind: authored }
+  - form: "pożyczaniu"
+    pl: "Mowa o pożyczaniu pieniędzy."
+    ru: "Речь о займах."
+    source: { kind: authored }
+  - form: "pożyczaniu"
+    pl: "Przy pożyczaniu sprzętu zostaw dowód."
+    ru: "Беря снаряжение, оставь паспорт."
+    source: { kind: authored }
+  - form: "pożyczaniu"
+    pl: "W pożyczaniu był bardzo ostrożny."
+    ru: "Давать в долг он был очень осторожен."
+    source: { kind: authored }
+  - form: "pożyczaniem"
+    pl: "Zajmuje się pożyczaniem pieniędzy."
+    ru: "Он занимается выдачей займов."
+    source: { kind: authored }
+  - form: "pożyczaniem"
+    pl: "Ma problem z pożyczaniem i oddawaniem."
+    ru: "У него проблемы с тем, чтобы брать и отдавать."
+    source: { kind: authored }
+  - form: "pożyczaniem"
+    pl: "Skończ z pożyczaniem moich rzeczy!"
+    ru: "Хватит брать мои вещи!"
+    source: { kind: authored }
