@@ -70,9 +70,9 @@ collocations:
   - { pl: "potrzebować leczenia", ru: "нуждаться в лечении" }
   - { pl: "wyleczyć", ru: "вылечить" }
 family:
-  - { pl: "lek", ru: "лекарство", relation: root }
-  - { pl: "lekarz", ru: "врач", relation: derived }
-  - { pl: "leczenie", ru: "лечение", relation: derived }
+  - { pl: "lek", ru: "лекарство", relation: root, id: lek }
+  - { pl: "lekarz", ru: "врач", relation: derived, id: lekarz }
+  - { pl: "leczenie", ru: "лечение", relation: derived, id: leczenie }
   - { pl: "wyleczyć", ru: "вылечить", relation: aspect, id: wyleczyc }
 etymology: "От lek «лекарство», праславянское *lěkъ — тот же корень, что в русских «лекарство», «лекарь» и «лечить»."
 memory: "leczyć — «лечить», и корень тот же: lek «лекарство». Два места, где легко ошибиться. Первое — управление: «лечиться ОТ чего-то» по-польски будет leczyć się NA coś, с предлогом na и винительным — leczyć się na gruźlicę. Второе — омоним: форма lecz это не только «лечи!», но и очень частый союз «но, а», и в тексте вам почти всегда попадётся именно он: Nie jestem lekarzem, lecz nauczycielem «Я не врач, а учитель»."

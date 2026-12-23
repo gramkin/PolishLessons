@@ -66,10 +66,10 @@ collocations:
   - { pl: "na teście", ru: "на тесте" }
   - { pl: "test krwi", ru: "анализ крови" }
 family:
-  - { pl: "egzamin", ru: "экзамен", relation: root }
-  - { pl: "sprawdzian", ru: "контрольная", relation: root }
-  - { pl: "testować", ru: "тестировать", relation: derived }
-  - { pl: "próba", ru: "проба, испытание", relation: root }
+  - { pl: "egzamin", ru: "экзамен", relation: root, id: egzamin }
+  - { pl: "sprawdzian", ru: "контрольная", relation: root, id: sprawdzian }
+  - { pl: "testować", ru: "тестировать", relation: derived, id: testowac }
+  - { pl: "próba", ru: "проба, испытание", relation: root, id: proba }
 etymology: "Из английского test, а туда — из латинского testum «глиняный сосуд для пробы металла»."
 memory: "test — «тест», но поляк различает три слова там, где русский часто берёт одно: test это тест или проверка, egzamin — экзамен с комиссией, а sprawdzian — школьная контрольная. Управление обычное: uczyć się do testu, ale na teście. И не забывайте техническое значение: przejść testy «пройти испытания»."
 idioms:

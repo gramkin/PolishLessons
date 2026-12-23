@@ -66,10 +66,10 @@ collocations:
   - { pl: "zeszłej nocy", ru: "прошлой ночью" }
   - { pl: "w zeszłym miesiącu", ru: "в прошлом месяце" }
 family:
-  - { pl: "zejść", ru: "сойти", relation: root }
-  - { pl: "ubiegły", ru: "прошлый", relation: root }
-  - { pl: "poprzedni", ru: "предыдущий", relation: root }
-  - { pl: "przeszłość", ru: "прошлое", relation: derived }
+  - { pl: "zejść", ru: "сойти", relation: root, id: zejsc }
+  - { pl: "ubiegły", ru: "прошлый", relation: root, id: ubiegly }
+  - { pl: "poprzedni", ru: "предыдущий", relation: root, id: poprzedni }
+  - { pl: "przeszłość", ru: "прошлое", relation: derived, id: przeszlosc }
 etymology: "От zejść «сойти, миновать», буквально «сошедший» — та же логика, что в русском «прошлый» от «пройти»."
 memory: "zeszły — «прошлый», и происходит оно от zejść «сойти», ровно как русское «прошлый» от «пройти». Ловушка в том, что формы zeszła и zeszli чаще оказываются прошедшим временем самого глагола: Ann zeszła na dół значит «Энн спустилась вниз». Прилагательное узнаётся по спутникам: zeszły tydzień, zeszła niedziela, zeszłej nocy."
 idioms:

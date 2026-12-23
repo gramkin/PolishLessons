@@ -56,8 +56,8 @@ collocations:
   - { pl: "nowe auto", ru: "новая машина" }
   - { pl: "samochód", ru: "автомобиль" }
 family:
-  - { pl: "samochód", ru: "автомобиль", relation: root }
-  - { pl: "autobus", ru: "автобус", relation: derived }
+  - { pl: "samochód", ru: "автомобиль", relation: root, id: samochod }
+  - { pl: "autobus", ru: "автобус", relation: derived, id: autobus }
   - { pl: "automobil", ru: "автомобиль (устар.)", relation: root }
 etymology: "Сокращение от automobil, из греческого autós «сам» и латинского mobilis «подвижный» — то же слово, что русское «авто»."
 memory: "auto — «машина», и главное отличие от русского в том, что польское слово склоняется: auta, autu, autem, w aucie, тогда как русское «авто» неизменяемо. Управление совпадает — jechać autem, творительный без предлога. Следите за чередованием в предложном: w aucie, с ci вместо t. Более официально то же самое будет samochód."

@@ -65,10 +65,10 @@ collocations:
   - { pl: "podać pacjentowi lek", ru: "дать пациенту лекарство" }
   - { pl: "przyjąć pacjenta", ru: "принять пациента" }
 family:
-  - { pl: "pacjentka", ru: "пациентка", relation: derived }
-  - { pl: "lekarz", ru: "врач", relation: root }
-  - { pl: "szpital", ru: "больница", relation: root }
-  - { pl: "przychodnia", ru: "поликлиника", relation: root }
+  - { pl: "pacjentka", ru: "пациентка", relation: derived, id: pacjentka }
+  - { pl: "lekarz", ru: "врач", relation: root, id: lekarz }
+  - { pl: "szpital", ru: "больница", relation: root, id: szpital }
+  - { pl: "przychodnia", ru: "поликлиника", relation: root, id: przychodnia }
 etymology: "Через немецкое Patient из латинского patiens «страдающий, терпящий» — то же заимствование, что русский «пациент»."
 memory: "pacjent — «пациент», и этимология у слова говорящая: латинское patiens значит «страдающий, терпящий», так что пациент буквально «тот, кто терпит». Та же идея, что в польском cierpieć, только корень другой. Управление привычное: leczyć pacjenta (винительный), но podać pacjentowi lek (дательный)."
 idioms:
