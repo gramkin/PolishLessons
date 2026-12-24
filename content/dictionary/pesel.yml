@@ -1,0 +1,98 @@
+# review
+id: pesel
+format: 2
+lemma: "PESEL"
+rank: 6989
+pos: noun
+pron: { cyr: "пэ́сэль" }
+senses:
+  - id: number
+    ru: "номер PESEL — личный идентификационный номер"
+    examples:
+      - pl: "Proszę podać swój PESEL."
+        ru: "Назовите, пожалуйста, свой номер PESEL."
+        source: { kind: authored }
+      - pl: "Numer PESEL ma jedenaście cyfr."
+        ru: "Номер PESEL состоит из одиннадцати цифр."
+        source: { kind: authored }
+      - pl: "Dziecko dostaje PESEL zaraz po urodzeniu."
+        ru: "Ребёнок получает номер PESEL сразу после рождения."
+        source: { kind: authored }
+      - pl: "Bez PESEL-u trudno załatwić cokolwiek w urzędzie."
+        ru: "Без номера PESEL трудно что-либо уладить в учреждении."
+        source: { kind: authored }
+  - id: register
+    ru: "PESEL — государственный реестр населения"
+    examples:
+      - pl: "Cudzoziemiec może złożyć wniosek o wpis do rejestru PESEL."
+        ru: "Иностранец может подать заявление о внесении в реестр PESEL."
+        source: { kind: authored }
+notes:
+  - { kind: usage, text: "PESEL — сокращение от Powszechny Elektroniczny System Ewidencji Ludności «Всеобщая электронная система учёта населения». Так называют и сам реестр, и личный номер в нём." }
+  - { kind: government, text: "Склоняется как мужской род: PESEL, PESEL-u, PESEL-owi, PESEL-em. Окончание пишется через дефис, потому что основа — аббревиатура. Можно и не склонять: numer PESEL, bez numeru PESEL." }
+  - { kind: usage, text: "Первые шесть цифр — дата рождения, предпоследняя показывает пол. Номер спрашивают у врача, в банке, в учреждении: Poproszę PESEL." }
+  - { kind: pronunciation, text: "Читается как слово, не по буквам: «пэ́сэль», с мягким л на конце." }
+collocations:
+  - { pl: "numer PESEL", ru: "номер PESEL" }
+  - { pl: "podać PESEL", ru: "назвать номер PESEL" }
+family:
+  - { pl: "dowód osobisty", ru: "удостоверение личности", relation: root, id: dowod-osobisty }
+etymology: "Аббревиатура от Powszechny Elektroniczny System Ewidencji Ludności «Всеобщая электронная система учёта населения», введённой в 1979 году."
+memory: "PESEL — личный номер поляка: 11 цифр, и начинается он с даты рождения."
+idioms:
+  - { pl: "numer PESEL", ru: "номер PESEL" }
+formExamplesSkip:
+  - { form: "PESEL-e", reason: "во множественном числе почти не употребляется: говорят numery PESEL" }
+  - { form: "PESEL-i", reason: "во множественном числе почти не употребляется: говорят numerów PESEL" }
+  - { form: "PESEL-om", reason: "во множественном числе почти не употребляется: говорят numerom PESEL" }
+  - { form: "PESEL-ami", reason: "во множественном числе почти не употребляется: говорят numerami PESEL" }
+  - { form: "PESEL-ach", reason: "во множественном числе почти не употребляется: говорят numerach PESEL" }
+formExamples:
+  - form: "PESEL"
+    pl: "Mój PESEL zaczyna się od dziewiątki."
+    ru: "Мой номер PESEL начинается с девятки."
+    source: { kind: authored }
+  - form: "PESEL"
+    pl: "Wpisz PESEL w formularzu."
+    ru: "Впиши номер PESEL в бланк."
+    source: { kind: authored }
+  - form: "PESEL"
+    pl: "Czy pamiętasz swój PESEL?"
+    ru: "Ты помнишь свой номер PESEL?"
+    source: { kind: authored }
+  - form: "PESEL-u"
+    pl: "Nie znam jego PESEL-u."
+    ru: "Я не знаю его номера PESEL."
+    source: { kind: authored }
+  - form: "PESEL-u"
+    pl: "W PESEL-u zapisana jest data urodzenia."
+    ru: "В номере PESEL записана дата рождения."
+    source: { kind: authored }
+  - form: "PESEL-u"
+    pl: "Lekarz poprosił o podanie PESEL-u."
+    ru: "Врач попросил назвать номер PESEL."
+    source: { kind: authored }
+  - form: "PESEL-owi"
+    pl: "Dzięki PESEL-owi urząd od razu znalazł moje dane."
+    ru: "Благодаря номеру PESEL учреждение сразу нашло мои данные."
+    source: { kind: authored }
+  - form: "PESEL-owi"
+    pl: "Przyjrzyj się PESEL-owi, a odgadniesz datę urodzenia."
+    ru: "Присмотрись к номеру PESEL, и угадаешь дату рождения."
+    source: { kind: authored }
+  - form: "PESEL-owi"
+    pl: "Temu PESEL-owi brakuje jednej cyfry."
+    ru: "В этом номере PESEL не хватает одной цифры."
+    source: { kind: authored }
+  - form: "PESEL-em"
+    pl: "Zaloguj się PESEL-em i hasłem."
+    ru: "Войди по номеру PESEL и паролю."
+    source: { kind: authored }
+  - form: "PESEL-em"
+    pl: "Każdy obywatel posługuje się swoim PESEL-em."
+    ru: "Каждый гражданин пользуется своим номером PESEL."
+    source: { kind: authored }
+  - form: "PESEL-em"
+    pl: "Co jest nie tak z tym PESEL-em?"
+    ru: "Что не так с этим номером PESEL?"
+    source: { kind: authored }
