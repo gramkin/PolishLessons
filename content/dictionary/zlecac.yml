@@ -1,0 +1,792 @@
+# review
+id: zlecac
+format: 2
+lemma: "zlecać"
+rank: 6970
+pos: verb
+aspect: imperf
+pron: { cyr: "зле́цаць" }
+senses:
+  - id: commission
+    ru: "поручать (komuś coś — кому-л. что-л.), заказывать (работу, услугу)"
+    examples:
+      - pl: "Firma zleca tłumaczenia zewnętrznym tłumaczom."
+        ru: "Фирма заказывает переводы внештатным переводчикам."
+        source: { kind: authored }
+      - pl: "Szef zawsze zleca mi najtrudniejsze zadania."
+        ru: "Шеф всегда поручает мне самые трудные задания."
+        source: { kind: authored }
+      - pl: "Nie zlecaj mu tego, on nie zdąży."
+        ru: "Не поручай ему это, он не успеет."
+        source: { kind: authored }
+  - id: order
+    ru: "назначать (обследование, лечение; о враче); давать распоряжение"
+    examples:
+      - pl: "Lekarz zleca badania krwi."
+        ru: "Врач назначает анализы крови."
+        source: { kind: authored }
+      - pl: "Sąd zleca biegłym przygotowanie opinii."
+        ru: "Суд поручает экспертам подготовить заключение."
+        source: { kind: authored }
+notes:
+  - { kind: usage, text: "ZLECAĆ KOMUŚ COŚ — «поручать кому-л. что-л.» (дательный + винительный): PRACOWNIKOM ZADANIA, FIRMIE REMONT. ZLECAĆ ZROBIENIE CZEGOŚ / ZLECAĆ, ŻEBY… — «поручать сделать». О враче — ZLECAĆ BADANIA / LEKI «назначать». Совершенный вид — ZLECIĆ." }
+  - { kind: usage, text: "Отсюда ZLECENIE «заказ, поручение»: UMOWA-ZLECENIE «договор подряда», PRACA NA ZLECENIE «работа по заказу», ZLECENIODAWCA «заказчик». Чередование C → Ć: ZLECIĆ — ZLECAĆ." }
+  - { kind: pronunciation, text: "Читается «зле́цаць»: ZLE — «зле», C — «ц», ударение на LE. ZLECAM — «зле́цам»." }
+collocations:
+  - { pl: "zlecać zadanie", ru: "поручать задание" }
+  - { pl: "zlecać badania", ru: "назначать обследование" }
+  - { pl: "zlecać usługę firmie", ru: "заказывать услугу фирме" }
+family:
+  - { pl: "zlecić", ru: "поручить, заказать", relation: aspect, id: zlecic }
+  - { pl: "zlecenie", ru: "заказ, поручение", relation: derived, id: zlecenie }
+etymology: "Z- + -LECAĆ, тот же корень, что в POLECAĆ «рекомендовать, поручать»."
+memory: "Zlecać — «поручать, заказывать» (zlecenie — «заказ»): firma zleca tłumaczenia zewnętrznym tłumaczom."
+idioms:
+  - { pl: "zlecać coś na zewnątrz", ru: "отдавать что-то на аутсорсинг" }
+formExamplesSkip:
+  - { form: "zlecani", reason: "мужско-личной формы нет: поручают задания и заказы, а не людей" }
+formExamples:
+  - form: "zlecać"
+    pl: "Wolę zlecać remonty fachowcom."
+    ru: "Ремонт я предпочитаю поручать мастерам."
+    source: { kind: authored }
+  - form: "zlecać"
+    pl: "Lekarz może zlecać dodatkowe badania."
+    ru: "Врач может назначать дополнительные обследования."
+    source: { kind: authored }
+  - form: "zlecać"
+    pl: "Firma przestała zlecać nam projekty."
+    ru: "Фирма перестала заказывать нам проекты."
+    source: { kind: authored }
+  - form: "zlecam"
+    pl: "Zlecam księgowość biuru rachunkowemu."
+    ru: "Бухгалтерию я поручаю бухгалтерской конторе."
+    source: { kind: authored }
+  - form: "zlecam"
+    pl: "Zlecam ci to zadanie."
+    ru: "Поручаю тебе это задание."
+    source: { kind: authored }
+  - form: "zlecam"
+    pl: "Zlecam sprzątanie firmie."
+    ru: "Уборку я заказываю фирме."
+    source: { kind: authored }
+  - form: "zlecasz"
+    pl: "Komu zlecasz tłumaczenia?"
+    ru: "Кому ты заказываешь переводы?"
+    source: { kind: authored }
+  - form: "zlecasz"
+    pl: "Zlecasz remont fachowcom?"
+    ru: "Ты поручаешь ремонт мастерам?"
+    source: { kind: authored }
+  - form: "zlecasz"
+    pl: "Czemu zlecasz to mnie?"
+    ru: "Почему ты поручаешь это мне?"
+    source: { kind: authored }
+  - form: "zleca"
+    pl: "Szef zawsze zleca mi najtrudniejsze zadania."
+    ru: "Шеф всегда поручает мне самые трудные задания."
+    source: { kind: authored }
+  - form: "zleca"
+    pl: "Lekarz zleca badania krwi."
+    ru: "Врач назначает анализы крови."
+    source: { kind: authored }
+  - form: "zleca"
+    pl: "Gmina zleca budowę drogi prywatnej firmie."
+    ru: "Гмина поручает строительство дороги частной фирме."
+    source: { kind: authored }
+  - form: "zlecamy"
+    pl: "Zlecamy druk ulotek drukarni."
+    ru: "Печать листовок мы заказываем типографии."
+    source: { kind: authored }
+  - form: "zlecamy"
+    pl: "Zlecamy transport firmie zewnętrznej."
+    ru: "Перевозку мы поручаем сторонней фирме."
+    source: { kind: authored }
+  - form: "zlecamy"
+    pl: "Zlecamy badania laboratorium."
+    ru: "Анализы мы заказываем лаборатории."
+    source: { kind: authored }
+  - form: "zlecacie"
+    pl: "Komu zlecacie tłumaczenia?"
+    ru: "Кому вы заказываете переводы?"
+    source: { kind: authored }
+  - form: "zlecacie"
+    pl: "Zlecacie sprzątanie?"
+    ru: "Вы заказываете уборку?"
+    source: { kind: authored }
+  - form: "zlecacie"
+    pl: "Zlecacie projekty na zewnątrz?"
+    ru: "Вы отдаёте проекты на сторону?"
+    source: { kind: authored }
+  - form: "zlecają"
+    pl: "Sądy zlecają biegłym przygotowanie opinii."
+    ru: "Суды поручают экспертам подготовить заключение."
+    source: { kind: authored }
+  - form: "zlecają"
+    pl: "Firmy zlecają tłumaczenia zewnętrznym tłumaczom."
+    ru: "Фирмы заказывают переводы внештатным переводчикам."
+    source: { kind: authored }
+  - form: "zlecają"
+    pl: "Rodzice zlecają dzieciom drobne prace."
+    ru: "Родители поручают детям мелкие дела."
+    source: { kind: authored }
+  - form: "zlecaj"
+    pl: "Nie zlecaj mu tego, on nie zdąży."
+    ru: "Не поручай ему это, он не успеет."
+    source: { kind: authored }
+  - form: "zlecaj"
+    pl: "Zlecaj zadania jasno i konkretnie."
+    ru: "Ставь задачи ясно и конкретно."
+    source: { kind: authored }
+  - form: "zlecaj"
+    pl: "Nie zlecaj wszystkiego jednej osobie."
+    ru: "Не поручай всё одному человеку."
+    source: { kind: authored }
+  - form: "zlecajmy"
+    pl: "Zlecajmy zadania sprawiedliwie."
+    ru: "Давайте распределять задания справедливо."
+    source: { kind: authored }
+  - form: "zlecajmy"
+    pl: "Zlecajmy remonty sprawdzonym firmom."
+    ru: "Давайте поручать ремонт проверенным фирмам."
+    source: { kind: authored }
+  - form: "zlecajmy"
+    pl: "Nie zlecajmy pracy na ostatnią chwilę."
+    ru: "Давайте не поручать работу в последний момент."
+    source: { kind: authored }
+  - form: "zlecajcie"
+    pl: "Zlecajcie tłumaczenia profesjonalistom."
+    ru: "Заказывайте переводы профессионалам."
+    source: { kind: authored }
+  - form: "zlecajcie"
+    pl: "Nie zlecajcie dzieciom niebezpiecznych prac."
+    ru: "Не поручайте детям опасную работу."
+    source: { kind: authored }
+  - form: "zlecajcie"
+    pl: "Zlecajcie zadania na piśmie."
+    ru: "Давайте поручения письменно."
+    source: { kind: authored }
+  - form: "zlecał"
+    pl: "Szef zlecał mi pilne sprawy."
+    ru: "Шеф поручал мне срочные дела."
+    source: { kind: authored }
+  - form: "zlecał"
+    pl: "Zlecał remonty znajomym."
+    ru: "Ремонт он поручал знакомым."
+    source: { kind: authored }
+  - form: "zlecał"
+    pl: "Lekarz zlecał coraz więcej badań."
+    ru: "Врач назначал всё больше обследований."
+    source: { kind: authored }
+  - form: "zlecała"
+    pl: "Zlecała sprzątanie firmie."
+    ru: "Уборку она заказывала фирме."
+    source: { kind: authored }
+  - form: "zlecała"
+    pl: "Dyrektorka zlecała nam raporty."
+    ru: "Директор поручала нам отчёты."
+    source: { kind: authored }
+  - form: "zlecała"
+    pl: "Zlecała szycie sukienek krawcowej."
+    ru: "Она заказывала платья у портнихи."
+    source: { kind: authored }
+  - form: "zlecało"
+    pl: "Ministerstwo zlecało badania instytutom."
+    ru: "Министерство заказывало исследования институтам."
+    source: { kind: authored }
+  - form: "zlecało"
+    pl: "Biuro zlecało tłumaczenia na zewnątrz."
+    ru: "Бюро отдавало переводы на сторону."
+    source: { kind: authored }
+  - form: "zlecało"
+    pl: "Wojsko zlecało produkcję broni prywatnym firmom."
+    ru: "Армия заказывала производство оружия частным фирмам."
+    source: { kind: authored }
+  - form: "zlecali"
+    pl: "Klienci zlecali nam strony internetowe."
+    ru: "Клиенты заказывали нам сайты."
+    source: { kind: authored }
+  - form: "zlecali"
+    pl: "Rodzice zlecali nam opiekę nad dziećmi."
+    ru: "Родители поручали нам присмотр за детьми."
+    source: { kind: authored }
+  - form: "zlecali"
+    pl: "Zlecali remonty bez umowy."
+    ru: "Они заказывали ремонт без договора."
+    source: { kind: authored }
+  - form: "zlecały"
+    pl: "Gminy zlecały budowę dróg."
+    ru: "Гмины заказывали строительство дорог."
+    source: { kind: authored }
+  - form: "zlecały"
+    pl: "Szkoły zlecały przewóz uczniów firmom."
+    ru: "Школы поручали перевозку учеников фирмам."
+    source: { kind: authored }
+  - form: "zlecały"
+    pl: "Gazety zlecały reportaże dziennikarzom."
+    ru: "Газеты заказывали репортажи журналистам."
+    source: { kind: authored }
+  - form: "zlecałem"
+    pl: "Zlecałem tłumaczenia znajomej."
+    ru: "Переводы я заказывал знакомой."
+    source: { kind: authored }
+  - form: "zlecałem"
+    pl: "Zlecałem pracownikom proste zadania."
+    ru: "Я поручал сотрудникам простые задания."
+    source: { kind: authored }
+  - form: "zlecałem"
+    pl: "Zlecałem naprawy w warsztacie."
+    ru: "Ремонт я заказывал в мастерской."
+    source: { kind: authored }
+  - form: "zlecałam"
+    pl: "Zlecałam sprzątanie co tydzień."
+    ru: "Я заказывала уборку каждую неделю."
+    source: { kind: authored }
+  - form: "zlecałam"
+    pl: "Zlecałam dzieciom drobne prace."
+    ru: "Я поручала детям мелкие дела."
+    source: { kind: authored }
+  - form: "zlecałam"
+    pl: "Zlecałam badania w prywatnej klinice."
+    ru: "Анализы я заказывала в частной клинике."
+    source: { kind: authored }
+  - form: "zlecałeś"
+    pl: "Zlecałeś to komuś?"
+    ru: "Ты кому-то это поручал?"
+    source: { kind: authored }
+  - form: "zlecałeś"
+    pl: "Komu zlecałeś remont?"
+    ru: "Кому ты поручал ремонт?"
+    source: { kind: authored }
+  - form: "zlecałeś"
+    pl: "Zlecałeś tłumaczenia?"
+    ru: "Ты заказывал переводы?"
+    source: { kind: authored }
+  - form: "zlecałaś"
+    pl: "Zlecałaś sprzątanie?"
+    ru: "Ты заказывала уборку?"
+    source: { kind: authored }
+  - form: "zlecałaś"
+    pl: "Komu zlecałaś szycie?"
+    ru: "Кому ты заказывала шитьё?"
+    source: { kind: authored }
+  - form: "zlecałaś"
+    pl: "Zlecałaś to dzieciom?"
+    ru: "Ты поручала это детям?"
+    source: { kind: authored }
+  - form: "zlecaliśmy"
+    pl: "Zlecaliśmy transport firmie zewnętrznej."
+    ru: "Мы поручали перевозку сторонней фирме."
+    source: { kind: authored }
+  - form: "zlecaliśmy"
+    pl: "Zlecaliśmy projekty grafikom."
+    ru: "Мы заказывали проекты дизайнерам."
+    source: { kind: authored }
+  - form: "zlecaliśmy"
+    pl: "Zlecaliśmy badania laboratorium."
+    ru: "Мы заказывали анализы в лаборатории."
+    source: { kind: authored }
+  - form: "zlecałyśmy"
+    pl: "Zlecałyśmy sprzątanie."
+    ru: "Мы заказывали уборку."
+    source: { kind: authored }
+  - form: "zlecałyśmy"
+    pl: "Zlecałyśmy szycie sukienek."
+    ru: "Мы заказывали пошив платьев."
+    source: { kind: authored }
+  - form: "zlecałyśmy"
+    pl: "Zlecałyśmy zadania stażystkom."
+    ru: "Мы поручали задания стажёркам."
+    source: { kind: authored }
+  - form: "zlecaliście"
+    pl: "Zlecaliście remont?"
+    ru: "Вы заказывали ремонт?"
+    source: { kind: authored }
+  - form: "zlecaliście"
+    pl: "Komu zlecaliście tłumaczenia?"
+    ru: "Кому вы заказывали переводы?"
+    source: { kind: authored }
+  - form: "zlecaliście"
+    pl: "Zlecaliście transport?"
+    ru: "Вы заказывали перевозку?"
+    source: { kind: authored }
+  - form: "zlecałyście"
+    pl: "Zlecałyście sprzątanie?"
+    ru: "Вы заказывали уборку?"
+    source: { kind: authored }
+  - form: "zlecałyście"
+    pl: "Zlecałyście szycie?"
+    ru: "Вы заказывали шитьё?"
+    source: { kind: authored }
+  - form: "zlecałyście"
+    pl: "Komu zlecałyście zadania?"
+    ru: "Кому вы поручали задания?"
+    source: { kind: authored }
+  - form: "zlecałbym"
+    pl: "Zlecałbym remonty fachowcom."
+    ru: "Я бы поручал ремонт мастерам."
+    source: { kind: authored }
+  - form: "zlecałbym"
+    pl: "Nie zlecałbym mu tak ważnych spraw."
+    ru: "Я бы не поручал ему такие важные дела."
+    source: { kind: authored }
+  - form: "zlecałbym"
+    pl: "Zlecałbym tłumaczenia profesjonalistom."
+    ru: "Я бы заказывал переводы профессионалам."
+    source: { kind: authored }
+  - form: "zlecałabym"
+    pl: "Zlecałabym sprzątanie firmie."
+    ru: "Я бы заказывала уборку фирме."
+    source: { kind: authored }
+  - form: "zlecałabym"
+    pl: "Nie zlecałabym dzieciom tej pracy."
+    ru: "Я бы не поручала детям эту работу."
+    source: { kind: authored }
+  - form: "zlecałabym"
+    pl: "Zlecałabym badania częściej."
+    ru: "Я бы чаще назначала обследования."
+    source: { kind: authored }
+  - form: "zlecałbyś"
+    pl: "Zlecałbyś to komuś?"
+    ru: "Ты бы кому-то это поручал?"
+    source: { kind: authored }
+  - form: "zlecałbyś"
+    pl: "Zlecałbyś remont?"
+    ru: "Ты бы заказывал ремонт?"
+    source: { kind: authored }
+  - form: "zlecałbyś"
+    pl: "Zlecałbyś tłumaczenia?"
+    ru: "Ты бы заказывал переводы?"
+    source: { kind: authored }
+  - form: "zlecałabyś"
+    pl: "Zlecałabyś sprzątanie?"
+    ru: "Ты бы заказывала уборку?"
+    source: { kind: authored }
+  - form: "zlecałabyś"
+    pl: "Zlecałabyś szycie?"
+    ru: "Ты бы заказывала шитьё?"
+    source: { kind: authored }
+  - form: "zlecałabyś"
+    pl: "Zlecałabyś to dzieciom?"
+    ru: "Ты бы поручала это детям?"
+    source: { kind: authored }
+  - form: "zlecałby"
+    pl: "Szef zlecałby nam pilne sprawy."
+    ru: "Шеф поручал бы нам срочные дела."
+    source: { kind: authored }
+  - form: "zlecałby"
+    pl: "Lekarz zlecałby badania."
+    ru: "Врач назначал бы обследования."
+    source: { kind: authored }
+  - form: "zlecałby"
+    pl: "Zlecałby remonty znajomym."
+    ru: "Он бы поручал ремонт знакомым."
+    source: { kind: authored }
+  - form: "zlecałaby"
+    pl: "Dyrektorka zlecałaby raporty."
+    ru: "Директор поручала бы отчёты."
+    source: { kind: authored }
+  - form: "zlecałaby"
+    pl: "Zlecałaby sprzątanie."
+    ru: "Она бы заказывала уборку."
+    source: { kind: authored }
+  - form: "zlecałaby"
+    pl: "Gmina zlecałaby budowę."
+    ru: "Гмина заказывала бы строительство."
+    source: { kind: authored }
+  - form: "zlecałoby"
+    pl: "Ministerstwo zlecałoby badania."
+    ru: "Министерство заказывало бы исследования."
+    source: { kind: authored }
+  - form: "zlecałoby"
+    pl: "Biuro zlecałoby tłumaczenia."
+    ru: "Бюро заказывало бы переводы."
+    source: { kind: authored }
+  - form: "zlecałoby"
+    pl: "Wojsko zlecałoby produkcję."
+    ru: "Армия заказывала бы производство."
+    source: { kind: authored }
+  - form: "zlecalibyśmy"
+    pl: "Zlecalibyśmy transport."
+    ru: "Мы бы заказывали перевозку."
+    source: { kind: authored }
+  - form: "zlecalibyśmy"
+    pl: "Zlecalibyśmy remonty."
+    ru: "Мы бы заказывали ремонт."
+    source: { kind: authored }
+  - form: "zlecalibyśmy"
+    pl: "Zlecalibyśmy badania."
+    ru: "Мы бы заказывали анализы."
+    source: { kind: authored }
+  - form: "zlecałybyśmy"
+    pl: "Zlecałybyśmy sprzątanie."
+    ru: "Мы бы заказывали уборку."
+    source: { kind: authored }
+  - form: "zlecałybyśmy"
+    pl: "Zlecałybyśmy szycie."
+    ru: "Мы бы заказывали шитьё."
+    source: { kind: authored }
+  - form: "zlecałybyśmy"
+    pl: "Zlecałybyśmy zadania."
+    ru: "Мы бы поручали задания."
+    source: { kind: authored }
+  - form: "zlecalibyście"
+    pl: "Zlecalibyście remont?"
+    ru: "Вы бы заказывали ремонт?"
+    source: { kind: authored }
+  - form: "zlecalibyście"
+    pl: "Zlecalibyście tłumaczenia?"
+    ru: "Вы бы заказывали переводы?"
+    source: { kind: authored }
+  - form: "zlecalibyście"
+    pl: "Zlecalibyście transport?"
+    ru: "Вы бы заказывали перевозку?"
+    source: { kind: authored }
+  - form: "zlecałybyście"
+    pl: "Zlecałybyście sprzątanie?"
+    ru: "Вы бы заказывали уборку?"
+    source: { kind: authored }
+  - form: "zlecałybyście"
+    pl: "Zlecałybyście szycie?"
+    ru: "Вы бы заказывали шитьё?"
+    source: { kind: authored }
+  - form: "zlecałybyście"
+    pl: "Zlecałybyście zadania?"
+    ru: "Вы бы поручали задания?"
+    source: { kind: authored }
+  - form: "zlecaliby"
+    pl: "Klienci zlecaliby nam projekty."
+    ru: "Клиенты заказывали бы нам проекты."
+    source: { kind: authored }
+  - form: "zlecaliby"
+    pl: "Rodzice zlecaliby nam opiekę."
+    ru: "Родители поручали бы нам присмотр."
+    source: { kind: authored }
+  - form: "zlecaliby"
+    pl: "Zlecaliby remonty."
+    ru: "Они бы заказывали ремонт."
+    source: { kind: authored }
+  - form: "zlecałyby"
+    pl: "Gminy zlecałyby budowę dróg."
+    ru: "Гмины заказывали бы строительство дорог."
+    source: { kind: authored }
+  - form: "zlecałyby"
+    pl: "Szkoły zlecałyby przewóz."
+    ru: "Школы заказывали бы перевозку."
+    source: { kind: authored }
+  - form: "zlecałyby"
+    pl: "Gazety zlecałyby reportaże."
+    ru: "Газеты заказывали бы репортажи."
+    source: { kind: authored }
+  - form: "zlecano"
+    pl: "Prace zlecano najtańszej firmie."
+    ru: "Работы поручали самой дешёвой фирме."
+    source: { kind: authored }
+  - form: "zlecano"
+    pl: "Pacjentom zlecano kolejne badania."
+    ru: "Пациентам назначали новые обследования."
+    source: { kind: authored }
+  - form: "zlecano"
+    pl: "Tłumaczenia zlecano na zewnątrz."
+    ru: "Переводы отдавали на сторону."
+    source: { kind: authored }
+  - form: "zlecając"
+    pl: "Zlecając remont, podpisz umowę."
+    ru: "Заказывая ремонт, подпиши договор."
+    source: { kind: authored }
+  - form: "zlecając"
+    pl: "Zlecając zadanie, określ termin."
+    ru: "Поручая задание, назначь срок."
+    source: { kind: authored }
+  - form: "zlecając"
+    pl: "Lekarz, zlecając badania, wyjaśnił ich cel."
+    ru: "Назначая обследования, врач объяснил их цель."
+    source: { kind: authored }
+  - form: "zlecający"
+    pl: "Zlecający prace inwestor płaci z góry."
+    ru: "Инвестор, заказывающий работы, платит вперёд."
+    source: { kind: authored }
+  - form: "zlecający"
+    pl: "Zlecający badania lekarz podpisał skierowanie."
+    ru: "Врач, назначавший обследования, подписал направление."
+    source: { kind: authored }
+  - form: "zlecający"
+    pl: "Zlecający zadanie kierownik wyszedł."
+    ru: "Руководитель, поручавший задание, вышел."
+    source: { kind: authored }
+  - form: "zlecająca"
+    pl: "Zlecająca tłumaczenia firma płaciła w terminie."
+    ru: "Фирма, заказывавшая перевод, платила в срок."
+    source: { kind: authored }
+  - form: "zlecająca"
+    pl: "Zlecająca zadania dyrektorka była wymagająca."
+    ru: "Директор, поручавшая задания, была требовательной."
+    source: { kind: authored }
+  - form: "zlecająca"
+    pl: "Zlecająca remont gmina wybrała wykonawcę."
+    ru: "Гмина, заказывавшая ремонт, выбрала подрядчика."
+    source: { kind: authored }
+  - form: "zlecające"
+    pl: "Zlecające projekty biuro szukało grafików."
+    ru: "Бюро, заказывавшее проекты, искало дизайнеров."
+    source: { kind: authored }
+  - form: "zlecające"
+    pl: "Zlecające badania ministerstwo czekało na wyniki."
+    ru: "Министерство, заказывавшее исследования, ждало результатов."
+    source: { kind: authored }
+  - form: "zlecające"
+    pl: "Zlecające prace przedsiębiorstwo miało długi."
+    ru: "У предприятия, заказывавшего работы, были долги."
+    source: { kind: authored }
+  - form: "zlecającego"
+    pl: "Dane zlecającego klienta są w umowie."
+    ru: "Данные клиента-заказчика указаны в договоре."
+    source: { kind: authored }
+  - form: "zlecającego"
+    pl: "Podpis zlecającego badanie lekarza jest wymagany."
+    ru: "Требуется подпись врача, назначающего обследование."
+    source: { kind: authored }
+  - form: "zlecającego"
+    pl: "Oczekiwania zlecającego prace inwestora były wysokie."
+    ru: "Ожидания инвестора, заказывавшего работы, были высокими."
+    source: { kind: authored }
+  - form: "zlecającej"
+    pl: "Pieczątka zlecającej firmy była na dokumencie."
+    ru: "На документе стояла печать фирмы-заказчика."
+    source: { kind: authored }
+  - form: "zlecającej"
+    pl: "Uwagi zlecającej tłumaczenie agencji poprawiono."
+    ru: "Замечания агентства, заказывавшего перевод, учли."
+    source: { kind: authored }
+  - form: "zlecającej"
+    pl: "Wymagania zlecającej strony były jasne."
+    ru: "Требования стороны-заказчика были ясными."
+    source: { kind: authored }
+  - form: "zlecającemu"
+    pl: "Zlecającemu remont klientowi wysłano wycenę."
+    ru: "Клиенту, заказывавшему ремонт, отправили смету."
+    source: { kind: authored }
+  - form: "zlecającemu"
+    pl: "Zlecającemu badania lekarzowi przesłano wyniki."
+    ru: "Врачу, назначавшему обследования, отправили результаты."
+    source: { kind: authored }
+  - form: "zlecającemu"
+    pl: "Zlecającemu prace inwestorowi przedstawiono plan."
+    ru: "Инвестору, заказывавшему работы, представили план."
+    source: { kind: authored }
+  - form: "zlecającą"
+    pl: "Wybrał firmę zlecającą najwięcej prac."
+    ru: "Он выбрал фирму, которая заказывала больше всего работ."
+    source: { kind: authored }
+  - form: "zlecającą"
+    pl: "Przeprosił agencję zlecającą tłumaczenie."
+    ru: "Он извинился перед агентством, заказывавшим перевод."
+    source: { kind: authored }
+  - form: "zlecającą"
+    pl: "Spotkał się ze stroną zlecającą usługę."
+    ru: "Он встретился со стороной-заказчиком услуги."
+    source: { kind: authored }
+  - form: "zlecających"
+    pl: "Liczba zlecających tłumaczenia firm rośnie."
+    ru: "Число фирм, заказывающих переводы, растёт."
+    source: { kind: authored }
+  - form: "zlecających"
+    pl: "Wśród zlecających badania lekarzy był mój ojciec."
+    ru: "Среди врачей, назначавших обследования, был мой отец."
+    source: { kind: authored }
+  - form: "zlecających"
+    pl: "Lista zlecających prace gmin jest długa."
+    ru: "Список гмин, заказывающих работы, длинный."
+    source: { kind: authored }
+  - form: "zlecającym"
+    pl: "Zlecającym prace klientom dajemy rabat."
+    ru: "Клиентам, заказывающим работы, мы даём скидку."
+    source: { kind: authored }
+  - form: "zlecającym"
+    pl: "Mówił o inwestorze zlecającym budowę."
+    ru: "Он говорил об инвесторе, заказывающем строительство."
+    source: { kind: authored }
+  - form: "zlecającym"
+    pl: "Zlecającym badania lekarzom przesłano wytyczne."
+    ru: "Врачам, назначающим обследования, разослали рекомендации."
+    source: { kind: authored }
+  - form: "zlecającymi"
+    pl: "Współpracował ze zlecającymi tłumaczenia firmami."
+    ru: "Он сотрудничал с фирмами, заказывавшими переводы."
+    source: { kind: authored }
+  - form: "zlecającymi"
+    pl: "Negocjował ze zlecającymi prace inwestorami."
+    ru: "Он вёл переговоры с инвесторами, заказывавшими работы."
+    source: { kind: authored }
+  - form: "zlecającymi"
+    pl: "Rozmawiał ze zlecającymi badania lekarzami."
+    ru: "Он разговаривал с врачами, назначавшими обследования."
+    source: { kind: authored }
+  - form: "zlecany"
+    pl: "Remont jest zlecany najtańszej firmie."
+    ru: "Ремонт поручают самой дешёвой фирме."
+    source: { kind: authored }
+  - form: "zlecany"
+    pl: "Transport był zlecany przewoźnikom."
+    ru: "Перевозку поручали перевозчикам."
+    source: { kind: authored }
+  - form: "zlecany"
+    pl: "Zlecany na zewnątrz projekt się opóźniał."
+    ru: "Проект, который отдавали на сторону, задерживался."
+    source: { kind: authored }
+  - form: "zlecana"
+    pl: "Praca jest zlecana na podstawie umowy."
+    ru: "Работу поручают на основании договора."
+    source: { kind: authored }
+  - form: "zlecana"
+    pl: "Ochrona była zlecana prywatnej agencji."
+    ru: "Охрану поручали частному агентству."
+    source: { kind: authored }
+  - form: "zlecana"
+    pl: "Zlecana przez lekarza dieta jest surowa."
+    ru: "Диета, которую назначает врач, строгая."
+    source: { kind: authored }
+  - form: "zlecane"
+    pl: "Badania są zlecane przez lekarza."
+    ru: "Обследования назначает врач."
+    source: { kind: authored }
+  - form: "zlecane"
+    pl: "Tłumaczenia były zlecane biurom."
+    ru: "Переводы заказывали бюро."
+    source: { kind: authored }
+  - form: "zlecane"
+    pl: "Zlecane przez gminę prace trwają rok."
+    ru: "Работы, которые заказывает гмина, длятся год."
+    source: { kind: authored }
+  - form: "zlecanego"
+    pl: "Koszt zlecanego remontu jest wysoki."
+    ru: "Стоимость заказываемого ремонта высока."
+    source: { kind: authored }
+  - form: "zlecanego"
+    pl: "Termin zlecanego zadania minął."
+    ru: "Срок поручаемого задания истёк."
+    source: { kind: authored }
+  - form: "zlecanego"
+    pl: "Zakres zlecanego badania jest szeroki."
+    ru: "Объём назначаемого обследования большой."
+    source: { kind: authored }
+  - form: "zlecanej"
+    pl: "Cena zlecanej usługi wzrosła."
+    ru: "Цена заказываемой услуги выросла."
+    source: { kind: authored }
+  - form: "zlecanej"
+    pl: "Zakres zlecanej pracy był niejasny."
+    ru: "Объём поручаемой работы был неясен."
+    source: { kind: authored }
+  - form: "zlecanej"
+    pl: "Jakość zlecanej ochrony była niska."
+    ru: "Качество заказываемой охраны было низким."
+    source: { kind: authored }
+  - form: "zlecanemu"
+    pl: "Zlecanemu projektowi brakowało budżetu."
+    ru: "Заказываемому проекту не хватало бюджета."
+    source: { kind: authored }
+  - form: "zlecanemu"
+    pl: "Zlecanemu badaniu towarzyszy ankieta."
+    ru: "К назначаемому обследованию прилагается анкета."
+    source: { kind: authored }
+  - form: "zlecanemu"
+    pl: "Zlecanemu remontowi przyjrzał się inspektor."
+    ru: "Заказываемый ремонт проверил инспектор."
+    source: { kind: authored }
+  - form: "zlecaną"
+    pl: "Wykonał pracę zlecaną przez szefa."
+    ru: "Он выполнил работу, которую поручал шеф."
+    source: { kind: authored }
+  - form: "zlecaną"
+    pl: "Opisał usługę zlecaną na zewnątrz."
+    ru: "Он описал услугу, которую заказывают на стороне."
+    source: { kind: authored }
+  - form: "zlecaną"
+    pl: "Stosował dietę zlecaną przez lekarza."
+    ru: "Он соблюдал диету, которую назначал врач."
+    source: { kind: authored }
+  - form: "zlecanych"
+    pl: "Liczba zlecanych badań rośnie."
+    ru: "Число назначаемых обследований растёт."
+    source: { kind: authored }
+  - form: "zlecanych"
+    pl: "Lista zlecanych zadań jest długa."
+    ru: "Список поручаемых заданий длинный."
+    source: { kind: authored }
+  - form: "zlecanych"
+    pl: "Koszt zlecanych tłumaczeń spadł."
+    ru: "Стоимость заказываемых переводов снизилась."
+    source: { kind: authored }
+  - form: "zlecanym"
+    pl: "Mówił o zlecanym projekcie."
+    ru: "Он говорил о заказываемом проекте."
+    source: { kind: authored }
+  - form: "zlecanym"
+    pl: "W zlecanym badaniu wykryto błąd."
+    ru: "В назначаемом обследовании нашли ошибку."
+    source: { kind: authored }
+  - form: "zlecanym"
+    pl: "Zlecanym pracom brakowało nadzoru."
+    ru: "Заказываемым работам не хватало надзора."
+    source: { kind: authored }
+  - form: "zlecanymi"
+    pl: "Zajmował się zlecanymi tłumaczeniami."
+    ru: "Он занимался заказываемыми переводами."
+    source: { kind: authored }
+  - form: "zlecanymi"
+    pl: "Nie nadążał ze zlecanymi zadaniami."
+    ru: "Он не успевал с поручаемыми заданиями."
+    source: { kind: authored }
+  - form: "zlecanymi"
+    pl: "Zarządzał zlecanymi na zewnątrz projektami."
+    ru: "Он руководил проектами, которые отдавали на сторону."
+    source: { kind: authored }
+  - form: "zlecanie"
+    pl: "Zlecanie prac na zewnątrz obniża koszty."
+    ru: "Передача работ на сторону снижает расходы."
+    source: { kind: authored }
+  - form: "zlecanie"
+    pl: "Zlecanie badań bez potrzeby to marnotrawstwo."
+    ru: "Назначать обследования без надобности — расточительство."
+    source: { kind: authored }
+  - form: "zlecanie"
+    pl: "Zlecanie zadań wymaga zaufania."
+    ru: "Чтобы поручать задания, нужно доверие."
+    source: { kind: authored }
+  - form: "zlecania"
+    pl: "Zasady zlecania usług są w regulaminie."
+    ru: "Правила заказа услуг — в регламенте."
+    source: { kind: authored }
+  - form: "zlecania"
+    pl: "Unikał zlecania pracy na ostatnią chwilę."
+    ru: "Он старался не поручать работу в последний момент."
+    source: { kind: authored }
+  - form: "zlecania"
+    pl: "Koszt zlecania tłumaczeń rośnie."
+    ru: "Стоимость заказа переводов растёт."
+    source: { kind: authored }
+  - form: "zlecaniu"
+    pl: "Mowa o zlecaniu prac podwykonawcom."
+    ru: "Речь о передаче работ субподрядчикам."
+    source: { kind: authored }
+  - form: "zlecaniu"
+    pl: "Przy zlecaniu remontu podpisz umowę."
+    ru: "Заказывая ремонт, подпиши договор."
+    source: { kind: authored }
+  - form: "zlecaniu"
+    pl: "W zlecaniu zadań był sprawiedliwy."
+    ru: "Распределяя задания, он был справедлив."
+    source: { kind: authored }
+  - form: "zlecaniem"
+    pl: "Zajmuje się zlecaniem przewozów."
+    ru: "Он занимается заказом перевозок."
+    source: { kind: authored }
+  - form: "zlecaniem"
+    pl: "Miał problem ze zlecaniem zadań innym."
+    ru: "Ему было трудно поручать задания другим."
+    source: { kind: authored }
+  - form: "zlecaniem"
+    pl: "Zwlekał ze zlecaniem remontu."
+    ru: "Он тянул с заказом ремонта."
+    source: { kind: authored }
