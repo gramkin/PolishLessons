@@ -16,8 +16,11 @@ const bundle = loadContent(resolve(process.cwd(), 'content'))
 // frequency file disables the cross-check entirely, as before.
 const rankedEntries = readRegistry(DATA.ranked)
 const ranked = rankedEntries.length > 0 ? [...rankedEntries, ...readRegistry(DATA.words)] : null
+// A lesson word that is a form of a carded word (`card: chociaz`) is covered by that card.
 const lessonWordIds = bundle.words.flatMap((file) =>
-  ((file.data as { words?: { id: string }[] })?.words ?? []).map((w) => w.id),
+  ((file.data as { words?: { id: string; card?: string }[] })?.words ?? []).map(
+    (w) => w.card ?? w.id,
+  ),
 )
 // Every exclusion must say why it is one, so the registry can be checked rather than
 // read: the prose stays in YAML comments, the machine-readable reason lives beside it.

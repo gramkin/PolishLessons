@@ -2,6 +2,7 @@ import {
   CARD_FORMAT,
   GRAM_NUMBERS,
   cardSchema,
+  columnNumbers,
   formSlots,
   formsFileSchema,
   rowAliases,
@@ -9,6 +10,7 @@ import {
   type Card,
   type FormSlot,
   type FormsFile,
+  type GramNumber,
 } from '../../shared/dictionary'
 import {
   AGLT_SUFFIXES,
@@ -231,10 +233,13 @@ export function validateDictionary(
           }
         }
       }
+      // An address tagged for an alias row («Drogi Janie!» in an adjective's «Звательный»)
+      // illustrates that row alone: it counts toward neither the form nor its other rows.
+      const isAddress = (entry: { cell?: string }) => !!entry.cell && aliases.has(entry.cell)
       const seen = new Map<string, number>()
       const sentences = new Set<string>()
       for (const entry of card.formExamples) {
-        seen.set(entry.form, (seen.get(entry.form) ?? 0) + 1)
+        if (!isAddress(entry)) seen.set(entry.form, (seen.get(entry.form) ?? 0) + 1)
         const key = `${entry.form}|${entry.pl.toLowerCase()}`
         if (sentences.has(key)) {
           errors.push(`${path}: formExamples repeats "${entry.pl}" for "${entry.form}"`)
@@ -246,11 +251,6 @@ export function validateDictionary(
         if (entry.cell && !rowsByForm.get(entry.form)?.has(entry.cell)) {
           errors.push(
             `${path}: form example "${entry.pl}" is tagged "${entry.cell}", a row that does not hold "${entry.form}"`,
-          )
-        } else if (entry.cell && aliases.has(entry.cell)) {
-          const target = aliases.get(entry.cell)
-          errors.push(
-            `${path}: form example "${entry.pl}" is tagged "${entry.cell}", which repeats "${target}"; tag it "${target}"`,
           )
         }
         if (!formInSentence(entry.pl, entry.form)) {
@@ -275,18 +275,14 @@ export function validateDictionary(
           errors.push(
             `${path}: formExamplesSkip puts "${skip.form}" in row "${skip.cell}", which does not hold it`,
           )
-        } else if (skip.cell && aliases.has(skip.cell)) {
-          errors.push(
-            `${path}: formExamplesSkip puts "${skip.form}" in row "${skip.cell}", which repeats "${aliases.get(skip.cell)}"`,
-          )
         }
       }
       // A form whose examples carry a row shows each row on its own, so each row needs
       // its own three — or a row skip saying why it has none. An alias row (an
-      // adjective's vocative) shows the row it repeats and needs nothing.
+      // adjective's vocative) is checked on its own below.
       const tagged = new Map<string, Map<string, number>>()
       for (const entry of card.formExamples) {
-        if (!entry.cell) continue
+        if (!entry.cell || isAddress(entry)) continue
         const byRow = tagged.get(entry.form) ?? new Map<string, number>()
         byRow.set(entry.cell, (byRow.get(entry.cell) ?? 0) + 1)
         tagged.set(entry.form, byRow)
@@ -321,6 +317,7 @@ export function validateDictionary(
         new Set((slotsByForm.get(form) ?? []).map((s) => s.number).filter(Boolean)).size === 2
       const byNumber = new Map<string, number>()
       for (const entry of card.formExamples) {
+        if (isAddress(entry)) continue
         const slots = slotsByForm.get(entry.form) ?? []
         if (entry.number && !slots.some((s) => s.number === entry.number)) {
           errors.push(
@@ -346,6 +343,8 @@ export function validateDictionary(
       const numberSkips = new Set<string>()
       for (const skip of card.formExamplesSkip) {
         if (!skip.number) continue
+        // A vocative skip may name the number it covers («szanowne» in the neuter only).
+        if (skip.cell && aliases.has(skip.cell)) continue
         if (skip.cell) {
           errors.push(`${path}: formExamplesSkip for "${skip.form}" has both cell and number`)
         } else if (!spansNumbers(skip.form)) {
@@ -373,6 +372,55 @@ export function validateDictionary(
         if (!allowed.has(form))
           errors.push(`${path}: formExamplesSkip has "${form}", which is not an affirmative form`)
         if (seen.has(form)) errors.push(`${path}: "${form}" is both skipped and exemplified`)
+      }
+      // An adjective's vocative is spelled as its nominative, but the nominative's sentences
+      // are no addresses. Each vocative form needs three real ones («Drogi Janie!»), per
+      // number where it stands in both, or a row skip saying the vocative is not used
+      // («ten», relational adjectives).
+      for (const table of formsFile.tables) {
+        const numbers = columnNumbers(table)
+        for (const row of table.rows) {
+          if (!aliases.has(row.label)) continue
+          const numbersOf = new Map<string, Set<GramNumber | undefined>>()
+          row.cells.forEach((cell, i) => {
+            for (const form of cell) {
+              const set = numbersOf.get(form) ?? new Set<GramNumber | undefined>()
+              set.add(numbers[i])
+              numbersOf.set(form, set)
+            }
+          })
+          for (const [form, formNumbers] of numbersOf) {
+            const addresses = card.formExamples.filter(
+              (e) => e.form === form && e.cell === row.label,
+            )
+            const vocSkips = card.formExamplesSkip.filter(
+              (k) => k.form === form && k.cell === row.label,
+            )
+            const wholeSkip = vocSkips.some((k) => !k.number) || skipped.has(form)
+            if (wholeSkip) {
+              if (addresses.length > 0)
+                errors.push(
+                  `${path}: "${form}" in row "${row.label}" is both skipped and exemplified`,
+                )
+              continue
+            }
+            const split = formNumbers.size > 1
+            for (const number of split ? formNumbers : [undefined]) {
+              const count = addresses.filter((e) => !split || e.number === number).length
+              if (vocSkips.some((k) => k.number === number)) {
+                if (count > 0)
+                  errors.push(
+                    `${path}: "${form}" (${number}) in row "${row.label}" is both skipped and exemplified`,
+                  )
+              } else if (count < MIN_FORM_EXAMPLES) {
+                const which = split ? ` (${number})` : ''
+                errors.push(
+                  `${path}: vocative "${form}"${which} has ${count} example(s); write ${MIN_FORM_EXAMPLES} addresses or a skip with cell «${row.label}»`,
+                )
+              }
+            }
+          }
+        }
       }
       const missing = expected.filter((form) => !seen.has(form) && !skipped.has(form))
       if (missing.length > 0) {

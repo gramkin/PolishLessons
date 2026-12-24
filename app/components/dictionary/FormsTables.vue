@@ -39,7 +39,7 @@ const skippedByRow = computed(() =>
 const skippedByNumber = computed(() =>
   Object.fromEntries(
     props.skipped
-      .filter((item) => item.number)
+      .filter((item) => item.number && !item.cell)
       .map((item) => [`${item.number}|${item.form}`, item.reason]),
   ),
 )

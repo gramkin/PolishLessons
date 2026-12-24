@@ -551,17 +551,73 @@ describe('adjective vocative', () => {
     return validateDictionary(b, { requireLessonCards: false })
   }
 
-  it('lets the vocative row borrow the nominative examples, and a lone row show them all', () => {
-    const { errors } = run()
-    expect(errors).toEqual([])
+  const vocs = [
+    entry('nowy', 'Nowy przyjacielu, witaj!', 'Звательный'),
+    entry('nowy', 'Witaj, nowy sąsiedzie!', 'Звательный'),
+    entry('nowy', 'Nowy kolego, siadaj tutaj.', 'Звательный'),
+  ]
+  const unused = { form: 'nowy', cell: 'Звательный', reason: 'не употребляется' }
+
+  it('takes three real addresses for the vocative, apart from the nominative', () => {
+    expect(run(vocs).errors).toEqual([])
   })
 
-  it('rejects an example or a skip tagged for the vocative', () => {
-    expect(run([entry('nowy', 'Nowy przyjacielu, witaj!', 'Звательный')]).errors).toContain(
-      'dictionary/dom.yml: form example "Nowy przyjacielu, witaj!" is tagged "Звательный", which repeats "Именительный"; tag it "Именительный"',
+  it('takes a vocative skip instead', () => {
+    expect(run([], [unused]).errors).toEqual([])
+  })
+
+  it('rejects a vocative with neither examples nor a skip', () => {
+    expect(run().errors).toContain(
+      'dictionary/dom.yml: vocative "nowy" has 0 example(s); write 3 addresses or a skip with cell «Звательный»',
     )
-    expect(run([], [{ form: 'nowy', cell: 'Звательный', reason: 'x' }]).errors).toContain(
-      'dictionary/dom.yml: formExamplesSkip puts "nowy" in row "Звательный", which repeats "Именительный"',
+  })
+
+  it('takes vocative addresses per number, or a skip for one number', () => {
+    const b = bundle()
+    const forms = b.forms[0]!.data as { allForms: string[]; tables: unknown[] }
+    forms.allForms = ['dom', 'nowe']
+    forms.tables = [
+      {
+        title: 'Склонение',
+        columns: ['ср. р.', 'мн. ч. (прочие)'],
+        rows: [
+          { label: 'Именительный', cells: [['nowe'], ['nowe']] },
+          { label: 'Звательный', cells: [['nowe'], ['nowe']] },
+        ],
+        extra: false,
+      },
+    ]
+    const card = b.cards[0]!.data as Record<string, unknown>
+    const tagged = (pl: string, cell: string, number: string) => ({
+      ...entry('nowe', pl, cell),
+      number,
+    })
+    card.pos = 'adj'
+    card.formExamples = [
+      entry('dom', 'To jest dom.'),
+      entry('dom', 'Mój dom jest duży.'),
+      entry('dom', 'Tam stoi dom.'),
+      tagged('Nowe auto stoi tu.', 'Именительный', 'sg'),
+      tagged('Nowe okno jest duże.', 'Именительный', 'sg'),
+      tagged('To nowe biuro.', 'Именительный', 'sg'),
+      tagged('Nowe domy stoją tu.', 'Именительный', 'pl'),
+      tagged('Nowe okna są duże.', 'Именительный', 'pl'),
+      tagged('To nowe biura.', 'Именительный', 'pl'),
+      tagged('Nowe koleżanki, witajcie!', 'Звательный', 'pl'),
+      tagged('Witajcie, nowe sąsiadki!', 'Звательный', 'pl'),
+      tagged('Nowe uczennice, siadajcie.', 'Звательный', 'pl'),
+    ]
+    card.formExamplesSkip = []
+    expect(validateDictionary(b, { requireLessonCards: false }).errors).toContain(
+      'dictionary/dom.yml: vocative "nowe" (sg) has 0 example(s); write 3 addresses or a skip with cell «Звательный»',
+    )
+    card.formExamplesSkip = [{ form: 'nowe', cell: 'Звательный', number: 'sg', reason: 'x' }]
+    expect(validateDictionary(b, { requireLessonCards: false }).errors).toEqual([])
+  })
+
+  it('rejects a vocative both skipped and exemplified', () => {
+    expect(run(vocs, [unused]).errors).toContain(
+      'dictionary/dom.yml: "nowy" in row "Звательный" is both skipped and exemplified',
     )
   })
 })

@@ -255,7 +255,7 @@ describe('dictionary card components', () => {
     expect(wrapper.find('.form-example').text()).toContain('Мы сидим на террасе.')
   })
 
-  it("shows an adjective's nominative examples in its vocative cell", async () => {
+  it("shows only real addresses in an adjective's vocative cell", async () => {
     const tables = [
       {
         title: 'Склонение',
@@ -278,6 +278,7 @@ describe('dictionary card components', () => {
     const formExamples = [
       ex('Nowy dom stoi tu.', 'Новый дом стоит здесь.', 'Именительный'),
       ex('Kupiłem nowy dom.', 'Я купил новый дом.', 'Винительный'),
+      ex('Nowy kolego, siadaj.', 'Новый коллега, садись.', 'Звательный'),
     ]
     const wrapper = await mountSuspended(FormsTables, {
       props: { tables, formExamples, cardId: card.id, negatedForms: [], pos: 'adj' },
@@ -286,9 +287,41 @@ describe('dictionary card components', () => {
     expect(buttons).toHaveLength(3)
     await buttons[2]!.trigger('click')
     const panel = wrapper.find('.form-example').text()
-    expect(panel).toContain('Звательный совпадает с именительным')
-    expect(panel).toContain('Новый дом стоит здесь.')
-    expect(panel).not.toContain('Я купил новый дом.')
+    expect(panel).toContain('Новый коллега, садись.')
+    expect(panel).not.toContain('Новый дом стоит здесь.')
+    await buttons[0]!.trigger('click')
+    expect(wrapper.find('.form-example').text()).not.toContain('Новый коллега, садись.')
+  })
+
+  it("marks an adjective's unused vocative instead of borrowing the nominative", async () => {
+    const tables = [
+      {
+        title: 'Склонение',
+        columns: ['м. р.'],
+        rows: [
+          { label: 'Именительный', cells: [['ten']] },
+          { label: 'Звательный', cells: [['ten']] },
+        ],
+        extra: false,
+      },
+    ]
+    const formExamples = [
+      {
+        form: 'ten',
+        cell: 'Именительный',
+        pl: 'Ten dom jest stary.',
+        ru: 'Этот дом старый.',
+        source: { kind: 'authored' as const },
+      },
+    ]
+    const skipped = [
+      { form: 'ten', cell: 'Звательный', reason: 'звательный падеж не употребляется' },
+    ]
+    const wrapper = await mountSuspended(FormsTables, {
+      props: { tables, formExamples, cardId: card.id, negatedForms: [], pos: 'adj', skipped },
+    })
+    expect(wrapper.findAll('button.form-button')).toHaveLength(1)
+    expect(wrapper.text()).toContain('звательный падеж не употребляется')
   })
 
   it('renders an origin section only when there is something to show', async () => {

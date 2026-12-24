@@ -46,6 +46,10 @@ idioms:
   - { pl: "najwyższy czas", ru: "давно пора" }
   - { pl: "wysoki jak brzoza, a głupi jak koza", ru: "ростом с берёзу, а умом с козу" }
   - { pl: "wysokie C", ru: "верхнее до" }
+formExamplesSkip:
+  - { form: "wysokie", cell: "Звательный", number: sg, reason: "в звательном падеже не употребляется" }
+  - { form: "wysokie", cell: "Звательный", number: pl, reason: "в звательном падеже не употребляется" }
+  - { form: "wysocy", cell: "Звательный", reason: "в звательном падеже не употребляется" }
 formExamples:
   - form: "najwyżsi"
     pl: "Najwyżsi gracze stoją z przodu."
@@ -580,4 +584,34 @@ formExamples:
   - form: "wyższymi"
     pl: "Między wyższymi blokami jest ciemno."
     ru: "Между более высокими домами темно."
+    source: { kind: authored }
+  - form: "wysoki"
+    cell: "Звательный"
+    pl: "Wysoki Sądzie, mój klient jest niewinny."
+    ru: "Ваша честь, мой клиент невиновен."
+    source: { kind: authored }
+  - form: "wysoki"
+    cell: "Звательный"
+    pl: "Wysoki Sądzie, proszę o głos."
+    ru: "Ваша честь, прошу слова."
+    source: { kind: authored }
+  - form: "wysoki"
+    cell: "Звательный"
+    pl: "Wysoki Sądzie, nie mam więcej pytań."
+    ru: "Ваша честь, у меня больше нет вопросов."
+    source: { kind: authored }
+  - form: "wysoka"
+    cell: "Звательный"
+    pl: "Panie Marszałku, Wysoka Izbo!"
+    ru: "Господин маршал, Высокая палата!"
+    source: { kind: authored }
+  - form: "wysoka"
+    cell: "Звательный"
+    pl: "Wysoka Izbo, przedstawiam projekt ustawy."
+    ru: "Высокая палата, представляю законопроект."
+    source: { kind: authored }
+  - form: "wysoka"
+    cell: "Звательный"
+    pl: "Wysoka Komisjo, proszę o uwagę."
+    ru: "Высокая комиссия, прошу внимания."
     source: { kind: authored }

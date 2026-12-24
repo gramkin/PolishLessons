@@ -46,6 +46,9 @@ idioms:
   - { pl: "panie przewodniczący", ru: "господин председатель" }
   - { pl: "przewodniczący komisji", ru: "председатель комиссии" }
 formExamplesSkip:
+  - { form: "przewodniczący", cell: "Звательный", number: pl, reason: "в звательном падеже не употребляется" }
+  - { form: "przewodniczące", cell: "Звательный", number: sg, reason: "в звательном падеже не употребляется" }
+  - { form: "przewodniczące", cell: "Звательный", number: pl, reason: "в звательном падеже не употребляется" }
   - { form: "przewodniczące", number: sg, reason: "в ед. ч. среднего рода почти не употребляется" }
 formExamples:
   - form: "przewodnicząca"
@@ -206,4 +209,37 @@ formExamples:
   - form: "przewodniczącą"
     pl: "Została przewodniczącą rady w wieku trzydziestu lat."
     ru: "Она стала председательницей совета в тридцать лет."
+    source: { kind: authored }
+  - form: "przewodniczący"
+    cell: "Звательный"
+    number: sg
+    pl: "Panie przewodniczący, proszę o głos."
+    ru: "Господин председатель, прошу слова."
+    source: { kind: authored }
+  - form: "przewodniczący"
+    cell: "Звательный"
+    number: sg
+    pl: "Panie przewodniczący, Wysoka Izbo!"
+    ru: "Господин председатель, Высокая палата!"
+    source: { kind: authored }
+  - form: "przewodniczący"
+    cell: "Звательный"
+    number: sg
+    pl: "Szanowny panie przewodniczący, dziękuję za zaproszenie."
+    ru: "Уважаемый господин председатель, благодарю за приглашение."
+    source: { kind: authored }
+  - form: "przewodnicząca"
+    cell: "Звательный"
+    pl: "Pani przewodnicząca, mam pytanie."
+    ru: "Госпожа председатель, у меня вопрос."
+    source: { kind: authored }
+  - form: "przewodnicząca"
+    cell: "Звательный"
+    pl: "Pani przewodnicząca, wnoszę o przerwę."
+    ru: "Госпожа председатель, прошу объявить перерыв."
+    source: { kind: authored }
+  - form: "przewodnicząca"
+    cell: "Звательный"
+    pl: "Szanowna pani przewodnicząca, dziękuję za głos."
+    ru: "Уважаемая госпожа председатель, спасибо за слово."
     source: { kind: authored }

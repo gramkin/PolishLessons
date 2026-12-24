@@ -29,17 +29,22 @@ const props = defineProps<{
 const selected = ref<{ form: string; row: string; column: number; key: string } | null>(null)
 const panelId = useId()
 
-// An alias row (an adjective's vocative) shows the examples of the row it repeats.
+// An alias row (an adjective's vocative) is spelled as the row it repeats, but that
+// row's sentences are no addresses: it shows only the examples tagged for it.
 const aliases = computed(() => rowAliases(props.table, props.pos))
 
 const numbers = computed(() => columnNumbers(props.table))
 
 function cellExamples(form: string, row: string, column: number) {
-  const slots = formSlots(props.table, form, aliases.value)
-  const target = aliases.value.get(row) ?? row
   const number = numbers.value[column]
-  const clicked = number ? { row: target, number } : { row: target }
-  return { slots, ...examplesForCell(props.examples?.[form] ?? [], slots, clicked) }
+  const examples = props.examples?.[form] ?? []
+  if (aliases.value.has(row)) {
+    const own = examples.filter((e) => e.cell === row && (!e.number || e.number === number))
+    return { slots: [], own, shared: [] }
+  }
+  const slots = formSlots(props.table, form, aliases.value)
+  const clicked = number ? { row, number } : { row }
+  return { slots, ...examplesForCell(examples, slots, clicked) }
 }
 
 function hasExamples(form: string, row: string, column: number): boolean {
@@ -55,13 +60,6 @@ const shown = computed(() =>
 const shownCount = computed(() => shown.value.own.length + shown.value.shared.length)
 // Untagged examples of a shared form may illustrate any of its rows; say so.
 const sharedNote = computed(() => noteFor(shown.value.shared, shown.value.slots))
-
-// rowAliases maps only an adjective's vocative, always onto the nominative.
-const aliasNote = computed(() =>
-  selected.value && aliases.value.has(selected.value.row)
-    ? `${selected.value.row} совпадает с именительным:`
-    : '',
-)
 
 // A form with no example is explained right under its own table: the reader
 // looking at «Повелительное наклонение» should not have to hunt for the reason.
@@ -150,7 +148,6 @@ function toggle(form: string, row: string, column: number, key: string) {
           <span lang="pl" class="form-name">{{ selected.form }}</span>
           <span class="count">{{ shownCount }} прим.</span>
         </p>
-        <p v-if="aliasNote" class="shared-note">{{ aliasNote }}</p>
         <template v-for="part in ['own', 'shared'] as const" :key="part">
           <p v-if="part === 'shared' && sharedNote" class="shared-note">{{ sharedNote }}</p>
           <ul v-if="shown[part].length > 0" class="form-example-items">
