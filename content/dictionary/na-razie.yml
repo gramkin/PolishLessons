@@ -1,0 +1,61 @@
+# review
+id: na-razie
+format: 2
+lemma: "na razie"
+rank: 7001
+pos: adv
+pron: { cyr: "на ра́зье" }
+senses:
+  - id: bye
+    ru: "пока! (при прощании, на «ты»)"
+    examples:
+      - pl: "Na razie, do jutra!"
+        ru: "Пока, до завтра!"
+        source: { kind: authored }
+      - pl: "No to na razie!"
+        ru: "Ну, пока!"
+        source: { kind: authored }
+      - pl: "Powiedział na razie i wyszedł."
+        ru: "Он сказал «пока» и ушёл."
+        source: { kind: authored }
+  - id: for-now
+    ru: "пока что, на данный момент"
+    examples:
+      - pl: "Na razie wszystko idzie dobrze."
+        ru: "Пока что всё идёт хорошо."
+        source: { kind: authored }
+      - pl: "Na razie mieszkam u rodziców."
+        ru: "Пока я живу у родителей."
+        source: { kind: authored }
+      - pl: "Na razie nic nie wiemy."
+        ru: "Пока мы ничего не знаем."
+        source: { kind: authored }
+notes:
+  - { kind: usage, text: "Два значения, как у русского «пока»: прощание (Na razie! «Пока!») и «на данный момент, до поры» (Na razie nie mam pracy «Пока у меня нет работы»)." }
+  - { kind: register, text: "Как прощание — дружеское, на «ты»; вежливо говорят do widzenia. Сленговое сокращение — nara." }
+  - { kind: government, text: "Razie — предложный падеж от raz «раз»: na razie дословно «на (этот) раз». Окончание не меняется: это застывший оборот." }
+  - { kind: usage, text: "Пишется раздельно: na razie, не «narazie» — частая ошибка самих поляков." }
+collocations:
+  - { pl: "na razie, do jutra", ru: "пока, до завтра" }
+  - { pl: "na razie nie", ru: "пока нет" }
+  - { pl: "jak na razie", ru: "пока что, до сих пор" }
+family:
+  - { pl: "raz", ru: "раз", relation: root, id: raz }
+  - { pl: "nara", ru: "пока (сленг)", relation: derived, id: nara }
+etymology: "Предлог na плюс предложный падеж от raz «раз»: «на этот раз, на сей момент». Отсюда и значение «до поры», и прощание «пока»."
+memory: "Na razie — «на раз», и значит то же, что русское «пока»: и «до свидания», и «в настоящий момент»."
+idioms:
+  - { pl: "jak na razie", ru: "пока что, до сих пор" }
+formExamples:
+  - form: "na razie"
+    pl: "Na razie, trzymaj się!"
+    ru: "Пока, держись!"
+    source: { kind: authored }
+  - form: "na razie"
+    pl: "Na razie nie mam czasu."
+    ru: "Пока у меня нет времени."
+    source: { kind: authored }
+  - form: "na razie"
+    pl: "Jak na razie jestem zadowolony."
+    ru: "Пока что я доволен."
+    source: { kind: authored }

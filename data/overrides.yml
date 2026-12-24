@@ -85,10 +85,6 @@ exclude:
   # not a lemma but a slice of the adjective "własny": every candidate is agreement
   # (na własne oczy, własnego życia, własnym uszom) and the wlasny card owns the forms
   - wlasne
-  # not a lemma: the candidates are three different words — the plural of "droga"
-  # (na drogach, dróg), the adjective "drogi" (Krawat jest zbyt drogi) and the
-  # vocative "mój drogi". The droga card already owns the noun forms.
-  - drogi
   # an English given name used as a Tatoeba placeholder character, not Polish
   # vocabulary; PoliMorf invents a paradigm for it (Jacka, Jackiem) — same as john
   - jack
@@ -1012,7 +1008,6 @@ excludeNotes:
   miss: { why: foreign }
   sherlock: { why: proper-noun }
   wlasne: { why: form-of, see: wlasny }
-  drogi: { why: not-a-lemma }
   jack: { why: proper-noun }
   daniel: { why: proper-noun }
   um: { why: not-a-lemma }

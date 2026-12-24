@@ -1,0 +1,56 @@
+# review
+id: siema
+format: 2
+lemma: "siema"
+rank: 7000
+pos: interj
+pron: { cyr: "сье́ма" }
+senses:
+  - id: hello
+    ru: "привет, здоро́во (сленг)"
+    examples:
+      - pl: "Siema, co słychać?"
+        ru: "Привет, как дела?"
+        source: { kind: authored }
+      - pl: "Siema, stary! Dawno cię nie widziałem."
+        ru: "Здоро́во, старик! Давно тебя не видел."
+        source: { kind: authored }
+      - pl: "Wszedł do pokoju i rzucił: siema!"
+        ru: "Он вошёл в комнату и бросил: «Привет!»"
+        source: { kind: authored }
+  - id: bye
+    ru: "пока (сленг, реже)"
+    examples:
+      - pl: "Dobra, lecę. Siema!"
+        ru: "Ладно, я побежал. Пока!"
+        source: { kind: authored }
+      - pl: "Siema, do jutra!"
+        ru: "Пока, до завтра!"
+        source: { kind: authored }
+notes:
+  - { kind: register, text: "Молодёжный сленг: только с друзьями и ровесниками. Учителю, начальнику или незнакомому человеку так не говорят — им dzień dobry." }
+  - { kind: usage, text: "Чаще всего — приветствие, «привет, здоро́во». Как прощание встречается реже; для «пока» в сленге есть nara." }
+  - { kind: usage, text: "Нейтральные варианты на «ты» — cześć «привет, пока» и hej «хей». Siema звучит ещё неформальнее, чем cześć." }
+collocations:
+  - { pl: "siema, co tam?", ru: "привет, как жизнь?" }
+  - { pl: "siema, stary", ru: "здоро́во, старик" }
+family:
+  - { pl: "cześć", ru: "привет, пока", relation: root, id: czesc }
+  - { pl: "nara", ru: "пока (сленг)", relation: antonym, id: nara }
+etymology: "Обычно объясняют как стяжение приветствия jak się masz? «как поживаешь?»: się masz → siema. Пишется слитно."
+memory: "Siema — из «jak się masz?»: от вопроса осталось się ma(sz)."
+idioms:
+  - { pl: "siema, co tam?", ru: "привет, как жизнь?" }
+formExamples:
+  - form: "siema"
+    pl: "Siema, Kuba!"
+    ru: "Привет, Куба!"
+    source: { kind: authored }
+  - form: "siema"
+    pl: "Na powitanie powiedział tylko siema."
+    ru: "В качестве приветствия он сказал только «привет»."
+    source: { kind: authored }
+  - form: "siema"
+    pl: "Siema wszystkim!"
+    ru: "Всем привет!"
+    source: { kind: authored }
