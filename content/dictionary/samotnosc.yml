@@ -50,6 +50,7 @@ formExamplesSkip:
   - { form: "samotności", cell: "Звательный", reason: "звательный падеж: к предмету или понятию не обращаются" }
   - { form: "samotności", cell: "Именительный", reason: "во множественном числе это слово почти не употребляется" }
   - { form: "samotności", cell: "Винительный", reason: "во множественном числе это слово почти не употребляется" }
+  - { form: "samotności", number: pl, reason: "множественного числа нет" }
 formExamples:
   - form: "samotności"
     cell: "Предложный"
@@ -58,7 +59,7 @@ formExamples:
     source: { kind: authored }
   - form: "samotności"
     cell: "Родительный"
-    number: pl
+    number: sg
     pl: "Bał się samotności bardziej niż biedy."
     ru: "Он боялся одиночества больше, чем бедности."
     source: { kind: authored }

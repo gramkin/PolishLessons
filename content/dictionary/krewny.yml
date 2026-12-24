@@ -43,6 +43,8 @@ memory: "Склоняется как прилагательное, а значи
 idioms:
   - { pl: "bliski krewny", ru: "близкий родственник" }
   - { pl: "krewni i znajomi", ru: "родственники и знакомые" }
+formExamplesSkip:
+  - { form: "krewne", number: sg, reason: "в ед. ч. среднего рода не употребляется" }
 formExamples:
   - form: "krewna"
     pl: "Jego krewna przyjechała z Gdańska."
@@ -157,6 +159,21 @@ formExamples:
     number: sg
     pl: "O krewnym z Ameryki mówiono szeptem."
     ru: "О родственнике из Америки говорили шёпотом."
+    source: { kind: authored }
+  - form: "krewnym"
+    number: sg
+    pl: "Rozmawiała z dalekim krewnym."
+    ru: "Она разговаривала с дальним родственником."
+    source: { kind: authored }
+  - form: "krewnym"
+    number: pl
+    pl: "Wysłała krewnym kartki świąteczne."
+    ru: "Она отправила родственникам праздничные открытки."
+    source: { kind: authored }
+  - form: "krewnym"
+    number: pl
+    pl: "Pokazał zdjęcia krewnym z Kanady."
+    ru: "Он показал фотографии родственникам из Канады."
     source: { kind: authored }
   - form: "krewnymi"
     pl: "Między krewnymi a znajomymi jest różnica."
