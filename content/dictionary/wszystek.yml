@@ -54,6 +54,7 @@ formExamplesSkip:
   - { form: "wszech", cell: "Винительный", reason: "устаревшая форма, сохранилась только в застывшем обороте со значением «всех времён»" }
   - { form: "wszech", cell: "Предложный", reason: "устаревшая форма, сохранилась только в застывшем обороте со значением «всех времён»" }
   - { form: "wszystką", cell: "Творительный", reason: "устаревшая форма, в современном языке не употребляется" }
+  - { form: "wszystkie", number: sg, reason: "в ед. ч. среднего рода — wszystko; wszystkie только во множественном" }
 formExamples:
   - form: "wszech"
     cell: "Родительный"
@@ -175,6 +176,21 @@ formExamples:
     pl: "Syn był dla niej wszystkim."
     ru: "Сын был для неё всем."
     source: { kind: tatoeba, id: 6684215 }
+  - form: "wszystkim"
+    number: sg
+    pl: "Rozmawialiśmy o wszystkim."
+    ru: "Мы говорили обо всём."
+    source: { kind: authored }
+  - form: "wszystkim"
+    number: pl
+    pl: "Dziękuję wszystkim za pomoc."
+    ru: "Спасибо всем за помощь."
+    source: { kind: authored }
+  - form: "wszystkim"
+    number: pl
+    pl: "Wszystkim gościom podano kawę."
+    ru: "Всем гостям подали кофе."
+    source: { kind: authored }
   - form: "wszystkimi"
     pl: "Porozmawiałeś ze wszystkimi?"
     ru: "Ты со всеми поговорил?"
