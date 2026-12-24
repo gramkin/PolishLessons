@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { rowAliases, type FormsTable } from '../../shared/dictionary'
+import { formSlots, rowAliases, type FormsTable } from '../../shared/dictionary'
 import {
   cardNav,
   conjugationLabel,
@@ -7,6 +7,7 @@ import {
   highlightForms,
   examplesForCell,
   rowsHoldingForm,
+  sharedNote,
   rankBand,
   tatoebaUrl,
 } from '../../app/utils/dictionary'
@@ -161,19 +162,26 @@ describe('examplesForCell', () => {
     expect(rowsHoldingForm(table, 'tchórz')).toEqual(['Именительный'])
   })
 
+  const slots = formSlots(table, 'tchórzu', new Map())
+
   it('keeps examples tagged for another row out of the clicked cell', () => {
-    expect(examplesForCell([loc, voc, loose], 'Предложный', 2)).toEqual({
+    expect(examplesForCell([loc, voc, loose], slots, { row: 'Предложный', number: 'sg' })).toEqual({
       own: [loc],
       shared: [loose],
     })
-    expect(examplesForCell([loc, voc, loose], 'Звательный', 2)).toEqual({
+    expect(examplesForCell([loc, voc, loose], slots, { row: 'Звательный', number: 'sg' })).toEqual({
       own: [voc],
       shared: [loose],
     })
   })
 
-  it("treats every example as the cell's own when the form fills one row", () => {
-    expect(examplesForCell([loose], 'Предложный', 1)).toEqual({ own: [loose], shared: [] })
+  it("treats every example as the cell's own when the form fills one slot", () => {
+    expect(
+      examplesForCell([loose], [{ row: 'Предложный', number: 'sg' }], {
+        row: 'Предложный',
+        number: 'sg',
+      }),
+    ).toEqual({ own: [loose], shared: [] })
   })
 })
 
@@ -204,5 +212,65 @@ describe('rowAliases', () => {
     expect(rowAliases(same, 'noun').size).toBe(0)
     const own = declension([['nowy'], ['nowa']], [['nowy'], ['nowo']])
     expect(rowAliases(own, 'adj').size).toBe(0)
+  })
+})
+
+describe('examplesForCell by number', () => {
+  const columns = [
+    'м. р. (личн./одуш.)',
+    'м. р. (неодуш.)',
+    'ж. р.',
+    'ср. р.',
+    'мн. ч. (мужско-личн.)',
+    'мн. ч. (прочие)',
+  ]
+  const row = (label: string, cells: string[]) => ({ label, cells: cells.map((c) => [c]) })
+  const table = {
+    title: 'Склонение',
+    columns,
+    rows: [
+      row('Именительный', ['zły', 'zły', 'zła', 'złe', 'źli', 'złe']),
+      row('Дательный', ['złemu', 'złemu', 'złej', 'złemu', 'złym', 'złym']),
+      row('Винительный', ['złego', 'zły', 'złą', 'złe', 'złych', 'złe']),
+      row('Творительный', ['złym', 'złym', 'złą', 'złym', 'złymi', 'złymi']),
+      row('Звательный', ['zły', 'zły', 'zła', 'złe', 'źli', 'złe']),
+    ],
+    extra: false,
+  }
+  const aliases = rowAliases(table, 'adj')
+  const ex = (form: string, pl: string, tags: { cell?: string; number?: 'sg' | 'pl' } = {}) => ({
+    form,
+    pl,
+    ru: 'перевод',
+    source: { kind: 'authored' as const },
+    ...tags,
+  })
+
+  it('shows a plural cell only examples that may be plural', () => {
+    const slots = formSlots(table, 'złe', aliases)
+    expect(slots).toHaveLength(4)
+    const sg = ex('złe', 'To złe wino.', { number: 'sg' })
+    const pl = ex('złe', 'Złe psy szczekają.', { number: 'pl' })
+    const accPl = ex('złe', 'Widzę złe psy.', { cell: 'Винительный', number: 'pl' })
+    const loose = ex('złe', 'Złe!')
+    const shown = examplesForCell([sg, pl, accPl, loose], slots, {
+      row: 'Винительный',
+      number: 'pl',
+    })
+    expect(shown).toEqual({ own: [accPl], shared: [pl, loose] })
+    expect(sharedNote([pl], slots)).toBe('Та же форма — именительный и винительный:')
+    expect(sharedNote([loose], slots)).toBe(
+      'Та же форма — именительный и винительный, ед. и мн. ч.:',
+    )
+  })
+
+  it('lets the row settle the number', () => {
+    const slots = formSlots(table, 'złym', aliases)
+    const dat = ex('złym', 'Nie ufaj złym ludziom.', { cell: 'Дательный' })
+    expect(examplesForCell([dat], slots, { row: 'Дательный', number: 'pl' }).own).toEqual([dat])
+    expect(examplesForCell([dat], slots, { row: 'Творительный', number: 'sg' })).toEqual({
+      own: [],
+      shared: [],
+    })
   })
 })

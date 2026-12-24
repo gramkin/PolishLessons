@@ -402,6 +402,102 @@ describe('formExamples cell', () => {
   })
 })
 
+describe('formExamples number', () => {
+  const entry = (form: string, pl: string, tags: { cell?: string; number?: string } = {}) => ({
+    form,
+    pl,
+    ru: 'перевод',
+    source: { kind: 'authored' },
+    ...tags,
+  })
+  const doms = [
+    entry('dom', 'To jest dom.'),
+    entry('dom', 'Mój dom jest duży.'),
+    entry('dom', 'Tam stoi dom.'),
+  ]
+
+  // «domu» stands in a singular and a plural column, as «książki» or «przeciętne» do.
+  function run(domu: unknown[], skips: unknown[] = []) {
+    const b = bundle()
+    const forms = b.forms[0]!.data as { allForms: string[]; tables: unknown[] }
+    forms.allForms = ['dom', 'domu']
+    forms.tables = [
+      {
+        title: 'Склонение',
+        columns: ['Ед. ч.', 'Мн. ч.'],
+        rows: [
+          { label: 'Именительный', cells: [['dom'], ['domu']] },
+          { label: 'Родительный', cells: [['domu'], []] },
+        ],
+        extra: false,
+      },
+    ]
+    const card = b.cards[0]!.data as { formExamples?: unknown[]; formExamplesSkip?: unknown[] }
+    card.formExamples = [...doms, ...domu]
+    card.formExamplesSkip = skips
+    return validateDictionary(b, { requireLessonCards: false })
+  }
+
+  const sgs = [
+    entry('domu', 'Nie ma domu.', { number: 'sg' }),
+    entry('domu', 'Szukam domu.', { number: 'sg' }),
+    entry('domu', 'Wracam do domu.', { number: 'sg' }),
+  ]
+  const pls = [
+    entry('domu', 'Domu stoją.', { number: 'pl' }),
+    entry('domu', 'Te domu są nowe.', { number: 'pl' }),
+    entry('domu', 'Domu rosną.', { number: 'pl' }),
+  ]
+
+  it('accepts three examples for each number', () => {
+    const { errors, warnings } = run([...sgs, ...pls])
+    expect(errors).toEqual([])
+    expect(warnings.some((w) => w.includes('per number'))).toBe(false)
+  })
+
+  it('lets a row settle the number', () => {
+    const byRow = [...sgs, ...pls].map((e) => {
+      const { number, ...rest } = e as { number: string }
+      return { ...rest, cell: number === 'sg' ? 'Родительный' : 'Именительный' }
+    })
+    const { errors, warnings } = run(byRow)
+    expect(errors).toEqual([])
+    expect(warnings.some((w) => w.includes('per number'))).toBe(false)
+  })
+
+  it('rejects an example that leaves the number open', () => {
+    expect(run([...sgs, ...pls, entry('domu', 'Domu!')]).errors).toContain(
+      'dictionary/dom.yml: form example "Domu!" for "domu", which is both singular and plural, needs number: sg or pl',
+    )
+  })
+
+  it('rejects a number the form does not stand in, or one its row contradicts', () => {
+    const b = run([...sgs, ...pls, entry('dom', 'Dom stoi.', { number: 'pl' })])
+    expect(b.errors).toContain(
+      'dictionary/dom.yml: form example "Dom stoi." is tagged "pl", but "dom" stands in no such column',
+    )
+    const c = run([
+      ...sgs,
+      ...pls,
+      entry('domu', 'Bez domu.', { cell: 'Родительный', number: 'pl' }),
+    ])
+    expect(c.errors).toContain(
+      'dictionary/dom.yml: form example "Bez domu." is tagged "Родительный" and "pl", which no cell of "domu" holds',
+    )
+  })
+
+  it('reports a number short of three as a backlog warning, and lets a skip cover it', () => {
+    expect(run(sgs).warnings.join()).toContain('"domu" (pl) has 0 example(s)')
+    const skip = { form: 'domu', number: 'pl', reason: 'во множественном не употребляется' }
+    const covered = run(sgs, [skip])
+    expect(covered.errors).toEqual([])
+    expect(covered.warnings.some((w) => w.includes('per number'))).toBe(false)
+    expect(run([...sgs, ...pls], [skip]).errors).toContain(
+      'dictionary/dom.yml: "domu" in number "pl" is both skipped and exemplified',
+    )
+  })
+})
+
 describe('adjective vocative', () => {
   const entry = (form: string, pl: string, cell?: string) => ({
     form,

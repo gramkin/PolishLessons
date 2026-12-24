@@ -24,12 +24,14 @@ export const NOTE_KINDS = [
 ] as const
 export const FAMILY_RELATIONS = ['derived', 'aspect', 'root', 'antonym'] as const
 export const CARD_DEPTHS = ['standard', 'deep'] as const
+export const GRAM_NUMBERS = ['sg', 'pl'] as const
 
 export type CardPos = (typeof CARD_POS)[number]
 export type Aspect = (typeof ASPECTS)[number]
 export type SourceKind = (typeof SOURCE_KINDS)[number]
 export type NoteKind = (typeof NOTE_KINDS)[number]
 export type CardDepth = (typeof CARD_DEPTHS)[number]
+export type GramNumber = (typeof GRAM_NUMBERS)[number]
 
 const text = z.string().min(1)
 const cardId = z.string().regex(/^[a-z0-9-]+$/)
@@ -59,6 +61,12 @@ export const formExampleSchema = exampleSchema.extend({
    * every cell the form fills.
    */
   cell: text.optional(),
+  /**
+   * The number this sentence illustrates, for a form that stands in both a singular
+   * and a plural column («przeciętne» is neuter singular and non-personal plural).
+   * Unneeded when `cell` already settles it («przeciętnym» in «Дательный» is plural).
+   */
+  number: z.enum(GRAM_NUMBERS).optional(),
 })
 
 export const senseSchema = z.object({
@@ -99,7 +107,14 @@ export const cardSchema = z.object({
   /** Forms that cannot carry an example, e.g. clitics that never stand alone. */
   /** Without `cell` the whole form is skipped; with `cell`, only that table row. */
   formExamplesSkip: z
-    .array(z.object({ form: text, reason: text, cell: text.optional() }))
+    .array(
+      z.object({
+        form: text,
+        reason: text,
+        cell: text.optional(),
+        number: z.enum(GRAM_NUMBERS).optional(),
+      }),
+    )
     .default([]),
   etymology: z.string().optional(),
   memory: z.string().optional(),
@@ -193,6 +208,55 @@ export function rowAliases(table: FormsTable, pos: CardPos | undefined): Map<str
   }
   return aliases
 }
+/**
+ * The number of each column, for a table that has both singular and plural columns
+ * (a noun's «Ед. ч. / Мн. ч.», an adjective's genders then «мн. ч. …»); all
+ * undefined in a table without a plural column or without a singular one.
+ */
+export function columnNumbers(table: FormsTable): (GramNumber | undefined)[] {
+  const numbers = table.columns.map((c): GramNumber => (/^мн\./i.test(c) ? 'pl' : 'sg'))
+  return numbers.includes('pl') && numbers.includes('sg') ? numbers : numbers.map(() => undefined)
+}
+
+/** A place a form fills in a table: its row and, where the table has both, its number. */
+export interface FormSlot {
+  row: string
+  number?: GramNumber
+}
+
+/**
+ * The distinct slots a form fills in one table. An alias row (an adjective's
+ * vocative) stands for the row it repeats, so it adds no slot of its own.
+ */
+export function formSlots(
+  table: FormsTable,
+  form: string,
+  aliases: Map<string, string>,
+): FormSlot[] {
+  const numbers = columnNumbers(table)
+  const slots: FormSlot[] = []
+  for (const row of table.rows) {
+    if (aliases.has(row.label)) continue
+    row.cells.forEach((cell, i) => {
+      if (!cell.includes(form)) return
+      const number = numbers[i]
+      if (!slots.some((s) => s.row === row.label && s.number === number))
+        slots.push(number ? { row: row.label, number } : { row: row.label })
+    })
+  }
+  return slots
+}
+
+/** The slots an example may stand for: those its `cell` and `number` tags leave open. */
+export function slotsOfExample(
+  slots: FormSlot[],
+  tags: { cell?: string; number?: GramNumber },
+): FormSlot[] {
+  return slots.filter(
+    (s) => (!tags.cell || s.row === tags.cell) && (!tags.number || s.number === tags.number),
+  )
+}
+
 export type Audio = z.infer<typeof audioSchema>
 export type FormsFile = z.infer<typeof formsFileSchema>
 export type CardRef = z.infer<typeof cardRefSchema>

@@ -3,8 +3,10 @@ import {
   type CardPos,
   type CardRef,
   type FormExample,
+  type FormSlot,
   type FormsTable,
   type NoteKind,
+  slotsOfExample,
 } from '#shared/dictionary'
 import type { NavLesson } from './nav'
 import type { Segment } from './pattern'
@@ -45,21 +47,41 @@ export function rowsHoldingForm(table: FormsTable, form: string): string[] {
 }
 
 /**
- * The examples to show for a form clicked in row `row`. When the form fills one
- * row, every example is the cell's own. When it fills several, `own` holds the
- * ones tagged for this row, `shared` the untagged ones (they may illustrate any
- * of the rows), and examples tagged for another row are left out.
+ * The examples to show for a form clicked in slot `clicked` (a row and, in a table
+ * with singular and plural columns, a number). When the form fills one slot, every
+ * example is the cell's own. When it fills several, `own` holds the examples whose
+ * `cell` and `number` tags pin them to this slot, `shared` those whose tags leave
+ * this slot and others open (they may illustrate any of them), and examples tagged
+ * for another row or number are left out.
  */
 export function examplesForCell(
   examples: FormExample[],
-  row: string,
-  rowCount: number,
+  slots: FormSlot[],
+  clicked: FormSlot,
 ): { own: FormExample[]; shared: FormExample[] } {
-  if (rowCount <= 1) return { own: examples, shared: [] }
-  return {
-    own: examples.filter((e) => e.cell === row),
-    shared: examples.filter((e) => !e.cell),
+  if (slots.length <= 1) return { own: examples, shared: [] }
+  const own: FormExample[] = []
+  const shared: FormExample[] = []
+  for (const example of examples) {
+    const open = slotsOfExample(slots, example)
+    if (!open.some((s) => s.row === clicked.row && s.number === clicked.number)) continue
+    ;(open.length === 1 ? own : shared).push(example)
   }
+  return { own, shared }
+}
+
+/**
+ * The note over a cell's shared examples: the rows they may illustrate and, when
+ * they leave the number open, both numbers («именительный и винительный, ед. и мн. ч.»).
+ */
+export function sharedNote(shared: FormExample[], slots: FormSlot[]): string {
+  const open = shared.flatMap((e) => slotsOfExample(slots, e))
+  const rows = [...new Set(open.map((s) => s.row.toLowerCase()))]
+  const numbers = new Set(open.map((s) => s.number).filter(Boolean))
+  const names = rows.length > 1 ? `${rows.slice(0, -1).join(', ')} и ${rows.at(-1)}` : rows[0]
+  if (!names) return ''
+  if (numbers.size > 1) return `Та же форма — ${names}, ед. и мн. ч.:`
+  return rows.length > 1 ? `Та же форма — ${names}:` : ''
 }
 
 function isForm(word: string, forms: Set<string>): boolean {

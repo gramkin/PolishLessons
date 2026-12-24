@@ -1,9 +1,13 @@
 import {
   CARD_FORMAT,
+  GRAM_NUMBERS,
   cardSchema,
+  formSlots,
   formsFileSchema,
   rowAliases,
+  slotsOfExample,
   type Card,
+  type FormSlot,
   type FormsFile,
 } from '../../shared/dictionary'
 import {
@@ -76,6 +80,8 @@ export function validateDictionary(
 ): { errors: string[]; warnings: string[] } {
   const errors: string[] = []
   const warnings: string[] = []
+  // Forms short of three examples for one number: a backlog reported as one warning.
+  const numberShort: string[] = []
 
   const cards = new Map<string, { path: string; card: Card }>()
   for (const file of bundle.cards) {
@@ -261,7 +267,7 @@ export function validateDictionary(
           )
         }
       }
-      const formSkips = card.formExamplesSkip.filter((s) => !s.cell)
+      const formSkips = card.formExamplesSkip.filter((s) => !s.cell && !s.number)
       const rowSkips = new Set(
         card.formExamplesSkip.filter((s) => s.cell).map((s) => `${s.cell}|${s.form}`),
       )
@@ -296,6 +302,68 @@ export function validateDictionary(
             errors.push(
               `${path}: "${form}" in row "${row}" has ${count} example(s), need ${MIN_FORM_EXAMPLES}`,
             )
+          }
+        }
+      }
+      // A form standing in a singular and a plural column («przeciętne») shows each
+      // number on its own, so every example must say which it is — by `number`, or by a
+      // `cell` that settles it («przeciętnym» in «Дательный») — and each number needs
+      // three, or a skip with that `number` saying why it has none.
+      const slotsByForm = new Map<string, FormSlot[]>()
+      for (const table of formsFile.tables) {
+        const tableAliases = rowAliases(table, card.pos)
+        for (const form of new Set(table.rows.flatMap((row) => row.cells.flat()))) {
+          const slots = slotsByForm.get(form) ?? []
+          slots.push(...formSlots(table, form, tableAliases))
+          slotsByForm.set(form, slots)
+        }
+      }
+      const spansNumbers = (form: string) =>
+        new Set((slotsByForm.get(form) ?? []).map((s) => s.number).filter(Boolean)).size === 2
+      const byNumber = new Map<string, number>()
+      for (const entry of card.formExamples) {
+        const slots = slotsByForm.get(entry.form) ?? []
+        if (entry.number && !slots.some((s) => s.number === entry.number)) {
+          errors.push(
+            `${path}: form example "${entry.pl}" is tagged "${entry.number}", but "${entry.form}" stands in no such column`,
+          )
+          continue
+        }
+        if (!spansNumbers(entry.form)) continue
+        const numbers = new Set(slotsOfExample(slots, entry).map((s) => s.number))
+        if (numbers.size === 0 && entry.cell && entry.number) {
+          errors.push(
+            `${path}: form example "${entry.pl}" is tagged "${entry.cell}" and "${entry.number}", which no cell of "${entry.form}" holds`,
+          )
+        } else if (numbers.size > 1) {
+          errors.push(
+            `${path}: form example "${entry.pl}" for "${entry.form}", which is both singular and plural, needs number: sg or pl`,
+          )
+        } else {
+          const key = `${entry.form}|${[...numbers][0]}`
+          byNumber.set(key, (byNumber.get(key) ?? 0) + 1)
+        }
+      }
+      const numberSkips = new Set<string>()
+      for (const skip of card.formExamplesSkip) {
+        if (!skip.number) continue
+        if (skip.cell) {
+          errors.push(`${path}: formExamplesSkip for "${skip.form}" has both cell and number`)
+        } else if (!spansNumbers(skip.form)) {
+          errors.push(
+            `${path}: formExamplesSkip puts "${skip.form}" in number "${skip.number}", but it is not both singular and plural`,
+          )
+        } else numberSkips.add(`${skip.form}|${skip.number}`)
+      }
+      for (const form of seen.keys()) {
+        if (!spansNumbers(form)) continue
+        for (const number of GRAM_NUMBERS) {
+          const key = `${form}|${number}`
+          const count = byNumber.get(key) ?? 0
+          if (numberSkips.has(key) && count > 0) {
+            errors.push(`${path}: "${form}" in number "${number}" is both skipped and exemplified`)
+          } else if (!numberSkips.has(key) && count < MIN_FORM_EXAMPLES) {
+            numberShort.push(`${path}: "${form}" (${number}) has ${count} example(s)`)
           }
         }
       }
@@ -360,6 +428,12 @@ export function validateDictionary(
       if (!excluded.has(id))
         errors.push(`overrides: excludeNotes has "${id}", which is not excluded`)
     }
+  }
+
+  if (numberShort.length > 0) {
+    warnings.push(
+      `dictionary: ${numberShort.length} singular/plural form(s) need ${MIN_FORM_EXAMPLES} examples per number, e.g. ${numberShort.slice(0, 3).join('; ')}`,
+    )
   }
 
   for (const id of bundle.lessonWordIds) {

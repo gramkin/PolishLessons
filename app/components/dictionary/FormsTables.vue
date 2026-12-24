@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { CardPos, FormExample, FormsTable } from '#shared/dictionary'
+import type { CardPos, FormExample, FormsTable, GramNumber } from '#shared/dictionary'
 
 const props = withDefaults(
   defineProps<{
@@ -7,7 +7,7 @@ const props = withDefaults(
     formExamples: FormExample[]
     cardId: string
     negatedForms: string[]
-    skipped?: { form: string; reason: string; cell?: string }[]
+    skipped?: { form: string; reason: string; cell?: string; number?: GramNumber }[]
     pos?: CardPos
   }>(),
   { skipped: () => [], pos: undefined },
@@ -23,8 +23,9 @@ const byForm = computed(() => {
   return map
 })
 const groups = computed(() => Object.entries(byForm.value))
-// A skip without `cell` covers the whole form; one with `cell` covers that row only.
-const formSkips = computed(() => props.skipped.filter((item) => !item.cell))
+// A skip without `cell` or `number` covers the whole form; one with `cell` covers that
+// row only, one with `number` that number's columns only.
+const formSkips = computed(() => props.skipped.filter((item) => !item.cell && !item.number))
 const skippedByForm = computed(() =>
   Object.fromEntries(formSkips.value.map((item) => [item.form, item.reason])),
 )
@@ -33,6 +34,13 @@ const skippedByRow = computed(() =>
     props.skipped
       .filter((item) => item.cell)
       .map((item) => [`${item.cell}|${item.form}`, item.reason]),
+  ),
+)
+const skippedByNumber = computed(() =>
+  Object.fromEntries(
+    props.skipped
+      .filter((item) => item.number)
+      .map((item) => [`${item.number}|${item.form}`, item.reason]),
   ),
 )
 // Forms shown in a table explain themselves there. What remains are forms that
@@ -55,6 +63,7 @@ const orphanSkips = computed(() => formSkips.value.filter((s) => !tableCells.val
       :card-id="cardId"
       :skipped="skippedByForm"
       :skipped-rows="skippedByRow"
+      :skipped-numbers="skippedByNumber"
       :pos="pos"
     />
     <details v-if="extra.length > 0" class="all-forms">
@@ -67,6 +76,7 @@ const orphanSkips = computed(() => formSkips.value.filter((s) => !tableCells.val
         :card-id="cardId"
         :skipped="skippedByForm"
         :skipped-rows="skippedByRow"
+        :skipped-numbers="skippedByNumber"
         :pos="pos"
       />
     </details>

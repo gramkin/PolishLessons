@@ -1,6 +1,13 @@
 <script setup lang="ts">
-import { rowAliases, type CardPos, type FormExample, type FormsTable } from '#shared/dictionary'
-import { examplesForCell, highlightForms, rowsHoldingForm } from '~/utils/dictionary'
+import {
+  columnNumbers,
+  formSlots,
+  rowAliases,
+  type CardPos,
+  type FormExample,
+  type FormsTable,
+} from '#shared/dictionary'
+import { examplesForCell, highlightForms, sharedNote as noteFor } from '~/utils/dictionary'
 
 const props = defineProps<{
   table: FormsTable
@@ -10,44 +17,44 @@ const props = defineProps<{
   skipped?: Record<string, string>
   /** "row|form" -> why that row of the form carries no example */
   skippedRows?: Record<string, string>
+  /** "sg|form" or "pl|form" -> why that number of the form carries no example */
+  skippedNumbers?: Record<string, string>
   /** the card's part of speech; an adjective's vocative row repeats its nominative */
   pos?: CardPos
 }>()
 
 // A cell, not a spelling, is selected: «tchórzu» fills both «Предложный» and
-// «Звательный», and each row shows its own examples.
-const selected = ref<{ form: string; row: string; key: string } | null>(null)
+// «Звательный», and each row shows its own examples; «przeciętne» stands in a
+// singular and a plural column, and each number shows its own.
+const selected = ref<{ form: string; row: string; column: number; key: string } | null>(null)
 const panelId = useId()
 
 // An alias row (an adjective's vocative) shows the examples of the row it repeats.
 const aliases = computed(() => rowAliases(props.table, props.pos))
 
-function distinctRows(form: string): string[] {
-  return rowsHoldingForm(props.table, form).filter((r) => !aliases.value.has(r))
-}
+const numbers = computed(() => columnNumbers(props.table))
 
-function cellExamples(form: string, row: string) {
+function cellExamples(form: string, row: string, column: number) {
+  const slots = formSlots(props.table, form, aliases.value)
   const target = aliases.value.get(row) ?? row
-  return examplesForCell(props.examples?.[form] ?? [], target, distinctRows(form).length)
+  const number = numbers.value[column]
+  const clicked = number ? { row: target, number } : { row: target }
+  return { slots, ...examplesForCell(props.examples?.[form] ?? [], slots, clicked) }
 }
 
-function hasExamples(form: string, row: string): boolean {
-  const { own, shared } = cellExamples(form, row)
+function hasExamples(form: string, row: string, column: number): boolean {
+  const { own, shared } = cellExamples(form, row, column)
   return own.length + shared.length > 0
 }
 
 const shown = computed(() =>
-  selected.value ? cellExamples(selected.value.form, selected.value.row) : { own: [], shared: [] },
+  selected.value
+    ? cellExamples(selected.value.form, selected.value.row, selected.value.column)
+    : { slots: [], own: [], shared: [] },
 )
 const shownCount = computed(() => shown.value.own.length + shown.value.shared.length)
 // Untagged examples of a shared form may illustrate any of its rows; say so.
-const sharedNote = computed(() => {
-  if (!selected.value || shown.value.shared.length === 0) return ''
-  const rows = distinctRows(selected.value.form)
-  if (rows.length <= 1) return ''
-  const names = rows.map((r) => r.toLowerCase())
-  return `Та же форма — ${names.slice(0, -1).join(', ')} и ${names.at(-1)}:`
-})
+const sharedNote = computed(() => noteFor(shown.value.shared, shown.value.slots))
 
 // rowAliases maps only an adjective's vocative, always onto the nominative.
 const aliasNote = computed(() =>
@@ -61,25 +68,30 @@ const aliasNote = computed(() =>
 const tableSkips = computed(() => {
   const grouped = new Map<string, string[]>()
   for (const row of props.table.rows) {
-    for (const cell of row.cells) {
+    row.cells.forEach((cell, column) => {
       for (const form of cell) {
-        const reason = skipReason(form, row.label)
+        const reason = skipReason(form, row.label, column)
         if (!reason) continue
         const forms = grouped.get(reason) ?? []
         if (!forms.includes(form)) forms.push(form)
         grouped.set(reason, forms)
       }
-    }
+    })
   }
   return [...grouped].map(([reason, forms]) => ({ reason, forms }))
 })
 
-function skipReason(form: string, row: string): string | undefined {
-  return props.skippedRows?.[`${row}|${form}`] ?? props.skipped?.[form]
+function skipReason(form: string, row: string, column: number): string | undefined {
+  const number = numbers.value[column]
+  return (
+    props.skippedRows?.[`${row}|${form}`] ??
+    (number ? props.skippedNumbers?.[`${number}|${form}`] : undefined) ??
+    props.skipped?.[form]
+  )
 }
 
-function toggle(form: string, row: string, key: string) {
-  selected.value = selected.value?.key === key ? null : { form, row, key }
+function toggle(form: string, row: string, column: number, key: string) {
+  selected.value = selected.value?.key === key ? null : { form, row, column, key }
 }
 </script>
 
@@ -105,17 +117,17 @@ function toggle(form: string, row: string, key: string) {
               <template v-if="cell.length > 0">
                 <template v-for="(form, k) in cell" :key="form">
                   <button
-                    v-if="hasExamples(form, row.label)"
+                    v-if="hasExamples(form, row.label, i)"
                     type="button"
                     class="form-button"
                     :class="{ active: selected?.key === `${row.label}|${i}|${form}` }"
                     :aria-expanded="selected?.key === `${row.label}|${i}|${form}`"
                     :aria-controls="panelId"
-                    @click="toggle(form, row.label, `${row.label}|${i}|${form}`)"
+                    @click="toggle(form, row.label, i, `${row.label}|${i}|${form}`)"
                   >
                     {{ form }}
                   </button>
-                  <span v-else :class="{ 'is-skipped': skipReason(form, row.label) }">{{
+                  <span v-else :class="{ 'is-skipped': skipReason(form, row.label, i) }">{{
                     form
                   }}</span>
                   <template v-if="k < cell.length - 1">, </template>
