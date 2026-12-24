@@ -450,9 +450,7 @@ describe('formExamples number', () => {
   ]
 
   it('accepts three examples for each number', () => {
-    const { errors, warnings } = run([...sgs, ...pls])
-    expect(errors).toEqual([])
-    expect(warnings.some((w) => w.includes('per number'))).toBe(false)
+    expect(run([...sgs, ...pls]).errors).toEqual([])
   })
 
   it('lets a row settle the number', () => {
@@ -460,9 +458,7 @@ describe('formExamples number', () => {
       const { number, ...rest } = e as { number: string }
       return { ...rest, cell: number === 'sg' ? 'Родительный' : 'Именительный' }
     })
-    const { errors, warnings } = run(byRow)
-    expect(errors).toEqual([])
-    expect(warnings.some((w) => w.includes('per number'))).toBe(false)
+    expect(run(byRow).errors).toEqual([])
   })
 
   it('rejects an example that leaves the number open', () => {
@@ -486,12 +482,10 @@ describe('formExamples number', () => {
     )
   })
 
-  it('reports a number short of three as a backlog warning, and lets a skip cover it', () => {
-    expect(run(sgs).warnings.join()).toContain('"domu" (pl) has 0 example(s)')
+  it('rejects a number short of three, and lets a skip cover it', () => {
+    expect(run(sgs).errors.join()).toContain('"domu" (pl) has 0 example(s)')
     const skip = { form: 'domu', number: 'pl', reason: 'во множественном не употребляется' }
-    const covered = run(sgs, [skip])
-    expect(covered.errors).toEqual([])
-    expect(covered.warnings.some((w) => w.includes('per number'))).toBe(false)
+    expect(run(sgs, [skip]).errors).toEqual([])
     expect(run([...sgs, ...pls], [skip]).errors).toContain(
       'dictionary/dom.yml: "domu" in number "pl" is both skipped and exemplified',
     )

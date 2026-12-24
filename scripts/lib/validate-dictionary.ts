@@ -81,7 +81,6 @@ export function validateDictionary(
   const errors: string[] = []
   const warnings: string[] = []
   // Forms short of three examples for one number: a backlog reported as one warning.
-  const numberShort: string[] = []
 
   const cards = new Map<string, { path: string; card: Card }>()
   for (const file of bundle.cards) {
@@ -363,7 +362,9 @@ export function validateDictionary(
           if (numberSkips.has(key) && count > 0) {
             errors.push(`${path}: "${form}" in number "${number}" is both skipped and exemplified`)
           } else if (!numberSkips.has(key) && count < MIN_FORM_EXAMPLES) {
-            numberShort.push(`${path}: "${form}" (${number}) has ${count} example(s)`)
+            errors.push(
+              `${path}: "${form}" (${number}) has ${count} example(s); a form that is both singular and plural needs ${MIN_FORM_EXAMPLES} per number, or a skip with number`,
+            )
           }
         }
       }
@@ -428,12 +429,6 @@ export function validateDictionary(
       if (!excluded.has(id))
         errors.push(`overrides: excludeNotes has "${id}", which is not excluded`)
     }
-  }
-
-  if (numberShort.length > 0) {
-    warnings.push(
-      `dictionary: ${numberShort.length} singular/plural form(s) need ${MIN_FORM_EXAMPLES} examples per number, e.g. ${numberShort.slice(0, 3).join('; ')}`,
-    )
   }
 
   for (const id of bundle.lessonWordIds) {
