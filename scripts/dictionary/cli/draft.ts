@@ -7,6 +7,7 @@ import { stableJson } from '../lib/build'
 import { buildDraft, renderBatchReport } from '../lib/draft'
 import { CONTENT, DATA, SOURCES } from '../lib/paths'
 import { readAllRegistries } from '../lib/registry'
+import { phraseRows } from '../lib/phrase'
 import { readPolimorf, tagHead } from '../lib/polimorf'
 import { posOfHead } from '../lib/pos'
 import { buildTokenIndex, readTatoeba } from '../lib/tatoeba'
@@ -59,6 +60,16 @@ if (orphans.size > 0) {
   const verbs = new Set(sources.map((r) => r.lemma))
   if (verbs.size > 0)
     rows.push(...(await readPolimorf(SOURCES.polimorf, (row) => verbs.has(row.lemma))))
+}
+// A multi-word noun (dowód osobisty) has no PoliMorf rows of its own: phraseRows declines it
+// from its words' rows, read in two passes — the words as written, then their whole lemmas.
+const phrases = selected.filter((e) => e.pos === 'noun' && e.lemma.includes(' '))
+if (phrases.length > 0) {
+  const words = new Set(phrases.flatMap((e) => e.lemma.toLowerCase().split(' ')))
+  const wordRows = await readPolimorf(SOURCES.polimorf, (row) => words.has(row.form))
+  const wordLemmas = new Set(wordRows.map((r) => r.lemma))
+  const source = await readPolimorf(SOURCES.polimorf, (row) => wordLemmas.has(row.lemma))
+  for (const entry of phrases) rows.push(...phraseRows(entry.lemma, source))
 }
 const wiki = await readWiktionary(SOURCES.wiktionary, lemmas)
 const sentences = await readTatoeba({
