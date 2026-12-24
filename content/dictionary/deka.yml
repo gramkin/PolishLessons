@@ -1,0 +1,57 @@
+# review
+id: deka
+format: 2
+lemma: "deka"
+rank: 7012
+pos: noun
+pron: { cyr: "дэ́ка" }
+senses:
+  - id: decagram
+    ru: "десять граммов (разг., от dekagram)"
+    examples:
+      - pl: "Poproszę dwadzieścia deka sera."
+        ru: "Мне, пожалуйста, двести граммов сыра."
+        source: { kind: authored }
+      - pl: "Kup pół kilo mięsa i dziesięć deka szynki."
+        ru: "Купи полкило мяса и сто граммов ветчины."
+        source: { kind: authored }
+      - pl: "Do ciasta potrzeba dwadzieścia pięć deka mąki."
+        ru: "Для теста нужно двести пятьдесят граммов муки."
+        source: { kind: authored }
+      - pl: "Ile deka cukru dać?"
+        ru: "Сколько граммов сахара положить?"
+        source: { kind: authored }
+      - pl: "Przytyłem kilka deka przez święta."
+        ru: "За праздники я поправился на пару сотен граммов."
+        source: { kind: authored }
+notes:
+  - { kind: usage, text: "Поляки в магазине считают не граммами, а декаграммами: 1 deka = 10 граммов. Dwadzieścia deka — 200 граммов, pół kilo — 500 граммов. Это первое, что слышишь у прилавка." }
+  - { kind: government, text: "Deka не склоняется и после числа требует родительного падежа товара: dziesięć deka sera, trzydzieści deka kiełbasy. Полное слово — dekagram, сокращение на ценнике — dag." }
+  - { kind: pronunciation, text: "Читается «дэ́ка», с ударением на первом слоге." }
+collocations:
+  - { pl: "dwadzieścia deka", ru: "двести граммов" }
+  - { pl: "dziesięć deka", ru: "сто граммов" }
+family:
+  - { pl: "kilo", ru: "кило", relation: root, id: kilo }
+etymology: "Сокращение от dekagram «декаграмм»: греческое deka «десять» плюс gram «грамм»."
+memory: "Deka — «десятка граммов»: dwadzieścia deka sera — 200 граммов сыра."
+idioms:
+  - { pl: "dwadzieścia deka", ru: "двести граммов" }
+formExamplesSkip:
+  - { form: "deka", number: sg, reason: "в единственном числе не употребляется: deka считают только с числительными (dwadzieścia deka), один — jeden dekagram" }
+formExamples:
+  - form: "deka"
+    number: pl
+    pl: "Poproszę trzydzieści deka kiełbasy."
+    ru: "Мне, пожалуйста, триста граммов колбасы."
+    source: { kind: authored }
+  - form: "deka"
+    number: pl
+    pl: "Ta paczka waży dwadzieścia deka."
+    ru: "Эта пачка весит двести граммов."
+    source: { kind: authored }
+  - form: "deka"
+    number: pl
+    pl: "Wystarczy pięć deka masła."
+    ru: "Достаточно пятидесяти граммов масла."
+    source: { kind: authored }
