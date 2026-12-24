@@ -82,4 +82,9 @@ describe('PlWord', () => {
     const without = await mountSuspended(PlWord, { props: { id: 'glowa' } })
     expect(without.find('a.card-more').exists()).toBe(false)
   })
+
+  it('links a form of a carded word to that card', async () => {
+    const wrapper = await mountSuspended(PlWord, { props: { id: 'rzeczka' } })
+    expect(wrapper.find('a.card-more').attributes('href')).toBe('/slovo/rzeka')
+  })
 })

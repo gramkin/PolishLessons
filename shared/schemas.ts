@@ -37,6 +37,9 @@ export const wordSchema = z.object({
   falseFriend: z.object({ ru: text, meaning: text }).optional(),
   topic: text,
   chapter: positiveInt,
+  // A form or variant of a carded word (choć → chociaz, jego → on) links to that card
+  // instead of getting its own.
+  card: wordId.optional(),
 })
 export const wordFileSchema = z.object({ words: z.array(wordSchema).min(1) })
 

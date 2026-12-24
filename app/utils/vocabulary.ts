@@ -10,7 +10,8 @@ export interface VocabularyEntry {
   pos: CardPos | null
   rank: number | null
   inLessons: boolean
-  hasCard: boolean
+  /** The card the row links to, or null when the word has none. */
+  card: string | null
 }
 
 export interface VocabularyFilter {
@@ -33,7 +34,7 @@ const LESSON_POS: Partial<Record<Word['pos'], CardPos>> = {
 }
 
 export function mergeVocabulary(index: IndexEntry[], words: Word[]): VocabularyEntry[] {
-  const lessonIds = new Set(words.map((w) => w.id))
+  const lessonIds = new Set(words.map((w) => w.card ?? w.id))
   const cardIds = new Set(index.map((e) => e.id))
   const cards = [...index]
     .sort((a, b) => a.rank - b.rank)
@@ -44,7 +45,7 @@ export function mergeVocabulary(index: IndexEntry[], words: Word[]): VocabularyE
       pos: e.pos,
       rank: e.rank,
       inLessons: lessonIds.has(e.id),
-      hasCard: true,
+      card: e.id,
     }))
   const lessonOnly = words
     .filter((w) => !cardIds.has(w.id))
@@ -56,7 +57,7 @@ export function mergeVocabulary(index: IndexEntry[], words: Word[]): VocabularyE
       pos: LESSON_POS[w.pos] ?? null,
       rank: null,
       inLessons: true,
-      hasCard: false,
+      card: w.card && cardIds.has(w.card) ? w.card : null,
     }))
   return [...cards, ...lessonOnly]
 }

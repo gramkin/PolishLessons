@@ -70,7 +70,7 @@ const rows = computed(() =>
           <tr v-for="entry in rows" :id="entry.id" :key="entry.id">
             <td class="rank">{{ entry.rank ?? '—' }}</td>
             <td lang="pl" class="pl">
-              <NuxtLink v-if="entry.hasCard" :to="`/slovo/${entry.id}`">{{ entry.lemma }}</NuxtLink>
+              <NuxtLink v-if="entry.card" :to="`/slovo/${entry.card}`">{{ entry.lemma }}</NuxtLink>
               <template v-else>{{ entry.lemma }}</template>
               <SpeakButton :text="entry.lemma" />
             </td>

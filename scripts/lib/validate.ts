@@ -319,6 +319,19 @@ export function validateContent(bundle: ContentBundle): string[] {
       .map((file) => (file.data as { id?: string } | null)?.id)
       .filter((id): id is string => typeof id === 'string'),
   )
+  // A form or variant of a carded word links to that card instead of getting its own.
+  if (cardIds.size > 0) {
+    for (const [id, word] of words) {
+      if (!word.card) continue
+      const path = wordFileOf.get(id)
+      if (cardIds.has(id)) {
+        errors.push(`${path}: word "${id}" has its own card, so it must not link to "${word.card}"`)
+      } else if (!cardIds.has(word.card)) {
+        errors.push(`${path}: word "${id}": unknown card "${word.card}"`)
+      }
+    }
+  }
+
   for (const file of bundle.books) {
     const book = parseWith(bookStrict, file.data, file.path, errors)
     book?.paragraphs.forEach((paragraph, index) => {

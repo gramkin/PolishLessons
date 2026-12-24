@@ -56,6 +56,17 @@ export const words: Word[] = [
     topic: 'дом',
     chapter: 3,
   },
+  {
+    id: 'rzeczka',
+    pl: 'rzeczka',
+    ru: 'речка',
+    pos: 'noun',
+    gender: 'f',
+    pron: 'жэ́чка',
+    topic: 'природа',
+    chapter: 3,
+    card: 'rzeka',
+  },
 ]
 
 export const patterns: Pattern[] = [

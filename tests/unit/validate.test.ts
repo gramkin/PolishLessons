@@ -238,6 +238,32 @@ describe('validateContent', () => {
   })
 })
 
+describe('word card links', () => {
+  function withLink(card: string, cardFiles: string[]) {
+    const bundle = validBundle()
+    bundle.cards = cardFiles.map((id) => ({ path: `dictionary/${id}.yml`, data: { id } }))
+    const file = bundle.words[0]!.data as { words: Record<string, unknown>[] }
+    file.words[1] = { ...file.words[1], card }
+    return bundle
+  }
+
+  it('accepts a word linked to an existing card', () => {
+    expect(validateContent(withLink('rzeka', ['rzeka']))).toEqual([])
+  })
+
+  it('rejects a link to a missing card', () => {
+    expect(validateContent(withLink('nieistnieje', ['rzeka']))).toContain(
+      'words/basics.yml: word "uroda": unknown card "nieistnieje"',
+    )
+  })
+
+  it('rejects a link on a word that has its own card', () => {
+    expect(validateContent(withLink('rzeka', ['rzeka', 'uroda']))).toContain(
+      'words/basics.yml: word "uroda" has its own card, so it must not link to "rzeka"',
+    )
+  })
+})
+
 describe('books', () => {
   const source = {
     name: 'Wolne Lektury',
