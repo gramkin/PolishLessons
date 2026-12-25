@@ -1,4 +1,4 @@
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { parse as parseYaml } from 'yaml'
 import { CONTENT, DATA, SOURCES } from '../lib/paths'
@@ -31,7 +31,16 @@ const candidateLemmas = new Set(formRows.map((r) => r.lemma))
 console.log('… reading PoliMorf (lemma pass)')
 const lemmaRows = await readPolimorf(SOURCES.polimorf, (row) => candidateLemmas.has(row.lemma))
 
+// Ids are stable: a lemma already registered keeps its id, so a re-rank that lets a new
+// homograph in above it cannot hand that word the bare id and rename an existing card.
 const reserved = new Map<string, string>()
+if (existsSync(DATA.ranked)) {
+  for (const entry of JSON.parse(readFileSync(DATA.ranked, 'utf8')) as {
+    id: string
+    lemma: string
+  }[])
+    if (!reserved.has(entry.lemma)) reserved.set(entry.lemma, entry.id)
+}
 for (const file of readdirSync(CONTENT.words)
   .filter((f) => f.endsWith('.yml'))
   .sort()) {
@@ -42,11 +51,31 @@ for (const file of readdirSync(CONTENT.words)
 }
 
 const index = buildFormIndex([...formRows, ...lemmaRows])
-const ranked = rankLemmas(freq, index, overrides, { iterations: 5, limit: LEMMA_LIMIT, reserved })
+// A card's lemma keeps the card's id, whichever registry it came from.
+const carded = new Set<string>()
+for (const file of readdirSync(CONTENT.cards)
+  .filter((f) => f.endsWith('.yml'))
+  .sort()) {
+  const card = parseYaml(readFileSync(join(CONTENT.cards, file), 'utf8')) as {
+    id: string
+    lemma: string
+  }
+  carded.add(card.lemma)
+  if (!reserved.has(card.lemma)) reserved.set(card.lemma, card.id)
+}
+const ranked = rankLemmas(freq, index, overrides, {
+  iterations: 5,
+  limit: LEMMA_LIMIT,
+  reserved,
+  carded,
+})
+// `--out <path>` writes elsewhere, to compare a re-rank before it replaces the registry.
+const outArg = process.argv.indexOf('--out')
+const out = outArg >= 0 ? process.argv[outArg + 1]! : DATA.ranked
 
-mkdirSync(dirname(DATA.ranked), { recursive: true })
+mkdirSync(dirname(out), { recursive: true })
 writeFileSync(
-  DATA.ranked,
+  out,
   `${JSON.stringify(
     applyExclusions(applyStatuses(ranked, cardStatuses(CONTENT.cards)), overrides.excludeNotes),
     null,
@@ -54,7 +83,7 @@ writeFileSync(
   )}\n`,
 )
 console.log(
-  `✓ ${DATA.ranked}: ${ranked.length} lemmas; top 10: ${ranked
+  `✓ ${out}: ${ranked.length} lemmas; top 10: ${ranked
     .slice(0, 10)
     .map((r) => r.lemma)
     .join(', ')}`,

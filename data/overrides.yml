@@ -974,6 +974,142 @@ exclude:
   - francisco
   # PoliMorf: nazwisko "Hitler" to nazwisko, nie wyraz pospolity (18 form)
   - hitler
+  # «ci» — краткая форма от ty/ten; частица ci в PoliMorf устарела, весь корпус — местоимение
+  - ci
+  # «mu» — форма on (mu = ему); междометие в PoliMorf не встречается в корпусе
+  - mu
+  # «ta» — форма ten; частица в PoliMorf — шум
+  - ta
+  # «panie» — звательный и мн. ч. от pan/pani, не междометие
+  - panie
+  # «samo» — средний род от sam
+  - samo
+  # «da» — 3 л. ед. ч. от dać
+  - da
+  # «im» — дательный от oni; союз im…tym редок по сравнению с местоимением
+  - im
+  # «tym» — форма ten/to; союз tym (bardziej) редок
+  - tym
+  # «jedno» — средний род от jeden
+  - jedno
+  # «dziecki» — архаичное прилагательное; все формы совпадают с dziecko
+  - dziecki
+  # «królowy» — архаичное прилагательное; формы совпадают с królowa
+  - królowy
+  # «umowy» как прилагательное — шум; это формы umowa
+  - umowy
+  # «laski» — прилагательное-призрак; формы совпадают с laska
+  - laski
+  # «południ» — прилагательное-призрак; формы совпадают с południe
+  - południ
+  # «spodni» — редкое прилагательное «нижний»; корпус — формы spodnie
+  - spodni
+  # «kary» — «вороной» (о коне); корпус — формы kara
+  - kary
+  # «świni» — прилагательное-призрак; корпус — формы świnia
+  - świni
+  # «drewny» — прилагательное-призрак; корпус — формы drewno
+  - drewny
+  # «staje» — шум PoliMorf; корпус — формы stawać
+  - staje
+  # «siły» — мн. ч. от siła
+  - siły
+  # «zdjęcia» — мн. ч. от zdjęcie
+  - zdjęcia
+  # «rośnie» — шум PoliMorf; корпус — формы rosnąć
+  - rośnie
+  # «wal» — шум; корпус — формы walić и wał
+  - wal
+  # «wali» — шум; корпус — формы walić
+  - wali
+  # «puka» — шум; корпус — формы pukać
+  - puka
+  # «rusza» — шум; корпус — формы ruszać
+  - rusza
+  # «trwało» — шум; корпус — формы trwać
+  - trwało
+  # «plotki» — мн. ч. от plotka
+  - plotki
+  # «uczucia» — мн. ч. от uczucie
+  - uczucia
+  # «lekcje» — мн. ч. от lekcja
+  - lekcje
+  # «jednostki» — формы jednostka
+  - jednostki
+  # «łaski» — формы łaska; см. карточку laska
+  - łaski
+  # «ciemności» — формы ciemność
+  - ciemności
+  # «możliwości» — формы możliwość
+  - możliwości
+  # «palce» — мн. ч. от palec
+  - palce
+  # «klasy» — формы klasa
+  - klasy
+  # «mgły» — формы mgła
+  - mgły
+  # «gierki» — формы gierka
+  - gierki
+  # «potwora» — родительный от potwór
+  - potwora
+  # «kata» — родительный от kat
+  - kata
+  # «kuzyna» — родительный от kuzyn
+  - kuzyna
+  # «karty» — формы karta
+  - karty
+  # «góry» — формы góra
+  - góry
+  # «organy» — мн. ч. от organ
+  - organy
+  # «słodycze» — мн. ч. от słodycz
+  - słodycze
+  # «prochy» — мн. ч. от proch
+  - prochy
+  # «zapasy» — мн. ч. от zapas
+  - zapasy
+  # «maniery» — мн. ч. от maniera; отдельной карточки не требует
+  - maniery
+  # Bob — имя собственное
+  - Bob
+  # lady — английское слово, не польская лексика
+  - lady
+  # Liza — имя собственное
+  - Liza
+  # Jordan — имя собственное
+  - Jordan
+  # Boston — имя собственное
+  - Boston
+  # Spencer — имя собственное
+  - Spencer
+  # Bell — имя собственное
+  - Bell
+  # York — имя собственное
+  - York
+  # King — имя собственное
+  - King
+  # AL — сокращение
+  - AL
+  # TV — сокращение
+  - TV
+  # top — английское слово
+  - top
+  # «mana» — шум PoliMorf
+  - mana
+  # brandy — иностранное слово
+  - brandy
+  # «wpadły» — формы wpaść
+  - wpadły
+  # «manier» — родительный мн. ч. от maniera, не отдельная лемма
+  - manier
+  # «brand» — шум PoliMorf; корпус — формы brandy
+  - brand
+  # Boba — имя собственное
+  - Boba
+  # «kart» — родительный мн. ч. от karta
+  - kart
+  # Kinga — имя собственное
+  - Kinga
 excludeNotes:
   # Machine-readable reason per exclusion; the evidence prose stays in the comments
   # above each id in the exclude list. form-of and variant-of name the card that owns
@@ -1264,6 +1400,74 @@ excludeNotes:
   hill: { why: proper-noun }
   francisco: { why: proper-noun }
   hitler: { why: proper-noun }
+  ci: { why: form-of, see: ty }
+  mu: { why: form-of, see: on }
+  ta: { why: form-of, see: ten }
+  panie: { why: form-of, see: pan }
+  samo: { why: form-of, see: sam }
+  da: { why: form-of, see: dac }
+  im: { why: form-of, see: on }
+  tym: { why: form-of, see: ten }
+  jedno: { why: form-of, see: jeden }
+  dziecki: { why: not-a-lemma }
+  "królowy": { why: not-a-lemma }
+  umowy: { why: not-a-lemma }
+  laski: { why: not-a-lemma }
+  "południ": { why: not-a-lemma }
+  spodni: { why: not-a-lemma }
+  kary: { why: not-a-lemma }
+  "świni": { why: not-a-lemma }
+  drewny: { why: not-a-lemma }
+  staje: { why: not-a-lemma }
+  "siły": { why: form-of, see: sila }
+  "zdjęcia": { why: form-of, see: zdjecie }
+  "rośnie": { why: not-a-lemma }
+  wal: { why: not-a-lemma }
+  wali: { why: not-a-lemma }
+  puka: { why: not-a-lemma }
+  rusza: { why: not-a-lemma }
+  "trwało": { why: not-a-lemma }
+  plotki: { why: form-of, see: plotka }
+  uczucia: { why: form-of, see: uczucie }
+  lekcje: { why: form-of, see: lekcja }
+  jednostki: { why: form-of, see: jednostka }
+  "łaski": { why: form-of, see: laska }
+  "ciemności": { why: form-of, see: ciemnosc }
+  "możliwości": { why: form-of, see: mozliwosc }
+  palce: { why: form-of, see: palec }
+  klasy: { why: form-of, see: klasa }
+  "mgły": { why: form-of, see: mgla }
+  gierki: { why: form-of, see: gierka }
+  potwora: { why: form-of, see: potwor }
+  kata: { why: form-of, see: kat }
+  kuzyna: { why: form-of, see: kuzyn }
+  karty: { why: form-of, see: karta }
+  "góry": { why: form-of, see: gora }
+  organy: { why: form-of, see: organ }
+  "słodycze": { why: form-of, see: slodycz }
+  prochy: { why: form-of, see: proch }
+  zapasy: { why: form-of, see: zapas }
+  maniery: { why: not-a-lemma }
+  "Bob": { why: proper-noun }
+  lady: { why: foreign }
+  "Liza": { why: proper-noun }
+  "Jordan": { why: proper-noun }
+  "Boston": { why: proper-noun }
+  "Spencer": { why: proper-noun }
+  "Bell": { why: proper-noun }
+  "York": { why: proper-noun }
+  "King": { why: proper-noun }
+  "AL": { why: not-a-lemma }
+  "TV": { why: foreign }
+  top: { why: foreign }
+  mana: { why: not-a-lemma }
+  brandy: { why: foreign }
+  "wpadły": { why: not-a-lemma }
+  manier: { why: not-a-lemma }
+  brand: { why: not-a-lemma }
+  "Boba": { why: proper-noun }
+  kart: { why: form-of, see: karta }
+  "Kinga": { why: proper-noun }
 pos:
   # Wiktionary lists these lemmas under a different part of speech than the one
   # that makes them frequent: "do" as the solmization syllable, "no" as a noun.

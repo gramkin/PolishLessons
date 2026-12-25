@@ -99,4 +99,28 @@ describe('rankLemmas', () => {
     expect(mieć.estimatedCount).toBeGreaterThan(1500)
     expect(mama.estimatedCount).toBeLessThan(400)
   })
+
+  it('keeps a word whose one form is also an oblique form of a bigger word', () => {
+    // «prawie» is the particle and the locative of «prawo»; a lemma's share of a form
+    // follows how likely it is to produce that form, so «prawo» with six forms no longer
+    // swallows the particle whole.
+    const words: MorphRow[] = [
+      { form: 'prawie', lemma: 'prawie', tag: 'qub' },
+      ...['prawo', 'prawa', 'prawem', 'prawie', 'prawu', 'praw'].map((form) => ({
+        form,
+        lemma: 'prawo',
+        tag: 'subst:sg:nom:n2',
+      })),
+    ]
+    const freq = parseFrequencyList(
+      ['prawie 670', 'prawa 500', 'prawo 300', 'prawem 100', 'praw 100', 'prawu 50'].join('\n'),
+      100,
+    )
+    const out = rankLemmas(freq, buildFormIndex(words), parseOverrides(''), {
+      iterations: 5,
+      limit: 10,
+      reserved: new Map(),
+    })
+    expect(out.find((r) => r.lemma === 'prawie')!.estimatedCount).toBeGreaterThan(400)
+  })
 })

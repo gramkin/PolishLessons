@@ -9,6 +9,10 @@ export { AGLT_SUFFIXES }
 export interface FormIndex {
   forms: Map<string, Set<string>>
   lemmaHeads: Map<string, Map<string, number>>
+  /** How many distinct forms each lemma has. */
+  formCounts: Map<string, number>
+  /** Each lemma's forms, lowercased. */
+  lemmaForms: Map<string, Set<string>>
 }
 
 export interface FrequencyEntry {
@@ -66,16 +70,20 @@ export interface RankedLemma {
 export function buildFormIndex(rows: Iterable<MorphRow>): FormIndex {
   const forms = new Map<string, Set<string>>()
   const lemmaHeads = new Map<string, Map<string, number>>()
+  const lemmaForms = new Map<string, Set<string>>()
   for (const row of rows) {
     const key = row.form.toLowerCase()
     if (!forms.has(key)) forms.set(key, new Set())
     forms.get(key)!.add(row.lemma)
+    if (!lemmaForms.has(row.lemma)) lemmaForms.set(row.lemma, new Set())
+    lemmaForms.get(row.lemma)!.add(key)
     if (!lemmaHeads.has(row.lemma)) lemmaHeads.set(row.lemma, new Map())
     const heads = lemmaHeads.get(row.lemma)!
     const head = tagHead(row.tag)
     heads.set(head, (heads.get(head) ?? 0) + 1)
   }
-  return { forms, lemmaHeads }
+  const formCounts = new Map([...lemmaForms].map(([lemma, set]) => [lemma, set.size]))
+  return { forms, lemmaHeads, formCounts, lemmaForms }
 }
 
 export function lemmaCandidates(index: FormIndex, form: string): Set<string> {
@@ -112,6 +120,34 @@ export function parseOverrides(yamlText: string): Overrides {
   }
 }
 
+/**
+ * PoliMorf files many adjective forms a second time as nouns of their own — «stara»,
+ * «młoda», «dobre», «moje». Where such a noun competes for a form with the adjective it
+ * is a form of, the form is the adjective's: with few forms of its own the noun would
+ * otherwise claim most of it. A noun with a card of its own («jasne», «wszyscy», «druga»)
+ * was judged a word in its own right and keeps its share.
+ */
+function withoutSubstantivized(
+  candidates: string[],
+  index: FormIndex,
+  carded: Set<string>,
+): string[] {
+  const adjectives = candidates.filter((l) => index.lemmaHeads.get(l)?.has('adj'))
+  const pureNoun = (l: string) => {
+    const heads = [...(index.lemmaHeads.get(l)?.keys() ?? [])]
+    return heads.length > 0 && heads.every((h) => h === 'subst')
+  }
+  const kept = candidates.filter(
+    (l) =>
+      !(
+        pureNoun(l) &&
+        !carded.has(l) &&
+        adjectives.some((a) => a !== l && index.lemmaForms.get(a)?.has(l.toLowerCase()))
+      ),
+  )
+  return kept.length > 0 ? kept : candidates
+}
+
 function isLowercase(lemma: string): boolean {
   return lemma === lemma.toLowerCase()
 }
@@ -120,7 +156,13 @@ export function rankLemmas(
   freq: FrequencyEntry[],
   index: FormIndex,
   overrides: Overrides,
-  options: { iterations: number; limit: number; reserved: Map<string, string> },
+  options: {
+    iterations: number
+    limit: number
+    reserved: Map<string, string>
+    /** Lemmas with a card: a noun among them is a word of its own, never folded. */
+    carded?: Set<string>
+  },
 ): RankedLemma[] {
   const excluded = new Set(overrides.exclude)
   const formCount = new Map(freq.map((e) => [e.form, e.count]))
@@ -135,10 +177,15 @@ export function rankLemmas(
     .filter((entry) => !addedForms.has(entry.form))
     .map((entry) => {
       const forced = overrides.forms[entry.form]
-      if (forced) return { count: entry.count, candidates: [forced] }
+      if (forced) return { form: entry.form, count: entry.count, candidates: [forced] }
       const all = [...lemmaCandidates(index, entry.form)].filter((l) => !excluded.has(l))
       const lower = all.filter(isLowercase)
-      return { count: entry.count, candidates: lower.length > 0 ? lower : all }
+      const kept = lower.length > 0 ? lower : all
+      return {
+        form: entry.form,
+        count: entry.count,
+        candidates: withoutSubstantivized(kept, index, options.carded ?? new Set()),
+      }
     })
     .filter((r) => r.candidates.length > 0)
 
@@ -147,13 +194,24 @@ export function rankLemmas(
     for (const lemma of r.candidates)
       totals.set(lemma, (formCount.get(lemma.toLowerCase()) ?? 0) + 1)
   }
+  // Shares follow each lemma's total, except for a form that is itself one candidate's
+  // dictionary form («prawie» is the particle and the locative of «prawo»). There each
+  // lemma claims what it produces of that one form — its total spread over its forms —
+  // or the big word swallows the small one whole and the particle vanishes. Applying the
+  // spread everywhere instead lets rare lemmas that share a frequent word's oblique forms
+  // (adjective «świni», «południ») feed on them.
+  const perForm = (lemma: string) => (totals.get(lemma) ?? 0) / (index.formCounts.get(lemma) ?? 1)
+  const byTotal = (lemma: string) => totals.get(lemma) ?? 0
+  const claims = resolved.map((r) =>
+    r.candidates.some((l) => l.toLowerCase() === r.form) ? perForm : byTotal,
+  )
   for (let i = 0; i < options.iterations; i++) {
     const next = new Map<string, number>()
-    for (const r of resolved) {
-      const weight = r.candidates.reduce((sum, l) => sum + (totals.get(l) ?? 0), 0)
+    for (const [k, r] of resolved.entries()) {
+      const claim = claims[k]!
+      const weight = r.candidates.reduce((sum, l) => sum + claim(l), 0)
       for (const lemma of r.candidates) {
-        const share =
-          weight > 0 ? (r.count * (totals.get(lemma) ?? 0)) / weight : r.count / r.candidates.length
+        const share = weight > 0 ? (r.count * claim(lemma)) / weight : r.count / r.candidates.length
         next.set(lemma, (next.get(lemma) ?? 0) + share)
       }
     }
