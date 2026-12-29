@@ -85,6 +85,25 @@ export const senseSchema = z.object({
  */
 export const CARD_FORMAT = 2
 
+/**
+ * What to say in Polish for the Russian word a false friend looks like: skoro is not
+ * «скоро», which is wkrótce. A word with a card links to it; any other shows an example.
+ */
+export const insteadSchema = z.object({
+  ru: text,
+  pl: text,
+  id: cardId.optional(),
+  example: z.object({ pl: text, ru: text }).optional(),
+})
+
+export type Instead = z.infer<typeof insteadSchema>
+
+export const noteSchema = z.object({
+  kind: z.enum(NOTE_KINDS),
+  text,
+  instead: z.array(insteadSchema).min(1).optional(),
+})
+
 export const cardSchema = z.object({
   id: cardId,
   format: positiveInt,
@@ -101,7 +120,7 @@ export const cardSchema = z.object({
   aspectPair: cardId.nullable().optional(),
   pron: z.object({ cyr: text }),
   senses: z.array(senseSchema).min(1),
-  notes: z.array(z.object({ kind: z.enum(NOTE_KINDS), text })).default([]),
+  notes: z.array(noteSchema).default([]),
   collocations: z.array(z.object({ pl: text, ru: text })).default([]),
   formExamples: z.array(formExampleSchema).default([]),
   /** Forms that cannot carry an example, e.g. clitics that never stand alone. */

@@ -5,6 +5,7 @@ import {
   type FormExample,
   type FormSlot,
   type FormsTable,
+  type Instead,
   type NoteKind,
   slotsOfExample,
 } from '#shared/dictionary'
@@ -37,6 +38,13 @@ export const NOTE_KIND_NAMES: Record<NoteKind, string> = {
   register: 'Стиль',
   pronunciation: 'Произношение',
   usage: 'Употребление',
+}
+
+/** A note's `instead` words grouped by the Russian word they translate, in card order. */
+export function groupInstead(instead: Instead[] = []): { ru: string; words: Instead[] }[] {
+  const groups = new Map<string, Instead[]>()
+  for (const word of instead) groups.set(word.ru, [...(groups.get(word.ru) ?? []), word])
+  return [...groups].map(([ru, words]) => ({ ru, words }))
 }
 
 /** Labels of the rows in `table` whose cells hold `form`, in table order. */

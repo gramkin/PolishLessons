@@ -436,6 +436,20 @@ export function validateDictionary(
       if (member.id && !cards.has(member.id))
         errors.push(`${path}: family id "${member.id}" is not a card`)
     }
+    for (const note of card.notes) {
+      if (note.instead && note.kind !== 'false-friend')
+        errors.push(`${path}: only a false-friend note may have instead`)
+      for (const { pl, id, example } of note.instead ?? []) {
+        const target = id ? cards.get(id)?.card : undefined
+        if (id === card.id) errors.push(`${path}: instead "${pl}" links to its own card`)
+        else if (id && !target) errors.push(`${path}: instead "${pl}": id "${id}" is not a card`)
+        // The lemma check catches a link to a homograph; się may be added to a verb's lemma.
+        else if (target && pl !== target.lemma && pl !== `${target.lemma} się`)
+          errors.push(`${path}: instead "${pl}" is not the lemma of card "${id}" (${target.lemma})`)
+        else if (!id && !example)
+          errors.push(`${path}: instead "${pl}" needs a card id or an example`)
+      }
+    }
 
     if (bundle.ranked) {
       const entry = ranked.get(card.id)

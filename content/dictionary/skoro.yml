@@ -33,7 +33,11 @@ senses:
 notes:
   - { kind: usage, text: "skoro вводит причину, уже известную обоим собеседникам: «раз уж, коль скоро». Skoro tak mówisz «Раз ты так говоришь»." }
   - { kind: usage, text: "Отличие от ponieważ «потому что»: ponieważ сообщает новую причину, skoro опирается на то, что уже сказано." }
-  - { kind: false-friend, text: "Выглядит как русское «скоро», но значит другое. Общий предок — skory «скорый»; значение ушло от «быстро» к «раз уж»." }
+  - kind: false-friend
+    text: "Выглядит как русское «скоро», но значит другое. Общий предок — skory «скорый»; значение ушло от «быстро» к «раз уж»."
+    instead:
+      - { ru: "скоро", pl: "wkrótce", id: wkrotce }
+      - { ru: "скоро", pl: "niedługo", id: niedlugo }
   - { kind: false-friend, text: "Формы skorzej и najskorzej принадлежат не этому союзу, а отдельному прилагательному skory «скорый, охочий»: skory do pomocy «охотно помогающий»." }
 collocations:
   - { pl: "skoro tak", ru: "раз так" }

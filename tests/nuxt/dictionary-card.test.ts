@@ -112,6 +112,39 @@ describe('dictionary card components', () => {
     expect(wrapper.find('tbody th[scope="row"]').text()).toBe('1-е лицо')
   })
 
+  it('names the right Polish words under a false-friend note', async () => {
+    const wrapper = await mountSuspended(Notes, {
+      props: {
+        notes: [
+          {
+            kind: 'false-friend',
+            text: 'Не «скоро».',
+            instead: [
+              { ru: 'скоро', pl: 'wkrótce', id: 'wkrotce' },
+              { ru: 'скоро', pl: 'niedługo', id: 'niedlugo' },
+              {
+                ru: 'скорый',
+                pl: 'rychły',
+                example: { pl: 'Życzę rychłego powrotu.', ru: 'Желаю скорого возвращения.' },
+              },
+            ],
+          },
+        ],
+      },
+    })
+    const lines = wrapper.findAll('.instead')
+    expect(lines).toHaveLength(2)
+    expect(lines[0]!.text()).toMatch(/^«скоро» по-польски:/)
+    expect(lines[0]!.findAll('a').map((a) => [a.text(), a.attributes('href')])).toEqual([
+      ['wkrótce', '/slovo/wkrotce'],
+      ['niedługo', '/slovo/niedlugo'],
+    ])
+    expect(lines[1]!.find('a').exists()).toBe(false)
+    expect(lines[1]!.text()).toContain('rychły')
+    expect(lines[1]!.text()).toContain('Życzę rychłego powrotu.')
+    expect(lines[1]!.text()).toContain('Желаю скорого возвращения.')
+  })
+
   it('renders notes, collocations, related words and sources', async () => {
     const notes = await mountSuspended(Notes, { props: { notes: card.notes } })
     expect(notes.find('aside.note.is-false-friend').text()).toContain('Ложный друг.')

@@ -168,6 +168,48 @@ describe('validateDictionary', () => {
     )
   })
 
+  it('checks the Polish words a false-friend note points to', () => {
+    const errorsFor = (instead: object[], kind = 'false-friend') => {
+      const b = bundle()
+      Object.assign(b.cards[0]!.data as object, { notes: [{ kind, text: 'Не «дом».', instead }] })
+      return validateDictionary(b, { requireLessonCards: false }).errors
+    }
+    const example = { pl: 'Wkrótce wrócę.', ru: 'Я скоро вернусь.' }
+    expect(errorsFor([{ ru: 'скоро', pl: 'wkrótce', example }])).toEqual([])
+    expect(errorsFor([{ ru: 'скоро', pl: 'wkrótce', id: 'ghost' }])).toEqual([
+      'dictionary/dom.yml: instead "wkrótce": id "ghost" is not a card',
+    ])
+    expect(errorsFor([{ ru: 'дом', pl: 'dom', id: 'dom' }])).toEqual([
+      'dictionary/dom.yml: instead "dom" links to its own card',
+    ])
+    expect(errorsFor([{ ru: 'скоро', pl: 'wkrótce' }])).toEqual([
+      'dictionary/dom.yml: instead "wkrótce" needs a card id or an example',
+    ])
+    expect(errorsFor([{ ru: 'скоро', pl: 'wkrótce', example }], 'usage')).toEqual([
+      'dictionary/dom.yml: only a false-friend note may have instead',
+    ])
+  })
+
+  it('rejects an instead word that is not the lemma of its card', () => {
+    const b = bundle()
+    b.cards.push({
+      path: 'dictionary/dowiedziec.yml',
+      data: { ...(b.cards[0]!.data as object), id: 'dowiedziec', lemma: 'dowiedzieć', rank: 121 },
+    })
+    const errorsFor = (pl: string) => {
+      Object.assign(b.cards[0]!.data as object, {
+        notes: [{ kind: 'false-friend', text: 'т', instead: [{ ru: 'р', pl, id: 'dowiedziec' }] }],
+      })
+      return validateDictionary(b, { requireLessonCards: false }).errors.filter((e) =>
+        e.includes('instead'),
+      )
+    }
+    expect(errorsFor('dowiedzieć się')).toEqual([])
+    expect(errorsFor('wiedzieć')).toEqual([
+      'dictionary/dom.yml: instead "wiedzieć" is not the lemma of card "dowiedziec" (dowiedzieć)',
+    ])
+  })
+
   it('checks ranks, references and file names', () => {
     const b = bundle()
     card(b).rank = 7
