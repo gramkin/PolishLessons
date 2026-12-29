@@ -66,6 +66,9 @@ export function formInSentence(text: string, form: string): boolean {
 }
 
 const MIN_FORM_EXAMPLES = 3
+// «będę mówić, będę mówił, będę mówiła» are three variants of one cell, so each has a single
+// example: the cell still shows three.
+const COMPOUND_FUTURE = /^będ(?:ę|ziesz|zie|ziemy|ziecie|ą) \S/
 const MAX_SENSE_EXAMPLES = 6
 // A deep card earns its keep through explanation, not through sense count:
 // words like on or czas need more notes, not more invented meanings.
@@ -260,7 +263,13 @@ export function validateDictionary(
         }
       }
       for (const [form, count] of seen) {
-        if (count < MIN_FORM_EXAMPLES) {
+        if (COMPOUND_FUTURE.test(form)) {
+          if (count > 1) {
+            errors.push(
+              `${path}: formExamples has ${count} examples for "${form}"; a compound future variant takes exactly one`,
+            )
+          }
+        } else if (count < MIN_FORM_EXAMPLES) {
           errors.push(
             `${path}: formExamples has ${count} example(s) for "${form}", need ${MIN_FORM_EXAMPLES}`,
           )

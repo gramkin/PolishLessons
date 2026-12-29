@@ -865,16 +865,24 @@ describe('analytic forms', () => {
     return b
   }
 
-  it('accepts examples for a cell composed of two words', () => {
+  it('accepts a single example for a compound future variant', () => {
+    const errors = validateDictionary(withAnalytic([entry('będę domu', 'Będę domu pilnował.')]), {
+      requireLessonCards: false,
+    }).errors
+    expect(errors).toEqual([])
+  })
+
+  it('rejects a second example for a compound future variant', () => {
     const errors = validateDictionary(
       withAnalytic([
         entry('będę domu', 'Będę domu pilnował.'),
         entry('będę domu', 'Jutro będę domu szukał.'),
-        entry('będę domu', 'Wkrótce będę domu bronił.'),
       ]),
       { requireLessonCards: false },
     ).errors
-    expect(errors).toEqual([])
+    expect(errors).toEqual([
+      'dictionary/dom.yml: formExamples has 2 examples for "będę domu"; a compound future variant takes exactly one',
+    ])
   })
 
   it('requires the words of the phrase to be adjacent and in order', () => {
