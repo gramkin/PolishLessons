@@ -17,15 +17,15 @@ defineProps<{ notes: Card['notes'] }>()
     >
       <strong>{{ NOTE_KIND_NAMES[note.kind] }}.</strong> {{ note.text }}
       <p v-for="group in groupInstead(note.instead)" :key="group.ru" class="instead">
-        <strong>«{{ group.ru }}» по-польски:</strong>
-        <span v-for="(word, k) in group.words" :key="word.pl" class="instead-word">
+        <span class="instead-ru">«{{ group.ru }}» по-польски:</span>
+        <span v-for="word in group.words" :key="word.pl" class="instead-word">
           <NuxtLink v-if="word.id" :to="`/slovo/${word.id}`" lang="pl">{{ word.pl }}</NuxtLink>
           <span v-else lang="pl" class="instead-pl">{{ word.pl }}</span>
           <SpeakButton :text="word.pl" />
-          <template v-if="word.example">
-            (<span lang="pl" class="instead-pl">{{ word.example.pl }}</span>
-            <SpeakButton :text="word.example.pl" /> — {{ word.example.ru }})</template
-          ><template v-if="k < group.words.length - 1">, </template>
+          <span v-if="word.example">
+            — <span lang="pl" class="instead-pl">{{ word.example.pl }}</span>
+            <SpeakButton :text="word.example.pl" /> {{ word.example.ru }}
+          </span>
         </span>
       </p>
     </aside>
@@ -41,6 +41,12 @@ defineProps<{ notes: Card['notes'] }>()
 }
 .instead {
   margin: 0.5rem 0 0;
+}
+.instead-ru {
+  font-weight: 600;
+}
+.instead-word {
+  margin-left: 0.5rem;
 }
 .instead-pl {
   color: var(--accent-pl);
