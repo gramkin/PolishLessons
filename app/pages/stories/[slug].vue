@@ -3,15 +3,15 @@ import { LESSON_TITLE_KEY } from '~/utils/mistakes'
 
 const route = useRoute()
 const slug = String(route.params.slug)
-// StoryView marks known words with PlWord, which reads the word list synchronously.
-const { ready: wordsReady } = useWords()
 const { data: story } = await useStory(slug)
 const { progress } = useProgress()
-await wordsReady
 
 if (!story.value) {
   throw createError({ statusCode: 404, statusMessage: 'История не найдена', fatal: true })
 }
+
+// StoryView marks known words with PlWord, which reads the word list synchronously.
+await usePageWords(`/stories/${slug}`, story.value).ready
 
 // Mistakes in the questions below are filed under the story's title, as lesson quizzes are.
 provide(

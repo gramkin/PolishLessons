@@ -7,18 +7,19 @@ const route = useRoute()
 const path = normalizePath(route.path)
 
 const { nav, current, ready } = useLessonNav()
-// Lesson markdown renders PlWord, Pron, FalseFriend, CognateList and Quiz, all of
-// which read these synchronously, so both must resolve before the body renders.
-const { ready: wordsReady } = useWords()
 const { ready: patternsReady } = usePatterns()
 const { data: page } = await useAsyncData(`lesson:${path}`, () =>
   queryCollection('lessons').path(path).first(),
 )
-await Promise.all([ready, wordsReady, patternsReady])
+await Promise.all([ready, patternsReady])
 
 if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Урок не найден', fatal: true })
 }
+
+// Lesson markdown renders PlWord, Pron, FalseFriend, CognateList and Quiz, which read words and
+// patterns synchronously, so both must resolve before the body renders.
+await usePageWords(path, page.value.body).ready
 
 provide(LESSON_CHAPTER_KEY, page.value.chapter)
 const title = computed(() =>

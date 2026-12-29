@@ -4,12 +4,13 @@ import { storySlug } from '~/utils/story'
 // Shown under a chapter's last lesson: the graded texts that become readable with it.
 const props = defineProps<{ chapter: number }>()
 
-const { data: stories } = await useAsyncData('content:stories', () =>
-  queryCollection('stories').all(),
+// Titles only: whole stories here put every text into the payload of each chapter's last lesson.
+const { data: stories } = await useAsyncData(`chapter-stories:${props.chapter}`, async () =>
+  (await queryCollection('stories').select('stem', 'title', 'titleRu', 'chapter').all()).filter(
+    (story) => Number(story.chapter) === props.chapter,
+  ),
 )
-const list = computed(() =>
-  (stories.value ?? []).filter((story) => Number(story.chapter) === props.chapter),
-)
+const list = computed(() => stories.value ?? [])
 </script>
 
 <template>

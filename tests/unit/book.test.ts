@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import {
   bookId,
+  bookNav,
   bookSlug,
   chapterNeighbours,
   groupBooks,
@@ -84,5 +85,36 @@ describe('groupBooks', () => {
 
   it('shows a span when chapters differ in level', () => {
     expect(groupBooks([meta(1, 'Alicja', 'B2'), meta(2, 'Alicja', 'B1')])[0]!.level).toBe('B1–B2')
+  })
+})
+
+describe('bookNav', () => {
+  const meta = (n: number, title?: string) => ({
+    ...chapter(n, title),
+    titleRu: 'Книга',
+    author: 'Автор',
+    level: 'B1',
+  })
+  const all = [meta(1), meta(2), meta(3), meta(1, 'Prus')]
+
+  it("gives a chapter only its neighbours, not its book's contents", () => {
+    const nav = bookNav(all, 'alicja-02')
+    expect(nav.contents).toBeNull()
+    expect(nav.prev?.path).toBe('/books/alicja-01')
+    expect(nav.next?.path).toBe('/books/alicja-03')
+  })
+
+  it("gives a book id that book's contents", () => {
+    const nav = bookNav(all, 'alicja')
+    expect(nav.contents?.chapters.map((c) => c.path)).toEqual([
+      '/books/alicja-01',
+      '/books/alicja-02',
+      '/books/alicja-03',
+    ])
+    expect([nav.prev, nav.next]).toEqual([null, null])
+  })
+
+  it('finds nothing for an unknown slug', () => {
+    expect(bookNav(all, 'nic')).toEqual({ contents: null, prev: null, next: null })
   })
 })

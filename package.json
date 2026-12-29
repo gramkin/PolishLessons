@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "pnpm search-index && pnpm dict:publish && pnpm drills && pnpm idioms && nuxt dev",
     "build": "nuxt build",
-    "generate": "pnpm validate && pnpm lexicon && pnpm search-index && pnpm dict:publish && pnpm drills && pnpm idioms && tsx scripts/preview-refresh.ts --snapshot && nuxt generate && tsx scripts/preview-refresh.ts --commit",
+    "generate": "pnpm validate && pnpm lexicon && pnpm search-index && pnpm dict:publish && pnpm drills && pnpm idioms && tsx scripts/preview-refresh.ts --snapshot && nuxt generate && tsx scripts/preview-refresh.ts --commit && pnpm size",
     "preview": "serve .output/public -l 4173",
     "preview:refresh": "tsx scripts/preview-refresh.ts",
     "postinstall": "nuxt prepare",
@@ -15,6 +15,7 @@
     "format": "prettier --write .",
     "typecheck": "nuxt typecheck",
     "validate": "tsx scripts/validate-content.ts",
+    "size": "tsx scripts/check-size.ts",
     "lexicon": "tsx scripts/check-lexicon.ts",
     "search-index": "tsx scripts/build-search-index.ts",
     "drills": "tsx scripts/build-drills.ts",

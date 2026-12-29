@@ -1,34 +1,22 @@
 <script setup lang="ts">
-import { bookId, chapterNeighbours, groupBooks } from '~/utils/book'
+import { bookId } from '~/utils/book'
 
 const route = useRoute()
 const slug = String(route.params.slug)
 const { data: book } = await useBook(slug)
-const { data: chapters } = await useBookChapters()
+const { data: nav } = await useBookNav(slug)
 
 // `/books/<bookId>` is the book's table of contents rather than a chapter.
-const contents = computed(() =>
-  book.value ? null : (groupBooks(chapters.value ?? []).find((b) => b.id === slug) ?? null),
-)
+const contents = computed(() => (book.value ? null : (nav.value?.contents ?? null)))
 
 if (!book.value && !contents.value) {
   throw createError({ statusCode: 404, statusMessage: 'Книга не найдена', fatal: true })
 }
 
-// Built from the slug rather than the document's own stem, so the links do not
-// depend on the query happening to return it.
-const current = computed(() =>
-  book.value
-    ? {
-        stem: `books/${slug}`,
-        title: book.value.title,
-        chapter: book.value.chapter,
-        chapterTitle: book.value.chapterTitle,
-        chapterTitleRu: book.value.chapterTitleRu,
-      }
-    : null,
-)
-const neighbours = computed(() => chapterNeighbours(chapters.value ?? [], current.value))
+const neighbours = computed(() => ({
+  prev: nav.value?.prev ?? null,
+  next: nav.value?.next ?? null,
+}))
 
 useSeoMeta({
   title: () =>

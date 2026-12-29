@@ -97,3 +97,18 @@ export function groupBooks(chapters: BookChapterMeta[]): BookSummary[] {
     }
   })
 }
+
+export interface BookNav {
+  /** Set when the slug names a whole book: its table of contents. */
+  contents: BookSummary | null
+  prev: BookChapterRef | null
+  next: BookChapterRef | null
+}
+
+/** What the page `/books/<slug>` links to: a chapter's neighbours, or a book's contents. */
+export function bookNav(chapters: BookChapterMeta[], slug: string): BookNav {
+  const current = chapters.find((chapter) => bookSlug(chapter.stem) === slug)
+  if (current) return { contents: null, ...chapterNeighbours(chapters, current) }
+  const contents = groupBooks(chapters).find((book) => book.id === slug) ?? null
+  return { contents, prev: null, next: null }
+}
