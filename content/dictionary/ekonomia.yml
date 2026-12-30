@@ -1,0 +1,144 @@
+# review
+id: ekonomia
+format: 2
+lemma: "ekonomia"
+rank: 7413
+pos: noun
+pron: { cyr: "эконо́мья" }
+senses:
+  - id: economics
+    ru: "экономика (наука)"
+    examples:
+      - pl: "Studiuje ekonomię."
+        ru: "Он изучает экономику."
+        source: { kind: authored }
+      - pl: "Ekonomia to nudny przedmiot."
+        ru: "Экономика — скучный предмет."
+        source: { kind: authored }
+      - pl: "Dostał Nobla z ekonomii."
+        ru: "Он получил Нобелевскую премию по экономике."
+        source: { kind: authored }
+      - pl: "Zna się na ekonomii."
+        ru: "Он разбирается в экономике."
+        source: { kind: authored }
+  - id: thrift
+    ru: "экономичность, рациональность"
+    examples:
+      - pl: "Liczy się ekonomia ruchów."
+        ru: "Важна экономия движений."
+        source: { kind: authored }
+notes:
+  - { kind: false-friend, text: "EKONOMIA — наука; «экономика страны» — GOSPODARKA; «экономия» денег — OSZCZĘDNOŚĆ.", instead: [{ ru: "экономика (страны)", pl: "gospodarka", id: gospodarka }] }
+  - { kind: usage, text: "Экономист — EKONOMISTA; «экономический» — EKONOMICZNY, но «экономический кризис» — KRYZYS GOSPODARCZY." }
+  - { kind: pronunciation, text: "MIA — «мья», ударение на «но»: «эконо́мья»." }
+collocations:
+  - { pl: "studiować ekonomię", ru: "изучать экономику" }
+  - { pl: "podstawy ekonomii", ru: "основы экономики" }
+  - { pl: "ekonomia rynku", ru: "экономика рынка" }
+family:
+  - { pl: "ekonomiczny", ru: "экономический", relation: root }
+  - { pl: "gospodarka", ru: "экономика", relation: root, id: gospodarka }
+  - { pl: "oszczędność", ru: "экономия", relation: root, id: oszczednosc }
+etymology: "Из греческого oikonomia «ведение дома»."
+memory: "Ekonomia — в аудитории, gospodarka — в стране, oszczędność — в кошельке."
+idioms:
+  - { pl: "ekonomia słowa", ru: "лаконичность, экономия слов" }
+formExamplesSkip:
+  - { form: "ekonomio", reason: "звательный падеж: для неодушевлённого существительного он практически не употребляется" }
+  - { form: "ekonomiach", reason: "множественное число почти не употребляется" }
+  - { form: "ekonomiami", reason: "множественное число почти не употребляется" }
+  - { form: "ekonomie", reason: "множественное число почти не употребляется" }
+  - { form: "ekonomii", number: pl, reason: "множественное число почти не употребляется" }
+  - { form: "ekonomij", reason: "множественное число почти не употребляется" }
+  - { form: "ekonomiom", reason: "множественное число почти не употребляется" }
+formExamples:
+  - form: "ekonomia"
+    pl: "Ekonomia bada rynki."
+    ru: "Экономика изучает рынки."
+    source: { kind: authored }
+  - form: "ekonomia"
+    pl: "Nie pociąga mnie ekonomia."
+    ru: "Меня не привлекает экономика."
+    source: { kind: authored }
+  - form: "ekonomia"
+    pl: "Ekonomia i etyka rzadko idą w parze."
+    ru: "Экономика и этика редко идут рука об руку."
+    source: { kind: authored }
+  - form: "ekonomią"
+    pl: "Interesuje się ekonomią."
+    ru: "Она интересуется экономикой."
+    source: { kind: authored }
+  - form: "ekonomią"
+    pl: "Kieruje się ekonomią, nie sercem."
+    ru: "Он руководствуется расчётом, а не сердцем."
+    source: { kind: authored }
+  - form: "ekonomią"
+    pl: "Matematyka łączy się z ekonomią."
+    ru: "Математика связана с экономикой."
+    source: { kind: authored }
+  - form: "ekonomię"
+    pl: "Skończyła ekonomię w Krakowie."
+    ru: "Она окончила экономический в Кракове."
+    source: { kind: authored }
+  - form: "ekonomię"
+    pl: "Wykłada ekonomię od lat."
+    ru: "Он много лет преподаёт экономику."
+    source: { kind: authored }
+  - form: "ekonomię"
+    pl: "Rozumie ekonomię lepiej niż minister."
+    ru: "Он понимает экономику лучше министра."
+    source: { kind: authored }
+  - form: "ekonomii"
+    cell: "Родительный"
+    number: sg
+    pl: "Student ekonomii pracuje w banku."
+    ru: "Студент-экономист работает в банке."
+    source: { kind: authored }
+  - form: "ekonomii"
+    cell: "Родительный"
+    number: sg
+    pl: "Nie rozumiem ekonomii."
+    ru: "Я не понимаю экономику."
+    source: { kind: authored }
+  - form: "ekonomii"
+    cell: "Родительный"
+    number: sg
+    pl: "Uczy ekonomii w liceum."
+    ru: "Она преподаёт экономику в лицее."
+    source: { kind: authored }
+  - form: "ekonomii"
+    cell: "Дательный"
+    number: sg
+    pl: "Poświęcił ekonomii całe życie."
+    ru: "Он посвятил экономике всю жизнь."
+    source: { kind: authored }
+  - form: "ekonomii"
+    cell: "Дательный"
+    number: sg
+    pl: "Przeczy to ekonomii."
+    ru: "Это противоречит экономике."
+    source: { kind: authored }
+  - form: "ekonomii"
+    cell: "Дательный"
+    number: sg
+    pl: "Dzięki ekonomii rozumie giełdę."
+    ru: "Благодаря экономике он понимает биржу."
+    source: { kind: authored }
+  - form: "ekonomii"
+    cell: "Предложный"
+    number: sg
+    pl: "Napisał książkę o ekonomii."
+    ru: "Он написал книгу об экономике."
+    source: { kind: authored }
+  - form: "ekonomii"
+    cell: "Предложный"
+    number: sg
+    pl: "Po ekonomii znalazł świetną pracę."
+    ru: "После экономического он нашёл отличную работу."
+    source: { kind: authored }
+  - form: "ekonomii"
+    cell: "Предложный"
+    number: sg
+    pl: "W ekonomii nic nie jest za darmo."
+    ru: "В экономике ничего не бывает бесплатно."
+    source: { kind: authored }
