@@ -1,0 +1,103 @@
+# review
+id: wydobycie
+format: 2
+lemma: "wydobycie"
+rank: 7240
+pos: noun
+pron: { cyr: "выдобы́це" }
+senses:
+  - id: extraction
+    ru: "добыча (угля, нефти)"
+    examples:
+      - pl: "Wydobycie węgla spada."
+        ru: "Добыча угля падает."
+        source: { kind: authored }
+      - pl: "Kraj żyje z wydobycia ropy."
+        ru: "Страна живёт за счёт добычи нефти."
+        source: { kind: authored }
+      - pl: "Koszty wydobycia rosną."
+        ru: "Расходы на добычу растут."
+        source: { kind: authored }
+  - id: getting-out
+    ru: "извлечение"
+    examples:
+      - pl: "Wydobycie wraku trwało miesiąc."
+        ru: "Подъём затонувшего судна занял месяц."
+        source: { kind: authored }
+      - pl: "Pracują nad wydobyciem ofiar spod gruzów."
+        ru: "Они работают над извлечением пострадавших из-под завалов."
+        source: { kind: authored }
+notes:
+  - { kind: false-friend, text: "WYDOBYCIE — процесс, «добывание». «Добыча» охотника или вора — ZDOBYCZ, ŁUP.", instead: [{ ru: "добыча (охотника)", pl: "zdobycz", example: { pl: "Lew pilnuje swojej zdobyczy.", ru: "Лев стережёт свою добычу." } }] }
+  - { kind: pronunciation, text: "CIE — мягкое «це»: «выдобы́це»." }
+collocations:
+  - { pl: "wydobycie węgla", ru: "добыча угля" }
+  - { pl: "wydobycie ropy", ru: "добыча нефти" }
+  - { pl: "koszty wydobycia", ru: "расходы на добычу" }
+family:
+  - { pl: "wydobyć", ru: "добыть, извлечь", relation: root, id: wydobyc }
+  - { pl: "zdobyć", ru: "добыть, завоевать", relation: root, id: zdobyc }
+  - { pl: "kopalnia", ru: "шахта", relation: root, id: kopalnia }
+  - { pl: "węgiel", ru: "уголь", relation: root, id: wegiel }
+etymology: "От WYDOBYĆ: WY- «вы-» + DOBYĆ «добыть»."
+memory: "Wy-dobycie — «вы-добывание» из-под земли."
+idioms:
+  - { pl: "wydobycie na światło dzienne", ru: "извлечение на свет" }
+formExamplesSkip:
+  - { form: "wydobycia", number: pl, reason: "множественное число почти не употребляется" }
+  - { form: "wydobyciach", reason: "множественное число почти не употребляется" }
+  - { form: "wydobyciami", reason: "множественное число почти не употребляется" }
+  - { form: "wydobyciom", reason: "множественное число почти не употребляется" }
+  - { form: "wydobyć", reason: "множественное число почти не употребляется" }
+formExamples:
+  - form: "wydobycia"
+    number: sg
+    pl: "Firma zwiększa tempo wydobycia."
+    ru: "Фирма наращивает темп добычи."
+    source: { kind: authored }
+  - form: "wydobycia"
+    number: sg
+    pl: "Ekolodzy żądają zakończenia wydobycia."
+    ru: "Экологи требуют прекратить добычу."
+    source: { kind: authored }
+  - form: "wydobycia"
+    number: sg
+    pl: "Do wydobycia auta z rzeki użyto dźwigu."
+    ru: "Чтобы поднять машину из реки, использовали кран."
+    source: { kind: authored }
+  - form: "wydobycie"
+    pl: "Wydobycie gazu ruszy wiosną."
+    ru: "Добыча газа начнётся весной."
+    source: { kind: authored }
+  - form: "wydobycie"
+    pl: "Zatrzymano wydobycie w kopalni."
+    ru: "В шахте остановили добычу."
+    source: { kind: authored }
+  - form: "wydobycie"
+    pl: "Wydobycie skrzyni z dna kosztowało fortunę."
+    ru: "Подъём сундука со дна стоил целое состояние."
+    source: { kind: authored }
+  - form: "wydobyciem"
+    pl: "Zajmują się wydobyciem złota."
+    ru: "Они занимаются добычей золота."
+    source: { kind: authored }
+  - form: "wydobyciem"
+    pl: "Miasto powstało razem z wydobyciem soli."
+    ru: "Город возник вместе с добычей соли."
+    source: { kind: authored }
+  - form: "wydobyciem"
+    pl: "Kto kieruje wydobyciem?"
+    ru: "Кто руководит добычей?"
+    source: { kind: authored }
+  - form: "wydobyciu"
+    pl: "Region zawdzięcza bogactwo wydobyciu srebra."
+    ru: "Край обязан богатством добыче серебра."
+    source: { kind: authored }
+  - form: "wydobyciu"
+    pl: "Mieszkańcy sprzeciwiają się wydobyciu gazu."
+    ru: "Жители против добычи газа."
+    source: { kind: authored }
+  - form: "wydobyciu"
+    pl: "Po wydobyciu soli zostały wielkie komory."
+    ru: "После добычи соли остались огромные камеры."
+    source: { kind: authored }
