@@ -1,0 +1,61 @@
+# review
+id: stale
+format: 2
+lemma: "stale"
+rank: 5114
+pos: adv
+pron: { cyr: "ста́ле" }
+senses:
+  - id: constantly
+    ru: "постоянно, всё время"
+    examples:
+      - pl: "On stale się spóźnia."
+        ru: "Он постоянно опаздывает."
+        source: { kind: authored }
+      - pl: "Ceny stale rosną."
+        ru: "Цены постоянно растут."
+        source: { kind: authored }
+      - pl: "Stale szukam okularów."
+        ru: "Я постоянно ищу очки."
+        source: { kind: authored }
+  - id: permanently
+    ru: "постоянно (жить, работать)"
+    examples:
+      - pl: "Od roku mieszka stale w Gdańsku."
+        ru: "Уже год он постоянно живёт в Гданьске."
+        source: { kind: authored }
+      - pl: "Lekarz jest tu stale obecny."
+        ru: "Врач постоянно находится здесь."
+        source: { kind: authored }
+notes:
+  - { kind: false-friend, text: "STALE — «постоянно», а не «стало». «Стало (холодно)» — ZROBIŁO SIĘ.", instead: [{ ru: "стало (стало холодно)", pl: "zrobić się", id: zrobic }] }
+  - { kind: usage, text: "Синонимы: CIĄGLE, WCIĄŻ. STALE чуть более книжное и подчёркивает регулярность; NA STAŁE — «насовсем»: PRZEPROWADZIĆ SIĘ NA STAŁE." }
+collocations:
+  - { pl: "stale rosnąć", ru: "постоянно расти" }
+  - { pl: "stale obecny", ru: "постоянно присутствующий" }
+  - { pl: "mieszkać stale", ru: "жить постоянно" }
+family:
+  - { pl: "stały", ru: "постоянный", relation: root, id: staly }
+  - { pl: "stałość", ru: "постоянство", relation: derived }
+  - { pl: "stać", ru: "стоять", relation: root, id: stac }
+  - { pl: "czasami", ru: "иногда", relation: antonym }
+etymology: "От STAŁY «постоянный», а то — от STAĆ «стоять»: то, что стоит и не меняется."
+memory: "Stale — «постоянно»: stały «стоит на месте». On stale się spóźnia."
+idioms:
+  - { pl: "stale to samo", ru: "вечно одно и то же" }
+formExamplesSkip:
+  - { form: "stalej", reason: "сравнительная степень есть только в словарях: «постояннее» по-польски — częściej или regularniej" }
+  - { form: "najstalej", reason: "превосходная степень есть только в словарях, в речи не употребляется" }
+formExamples:
+  - form: "stale"
+    pl: "Stale zapominam o jej urodzinach."
+    ru: "Я постоянно забываю про её день рождения."
+    source: { kind: authored }
+  - form: "stale"
+    pl: "Telefon stale dzwoni."
+    ru: "Телефон всё время звонит."
+    source: { kind: authored }
+  - form: "stale"
+    pl: "Lekarze stale kontrolują jego serce."
+    ru: "Врачи постоянно следят за его сердцем."
+    source: { kind: authored }

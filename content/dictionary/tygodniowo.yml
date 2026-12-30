@@ -1,0 +1,54 @@
+# review
+id: tygodniowo
+format: 2
+lemma: "tygodniowo"
+rank: 7141
+pos: adv
+pron: { cyr: "тыгодньо́во" }
+senses:
+  - id: weekly
+    ru: "в неделю, за неделю"
+    examples:
+      - pl: "Pracuję czterdzieści godzin tygodniowo."
+        ru: "Я работаю сорок часов в неделю."
+        source: { kind: authored }
+      - pl: "Ile zarabiasz tygodniowo?"
+        ru: "Сколько ты зарабатываешь в неделю?"
+        source: { kind: authored }
+      - pl: "Ćwiczy trzy razy tygodniowo."
+        ru: "Он тренируется три раза в неделю."
+        source: { kind: authored }
+      - pl: "Wydaję na jedzenie dwieście złotych tygodniowo."
+        ru: "Я трачу на еду двести злотых в неделю."
+        source: { kind: authored }
+      - pl: "Pociąg kursuje dwa razy tygodniowo."
+        ru: "Поезд ходит два раза в неделю."
+        source: { kind: authored }
+notes:
+  - { kind: usage, text: "Так образуются все «в такой-то срок»: DZIENNIE «в день», TYGODNIOWO «в неделю», MIESIĘCZNIE «в месяц», ROCZNIE «в год». Другой вариант — NA TYDZIEŃ, W TYGODNIU: DWA RAZY W TYGODNIU." }
+  - { kind: false-friend, text: "TYDZIEŃ — «неделя», а NIEDZIELA — «воскресенье».", instead: [{ ru: "неделя", pl: "tydzień", id: tydzien }] }
+collocations:
+  - { pl: "trzy razy tygodniowo", ru: "три раза в неделю" }
+  - { pl: "godzin tygodniowo", ru: "часов в неделю" }
+  - { pl: "płacić tygodniowo", ru: "платить понедельно" }
+family:
+  - { pl: "tydzień", ru: "неделя", relation: root, id: tydzien }
+  - { pl: "tygodniowy", ru: "недельный", relation: derived }
+  - { pl: "tygodnik", ru: "еженедельник", relation: derived, id: tygodnik }
+etymology: "От TYDZIEŃ «неделя», а то сложилось из «тот (же) день»: от одного дня до того же дня."
+memory: "Tygodniowo — «в неделю»: tydzień — это «тот же день» через семь дней."
+idioms:
+  - { pl: "raz tygodniowo", ru: "раз в неделю" }
+formExamples:
+  - form: "tygodniowo"
+    pl: "Płacę za pokój sto euro tygodniowo."
+    ru: "Я плачу за комнату сто евро в неделю."
+    source: { kind: authored }
+  - form: "tygodniowo"
+    pl: "Uczymy się pięć godzin tygodniowo."
+    ru: "Мы учимся пять часов в неделю."
+    source: { kind: authored }
+  - form: "tygodniowo"
+    pl: "Czyta dwie książki tygodniowo."
+    ru: "Она читает две книги в неделю."
+    source: { kind: authored }

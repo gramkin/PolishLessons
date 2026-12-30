@@ -1,0 +1,57 @@
+# review
+id: wlacznie
+format: 2
+lemma: "włącznie"
+rank: 7224
+pos: adv
+pron: { cyr: "вуо́нчне" }
+senses:
+  - id: inclusive
+    ru: "включительно"
+    examples:
+      - pl: "Sklep jest czynny do piątku włącznie."
+        ru: "Магазин работает до пятницы включительно."
+        source: { kind: authored }
+      - pl: "Przeczytaj strony od dziesiątej do dwudziestej włącznie."
+        ru: "Прочитай страницы с десятой по двадцатую включительно."
+        source: { kind: authored }
+      - pl: "Od poniedziałku do czwartku włącznie jestem w biurze."
+        ru: "С понедельника по четверг включительно я в офисе."
+        source: { kind: authored }
+  - id: including
+    ru: "включая, в том числе (с Z)"
+    examples:
+      - pl: "Spóźnili się wszyscy, włącznie z szefem."
+        ru: "Опоздали все, включая начальника."
+        source: { kind: authored }
+      - pl: "Pada cały tydzień, włącznie z dzisiaj."
+        ru: "Дождь идёт всю неделю, включая сегодняшний день."
+        source: { kind: authored }
+notes:
+  - { kind: government, text: "«Включая кого-то» — WŁĄCZNIE Z + творительный: WŁĄCZNIE ZE MNĄ «включая меня». Русское «включая» требует винительного." }
+  - { kind: pronunciation, text: "Ł — «у», Ą перед CZ — «он»: «вуо́нчне»." }
+collocations:
+  - { pl: "do końca maja włącznie", ru: "до конца мая включительно" }
+  - { pl: "włącznie z dziećmi", ru: "включая детей" }
+  - { pl: "od środy do piątku włącznie", ru: "со среды по пятницу включительно" }
+family:
+  - { pl: "włączyć", ru: "включить", relation: root, id: wlaczyc }
+  - { pl: "włącznik", ru: "выключатель", relation: derived }
+  - { pl: "wyłącznie", ru: "исключительно, только", relation: antonym, id: wylacznie }
+etymology: "От WŁĄCZYĆ «включить»; корень тот же, что в русском «разлучить»."
+memory: "Włącznie — «включительно», а wyłącznie — «исключительно, только»: одна буква, смысл обратный."
+idioms:
+  - { pl: "ze mną włącznie", ru: "и я в том числе" }
+formExamples:
+  - form: "włącznie"
+    pl: "Urlop mam do niedzieli włącznie."
+    ru: "Отпуск у меня до воскресенья включительно."
+    source: { kind: authored }
+  - form: "włącznie"
+    pl: "Zniknęło wszystko, włącznie z meblami."
+    ru: "Пропало всё, включая мебель."
+    source: { kind: authored }
+  - form: "włącznie"
+    pl: "Wystawa trwa do trzeciego maja włącznie."
+    ru: "Выставка продлится до третьего мая включительно."
+    source: { kind: authored }

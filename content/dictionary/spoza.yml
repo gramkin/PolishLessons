@@ -1,0 +1,56 @@
+# review
+id: spoza
+format: 2
+lemma: "spoza"
+rank: 7465
+pos: prep
+pron: { cyr: "спо́за" }
+senses:
+  - id: from-outside
+    ru: "из-за пределов, не из"
+    examples:
+      - pl: "Jest spoza Warszawy."
+        ru: "Он не из Варшавы."
+        source: { kind: authored }
+      - pl: "To studenci spoza Unii."
+        ru: "Это студенты не из стран Евросоюза."
+        source: { kind: authored }
+      - pl: "W klubie są też ludzie spoza szkoły."
+        ru: "В клубе есть и люди не из школы."
+        source: { kind: authored }
+  - id: from-behind
+    ru: "из-за"
+    examples:
+      - pl: "Słońce wyszło spoza chmur."
+        ru: "Солнце вышло из-за туч."
+        source: { kind: authored }
+      - pl: "Głos dobiegał spoza zasłony."
+        ru: "Голос доносился из-за занавески."
+        source: { kind: authored }
+notes:
+  - { kind: government, text: "SPOZA + родительный: SPOZA MIASTA «не из города», SPOZA FIRMY «со стороны»." }
+  - { kind: usage, text: "В значении «из-за (предмета)» чаще ZZA: ZZA ROGU «из-за угла». «Из-за (по причине)» — Z POWODU или PRZEZ." }
+collocations:
+  - { pl: "osoba spoza firmy", ru: "человек со стороны" }
+  - { pl: "spoza miasta", ru: "не местный, не из города" }
+  - { pl: "spoza Europy", ru: "не из Европы" }
+family:
+  - { pl: "poza", ru: "вне, за; кроме", relation: root, id: poza }
+  - { pl: "zza", ru: "из-за", relation: root, id: zza }
+etymology: "Z «из» + POZA «за пределами»."
+memory: "Spoza = z + poza: «из того, что вне». Spoza Warszawy — не из Варшавы."
+idioms:
+  - { pl: "ktoś spoza branży", ru: "человек со стороны, не из этой сферы" }
+formExamples:
+  - form: "spoza"
+    pl: "Zatrudniono kogoś spoza firmy."
+    ru: "На работу взяли человека со стороны."
+    source: { kind: authored }
+  - form: "spoza"
+    pl: "Goście spoza miasta mają zniżkę."
+    ru: "Гостям из других городов скидка."
+    source: { kind: authored }
+  - form: "spoza"
+    pl: "Spoza drzew widać było jezioro."
+    ru: "Из-за деревьев виднелось озеро."
+    source: { kind: authored }

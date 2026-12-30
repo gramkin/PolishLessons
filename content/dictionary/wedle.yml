@@ -1,0 +1,54 @@
+# review
+id: wedle
+format: 2
+lemma: "wedle"
+rank: 7360
+pos: prep
+pron: { cyr: "вэ́дле" }
+senses:
+  - id: according-to
+    ru: "согласно, по"
+    examples:
+      - pl: "Wedle prawa jest niewinny."
+        ru: "По закону он невиновен."
+        source: { kind: authored }
+      - pl: "Wszystko zrobiono wedle planu."
+        ru: "Всё сделали согласно плану."
+        source: { kind: authored }
+      - pl: "Wedle mnie to błąd."
+        ru: "По-моему, это ошибка."
+        source: { kind: authored }
+      - pl: "Wedle legendy śpi tu smok."
+        ru: "По легенде, здесь спит дракон."
+        source: { kind: authored }
+      - pl: "Zrób to wedle własnego pomysłu."
+        ru: "Сделай это по собственному замыслу."
+        source: { kind: authored }
+notes:
+  - { kind: government, text: "WEDLE + родительный: WEDLE PLANU, WEDLE ZWYCZAJU. Русское «согласно» требует дательного: «согласно плану»." }
+  - { kind: register, text: "Слегка устаревшее и книжное. Обычные слова — WEDŁUG (WEDŁUG MNIE «по-моему») и ZGODNIE Z." }
+  - { kind: false-friend, text: "Не «возле»: в старом языке WEDLE значило и «рядом», но теперь «возле» — OBOK, KOŁO.", instead: [{ ru: "возле", pl: "obok", id: obok }] }
+collocations:
+  - { pl: "wedle życzenia", ru: "по желанию" }
+  - { pl: "wedle uznania", ru: "по своему усмотрению" }
+  - { pl: "wedle prawa", ru: "по закону" }
+family:
+  - { pl: "według", ru: "согласно, по", relation: root, id: wedlug }
+  - { pl: "obok", ru: "рядом", relation: root, id: obok }
+etymology: "Из старого предлога WEDLE «возле»; родня русскому «подле» и «возле»."
+memory: "Wedle = według: «согласно». Wedle życzenia — по желанию."
+idioms:
+  - { pl: "wedle stawu grobla", ru: "по пруду и плотина (по средствам и расходы)" }
+formExamples:
+  - form: "wedle"
+    pl: "Rozdaj to wedle uznania."
+    ru: "Раздай это по своему усмотрению."
+    source: { kind: authored }
+  - form: "wedle"
+    pl: "Wedle tradycji młodzi witają gości chlebem."
+    ru: "По традиции молодожёны встречают гостей хлебом."
+    source: { kind: authored }
+  - form: "wedle"
+    pl: "Każdemu wedle zasług."
+    ru: "Каждому по заслугам."
+    source: { kind: authored }

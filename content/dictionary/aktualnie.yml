@@ -1,0 +1,57 @@
+# review
+id: aktualnie
+format: 2
+lemma: "aktualnie"
+rank: 7107
+pos: adv
+pron: { cyr: "актуа́льне" }
+senses:
+  - id: currently
+    ru: "сейчас, в настоящее время"
+    examples:
+      - pl: "Aktualnie nie pracuję."
+        ru: "Сейчас я не работаю."
+        source: { kind: authored }
+      - pl: "Aktualnie mieszka w Berlinie."
+        ru: "В настоящее время он живёт в Берлине."
+        source: { kind: authored }
+      - pl: "Ten model jest aktualnie niedostępny."
+        ru: "Эта модель сейчас недоступна."
+        source: { kind: authored }
+      - pl: "Aktualnie trwa remont dachu."
+        ru: "Сейчас идёт ремонт крыши."
+        source: { kind: authored }
+      - pl: "Nie mam aktualnie czasu."
+        ru: "Сейчас у меня нет времени."
+        source: { kind: authored }
+notes:
+  - { kind: false-friend, text: "AKTUALNIE — «сейчас», а не «актуально». «Это актуально» — TO JEST AKTUALNE или WAŻNE.", instead: [{ ru: "актуально (важно сейчас)", pl: "ważny", id: wazny }] }
+  - { kind: usage, text: "Разговорные синонимы: TERAZ, OBECNIE. AKTUALNIE звучит деловито и обычно в анкетах и новостях." }
+collocations:
+  - { pl: "aktualnie dostępny", ru: "доступный сейчас" }
+  - { pl: "aktualnie obowiązujący", ru: "действующий в настоящее время" }
+  - { pl: "aktualnie zatrudniony", ru: "работающий в настоящее время" }
+family:
+  - { pl: "aktualny", ru: "актуальный; нынешний", relation: root, id: aktualny }
+  - { pl: "aktualność", ru: "актуальность; новость", relation: derived }
+  - { pl: "aktualizacja", ru: "обновление", relation: derived }
+etymology: "Из латинского actualis «действительный» через AKTUALNY «нынешний»."
+memory: "Aktualnie — «сейчас», а не «актуально»: Aktualnie nie pracuję."
+idioms:
+  - { pl: "aktualnie w sprzedaży", ru: "сейчас в продаже" }
+formExamplesSkip:
+  - { form: "aktualniej", reason: "сравнительная степень есть только в словарях: «сейчас» не бывает большим или меньшим" }
+  - { form: "najaktualniej", reason: "превосходная степень есть только в словарях, в речи не употребляется" }
+formExamples:
+  - form: "aktualnie"
+    pl: "Aktualnie szukamy nowego mieszkania."
+    ru: "Сейчас мы ищем новую квартиру."
+    source: { kind: authored }
+  - form: "aktualnie"
+    pl: "Czym się pani aktualnie zajmuje?"
+    ru: "Чем вы сейчас занимаетесь?"
+    source: { kind: authored }
+  - form: "aktualnie"
+    pl: "Dyrektor jest aktualnie na urlopie."
+    ru: "Директор сейчас в отпуске."
+    source: { kind: authored }

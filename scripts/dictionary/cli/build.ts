@@ -8,11 +8,19 @@ import type { Draft } from '../lib/draft'
 import { CONTENT, DATA, SOURCES } from '../lib/paths'
 import { readTatoeba } from '../lib/tatoeba'
 
+// `--ids a,b` builds only those cards: a new batch need not wait for the other thousands.
+const idsArg = process.argv.indexOf('--ids')
+const only = idsArg >= 0 ? new Set(process.argv[idsArg + 1]!.split(',')) : null
+
 const cardFiles = existsSync(CONTENT.cards)
   ? readdirSync(CONTENT.cards)
-      .filter((f) => f.endsWith('.yml'))
+      .filter((f) => f.endsWith('.yml') && (!only || only.has(f.slice(0, -4))))
       .sort()
   : []
+if (only && cardFiles.length !== only.size)
+  throw new Error(
+    `no card for: ${[...only].filter((id) => !cardFiles.includes(`${id}.yml`)).join(', ')}`,
+  )
 const cards = cardFiles.map((file) =>
   cardSchema.parse(parseYaml(readFileSync(join(CONTENT.cards, file), 'utf8'))),
 )
@@ -55,12 +63,13 @@ const versions = {
 
 const wantedIds = new Set(cards.flatMap(referencedTatoebaIds))
 const sentences = new Map(
-  (
-    await readTatoeba({
-      pol: SOURCES.tatoebaPol,
-      links: SOURCES.tatoebaLinks,
-      rus: SOURCES.tatoebaRus,
-    })
+  (wantedIds.size === 0
+    ? []
+    : await readTatoeba({
+        pol: SOURCES.tatoebaPol,
+        links: SOURCES.tatoebaLinks,
+        rus: SOURCES.tatoebaRus,
+      })
   )
     .filter((s) => wantedIds.has(s.id))
     .map((s) => [s.id, s]),

@@ -1,0 +1,55 @@
+# review
+id: przypadkowo
+format: 2
+lemma: "przypadkowo"
+rank: 4360
+pos: adv
+pron: { cyr: "пшыпатко́во" }
+senses:
+  - id: accidentally
+    ru: "случайно"
+    examples:
+      - pl: "Spotkaliśmy się przypadkowo."
+        ru: "Мы встретились случайно."
+        source: { kind: authored }
+      - pl: "Przypadkowo usunąłem ten plik."
+        ru: "Я случайно удалил этот файл."
+        source: { kind: authored }
+      - pl: "Dowiedziała się o tym przypadkowo."
+        ru: "Она узнала об этом случайно."
+        source: { kind: authored }
+      - pl: "Przypadkowo włączył alarm."
+        ru: "Он случайно включил сигнализацию."
+        source: { kind: authored }
+      - pl: "Znalazłem to zdjęcie zupełnie przypadkowo."
+        ru: "Я нашёл эту фотографию совершенно случайно."
+        source: { kind: authored }
+notes:
+  - { kind: usage, text: "PRZYPADKOWO — «случайно, не нарочно». В разговоре чаще PRZYPADKIEM: PRZYPADKIEM ZNALAZŁEM. В вопросе «ты случайно не…?» — только PRZYPADKIEM или CZASEM: NIE WIESZ PRZYPADKIEM?" }
+  - { kind: false-friend, text: "PRZYPADEK — не «припадок», а «случай; падеж». Припадок — ATAK, NAPAD.", instead: [{ ru: "припадок", pl: "atak", id: atak }] }
+collocations:
+  - { pl: "nie przypadkowo", ru: "не случайно" }
+  - { pl: "przypadkowo spotkać", ru: "случайно встретить" }
+  - { pl: "przypadkowo usłyszeć", ru: "случайно услышать" }
+family:
+  - { pl: "przypadek", ru: "случай; падеж", relation: root, id: przypadek }
+  - { pl: "przypadkowy", ru: "случайный", relation: derived, id: przypadkowy }
+  - { pl: "przypadkiem", ru: "случайно", relation: root }
+  - { pl: "celowo", ru: "нарочно", relation: antonym, id: celowo }
+etymology: "От PRZYPADEK «случай», буквально «то, что припало, выпало»; тот же корень, что в русском «падать»."
+memory: "Przypadkowo — «случайно»: случай по-польски przypadek, то, что «выпало»."
+idioms:
+  - { pl: "zupełnie przypadkowo", ru: "совершенно случайно" }
+formExamples:
+  - form: "przypadkowo"
+    pl: "Przypadkowo wsiadłem do złego autobusu."
+    ru: "Я случайно сел не в тот автобус."
+    source: { kind: authored }
+  - form: "przypadkowo"
+    pl: "To nie stało się przypadkowo."
+    ru: "Это произошло не случайно."
+    source: { kind: authored }
+  - form: "przypadkowo"
+    pl: "Przypadkowo wylała kawę na dokumenty."
+    ru: "Она случайно пролила кофе на документы."
+    source: { kind: authored }

@@ -1,0 +1,56 @@
+# review
+id: naraz
+format: 2
+lemma: "naraz"
+rank: 7099
+pos: adv
+pron: { cyr: "на́рас" }
+senses:
+  - id: at-once
+    ru: "сразу, одновременно"
+    examples:
+      - pl: "Nie mówcie wszyscy naraz."
+        ru: "Не говорите все сразу."
+        source: { kind: authored }
+      - pl: "Nie da się robić dwóch rzeczy naraz."
+        ru: "Нельзя делать два дела одновременно."
+        source: { kind: authored }
+      - pl: "Wszystkiego naraz nie zrobisz."
+        ru: "Всего сразу не сделаешь."
+        source: { kind: authored }
+  - id: suddenly
+    ru: "вдруг"
+    examples:
+      - pl: "Naraz zgasło światło."
+        ru: "Вдруг погас свет."
+        source: { kind: authored }
+      - pl: "Szedł spokojnie i naraz się zatrzymał."
+        ru: "Он спокойно шёл и вдруг остановился."
+        source: { kind: authored }
+notes:
+  - { kind: usage, text: "NARAZ — «за один раз, одновременно»; синоним — JEDNOCZEŚNIE. В повествовании — «вдруг», как NAGLE, но книжнее." }
+  - { kind: false-friend, text: "Не путайте с NA RAZIE (раздельно) — «пока»: NA RAZIE! «Пока!», NA RAZIE NIE WIEM «пока не знаю»." }
+collocations:
+  - { pl: "wszyscy naraz", ru: "все сразу" }
+  - { pl: "dwie rzeczy naraz", ru: "два дела сразу" }
+  - { pl: "wszystko naraz", ru: "всё сразу" }
+family:
+  - { pl: "raz", ru: "раз", relation: root, id: raz }
+  - { pl: "od razu", ru: "сразу", relation: root }
+etymology: "Слияние NA + RAZ «на раз, за один раз»; тот же корень, что в русском «раз»."
+memory: "Naraz — «за раз»: wszyscy naraz — все сразу. А na razie — «пока»."
+idioms:
+  - { pl: "nie wszystko naraz", ru: "не всё сразу" }
+formExamples:
+  - form: "naraz"
+    pl: "Zjadł naraz trzy kanapki."
+    ru: "Он съел три бутерброда за раз."
+    source: { kind: authored }
+  - form: "naraz"
+    pl: "Zadzwoniły dwa telefony naraz."
+    ru: "Одновременно зазвонили два телефона."
+    source: { kind: authored }
+  - form: "naraz"
+    pl: "Naraz ktoś zapukał do drzwi."
+    ru: "Вдруг кто-то постучал в дверь."
+    source: { kind: authored }
