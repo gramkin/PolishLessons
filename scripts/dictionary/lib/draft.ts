@@ -95,17 +95,22 @@ export function buildDraft(
   wikiEntries: WikiEntry[],
   sentences: TatoebaSentence[],
   tokenIndex: Map<string, number[]>,
-  /** The card's own `aspect:`, used when Wiktionary has no aspect tag for the verb. */
+  /** The card's own `aspect:`, used when Wiktionary has no aspect tag for the verb or has both. */
   cardAspect: Aspect | null = null,
 ): Draft {
   const selected = wikiEntries.length > 0 ? selectEntries(wikiEntries, entry.pos) : []
   const merged = mergeEntries(selected)
   // Without an aspect the paradigm has no compound future and titles a perfective's future
   // «Настоящее время», so a verb Wiktionary leaves untagged takes the aspect from its card,
-  // and failing that from PoliMorf.
+  // and failing that from PoliMorf. The card also decides when Wiktionary gives both aspects:
+  // «unosić» is imperfective, and its rare perfective homonym would retitle the present table.
+  const wikiAspect = aspectOf(selected)
   const aspect =
     entry.pos === 'verb'
-      ? (aspectOf(selected) ?? cardAspect ?? aspectFromTags(rows, entry.lemma))
+      ? ((wikiAspect === 'biaspectual' ? cardAspect : null) ??
+        wikiAspect ??
+        cardAspect ??
+        aspectFromTags(rows, entry.lemma))
       : null
   const own = [...rows, ...borrowedRows(rows, entry.lemma, entry.pos)]
   const paradigm = buildParadigm(entry.pos, entry.lemma, own, merged.forms, aspect)

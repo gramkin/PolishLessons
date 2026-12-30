@@ -73,6 +73,15 @@ describe('buildDraft', () => {
     expect(fromCard.aspect).toBe('perf')
     expect(fromCard.allForms).toEqual(fromPolimorf.allForms)
   })
+
+  it('lets the card decide when Wiktionary gives both aspects', () => {
+    const both = (wiki.get('mieć') ?? []).map((entry) => ({
+      ...entry,
+      tags: ['imperfective', 'perfective'],
+    }))
+    expect(buildDraft(miecEntry, rows, both, sentences, tokenIndex).aspect).toBe('biaspectual')
+    expect(buildDraft(miecEntry, rows, both, sentences, tokenIndex, 'imperf').aspect).toBe('imperf')
+  })
 })
 
 describe('aspectFromTags', () => {
