@@ -1,0 +1,219 @@
+# review
+id: skazany
+format: 2
+lemma: "skazany"
+rank: 3211
+pos: adj
+pron: { cyr: "сказа́ны" }
+senses:
+  - id: convicted
+    ru: "осуждённый"
+    examples:
+      - pl: "Został skazany na pięć lat."
+        ru: "Его приговорили к пяти годам."
+        source: { kind: authored }
+      - pl: "Skazany uciekł z więzienia."
+        ru: "Осуждённый сбежал из тюрьмы."
+        source: { kind: authored }
+      - pl: "Był już dwa razy skazany."
+        ru: "Он уже дважды был судим."
+        source: { kind: authored }
+  - id: doomed
+    ru: "обречённый"
+    examples:
+      - pl: "Ten plan jest skazany na porażkę."
+        ru: "Этот план обречён на провал."
+        source: { kind: authored }
+      - pl: "Jesteśmy na siebie skazani."
+        ru: "Мы обречены друг на друга."
+        source: { kind: authored }
+notes:
+  - { kind: false-friend, text: "SKAZANY — «осуждённый, обречённый», а не «сказанный» (POWIEDZIANY).", instead: [{ ru: "сказанный", pl: "powiedziany", example: { pl: "To źle powiedziane słowo zabolało.", ru: "Это неудачно сказанное слово задело." } }] }
+  - { kind: government, text: "SKAZANY NA + винительный: NA ŚMIERĆ «к смерти», NA PORAŻKĘ «на провал»." }
+  - { kind: usage, text: "«Осуждённый» как существительное — SKAZANY, SKAZANIEC (к смерти)." }
+collocations:
+  - { pl: "skazany na śmierć", ru: "приговорённый к смерти" }
+  - { pl: "skazany na porażkę", ru: "обречённый на провал" }
+  - { pl: "prawomocnie skazany", ru: "осуждённый по вступившему в силу приговору" }
+family:
+  - { pl: "skazać", ru: "осудить, приговорить", relation: root, id: skazac }
+  - { pl: "wyrok", ru: "приговор", relation: root, id: wyrok }
+  - { pl: "więzień", ru: "заключённый", relation: root, id: wiezien }
+etymology: "Причастие от SKAZAĆ «присудить»; корень KAZAĆ «велеть»."
+memory: "Skazany — о нём «сказано» в приговоре."
+idioms:
+  - { pl: "skazany na sukces", ru: "обречённый на успех" }
+formExamplesSkip:
+  - { form: "skazana", cell: "Звательный", reason: "в звательном падеже не употребляется" }
+  - { form: "skazane", cell: "Звательный", reason: "в звательном падеже не употребляется" }
+  - { form: "skazani", cell: "Звательный", reason: "в звательном падеже не употребляется" }
+  - { form: "skazany", cell: "Звательный", reason: "в звательном падеже не употребляется" }
+formExamples:
+  - form: "skazana"
+    pl: "Skazana odwołała się od wyroku."
+    ru: "Осуждённая обжаловала приговор."
+    source: { kind: authored }
+  - form: "skazana"
+    pl: "Została skazana za kradzież."
+    ru: "Её осудили за кражу."
+    source: { kind: authored }
+  - form: "skazana"
+    pl: "Ta miłość jest skazana na klęskę."
+    ru: "Эта любовь обречена."
+    source: { kind: authored }
+  - form: "skazaną"
+    pl: "Rozmawiał ze skazaną kobietą."
+    ru: "Он говорил с осуждённой женщиной."
+    source: { kind: authored }
+  - form: "skazaną"
+    pl: "Przewieźli skazaną do Warszawy."
+    ru: "Осуждённую перевезли в Варшаву."
+    source: { kind: authored }
+  - form: "skazaną"
+    pl: "Czuła się skazaną na samotność."
+    ru: "Она чувствовала себя обречённой на одиночество."
+    source: { kind: authored }
+  - form: "skazane"
+    number: sg
+    pl: "Małżeństwo było skazane na rozpad."
+    ru: "Брак был обречён на распад."
+    source: { kind: authored }
+  - form: "skazane"
+    number: sg
+    pl: "Miasto jest skazane na turystów."
+    ru: "Город обречён на туристов."
+    source: { kind: authored }
+  - form: "skazane"
+    number: sg
+    pl: "Zwierzę skazane na uśpienie uratował weterynarz."
+    ru: "Животное, обречённое на усыпление, спасла ветеринар."
+    source: { kind: authored }
+  - form: "skazane"
+    number: pl
+    pl: "Skazane kobiety pracują w szwalni."
+    ru: "Осуждённые женщины работают в швейном цеху."
+    source: { kind: authored }
+  - form: "skazane"
+    number: pl
+    pl: "Te negocjacje są skazane na fiasko."
+    ru: "Эти переговоры обречены на провал."
+    source: { kind: authored }
+  - form: "skazane"
+    number: pl
+    pl: "Drzewa skazane na wycięcie ocalały."
+    ru: "Деревья, обречённые на вырубку, уцелели."
+    source: { kind: authored }
+  - form: "skazanego"
+    pl: "Rodzina skazanego czeka przed sądem."
+    ru: "Семья осуждённого ждёт у здания суда."
+    source: { kind: authored }
+  - form: "skazanego"
+    pl: "Przywieźli skazanego za oszustwo."
+    ru: "Привезли осуждённого за мошенничество."
+    source: { kind: authored }
+  - form: "skazanego"
+    pl: "Nie ma nadziei dla skazanego na śmierć."
+    ru: "Для приговорённого к смерти нет надежды."
+    source: { kind: authored }
+  - form: "skazanej"
+    pl: "List od skazanej matki był krótki."
+    ru: "Письмо от осуждённой матери было коротким."
+    source: { kind: authored }
+  - form: "skazanej"
+    pl: "Prezydent ułaskawił męża skazanej."
+    ru: "Президент помиловал мужа осуждённой."
+    source: { kind: authored }
+  - form: "skazanej"
+    pl: "Pisał o skazanej za szpiegostwo."
+    ru: "Он писал об осуждённой за шпионаж."
+    source: { kind: authored }
+  - form: "skazanemu"
+    pl: "Skazanemu przysługuje obrońca."
+    ru: "Осуждённому положен защитник."
+    source: { kind: authored }
+  - form: "skazanemu"
+    pl: "Podano skazanemu ostatni posiłek."
+    ru: "Осуждённому подали последнюю еду."
+    source: { kind: authored }
+  - form: "skazanemu"
+    pl: "Matka przebaczyła skazanemu synowi."
+    ru: "Мать простила осуждённого сына."
+    source: { kind: authored }
+  - form: "skazani"
+    pl: "Skazani pracują przy budowie drogi."
+    ru: "Осуждённые работают на строительстве дороги."
+    source: { kind: authored }
+  - form: "skazani"
+    pl: "Bez wody jesteśmy skazani na śmierć."
+    ru: "Без воды мы обречены на смерть."
+    source: { kind: authored }
+  - form: "skazani"
+    pl: "Wszyscy trzej zostali skazani."
+    ru: "Все трое были осуждены."
+    source: { kind: authored }
+  - form: "skazany"
+    pl: "Niewinny człowiek został skazany."
+    ru: "Был осуждён невиновный."
+    source: { kind: authored }
+  - form: "skazany"
+    pl: "Skazany wysłuchał wyroku w milczeniu."
+    ru: "Осуждённый выслушал приговор молча."
+    source: { kind: authored }
+  - form: "skazany"
+    pl: "Projekt był skazany na sukces."
+    ru: "Проект был обречён на успех."
+    source: { kind: authored }
+  - form: "skazanych"
+    pl: "Autobus wiózł skazanych do więzienia."
+    ru: "Автобус вёз осуждённых в тюрьму."
+    source: { kind: authored }
+  - form: "skazanych"
+    pl: "Liczba skazanych spada."
+    ru: "Число осуждённых падает."
+    source: { kind: authored }
+  - form: "skazanych"
+    pl: "Opiekuje się rodzinami skazanych."
+    ru: "Он помогает семьям осуждённых."
+    source: { kind: authored }
+  - form: "skazanym"
+    number: sg
+    pl: "Adwokat spotkał się ze skazanym."
+    ru: "Адвокат встретился с осуждённым."
+    source: { kind: authored }
+  - form: "skazanym"
+    number: sg
+    pl: "Był skazanym na wygnanie poetą."
+    ru: "Он был поэтом, обречённым на изгнание."
+    source: { kind: authored }
+  - form: "skazanym"
+    number: sg
+    pl: "Film o skazanym strażniku wstrząsa."
+    ru: "Фильм об осуждённом охраннике потрясает."
+    source: { kind: authored }
+  - form: "skazanym"
+    number: pl
+    pl: "Ksiądz pomaga skazanym."
+    ru: "Священник помогает осуждённым."
+    source: { kind: authored }
+  - form: "skazanym"
+    number: pl
+    pl: "Skazanym skrócono karę."
+    ru: "Осуждённым сократили срок."
+    source: { kind: authored }
+  - form: "skazanym"
+    number: pl
+    pl: "Zabrano skazanym telefony."
+    ru: "У осуждённых забрали телефоны."
+    source: { kind: authored }
+  - form: "skazanymi"
+    pl: "Pracuje ze skazanymi."
+    ru: "Он работает с осуждёнными."
+    source: { kind: authored }
+  - form: "skazanymi"
+    pl: "Czuli się skazanymi na siebie."
+    ru: "Они чувствовали себя обречёнными друг на друга."
+    source: { kind: authored }
+  - form: "skazanymi"
+    pl: "Strażnik rozmawia ze skazanymi."
+    ru: "Охранник разговаривает с осуждёнными."
+    source: { kind: authored }
