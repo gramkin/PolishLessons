@@ -20,7 +20,7 @@ rows:
   - ["!rok", год, рок, los]
   - ["!jutro", завтра, утро, rano]
   - ["!zdanie", "предложение; мнение", здание, budynek]
-  - ["!sprawa", "дело, вопрос", справа, "na prawo"]
+  - ["!sprawa", "дело, вопрос", справа, po prawej]
   - ["!obraz", картина, образ, wizerunek]
   - ["!list", письмо, лист, "liść (дерева), kartka (бумаги)"]
 ---
@@ -121,7 +121,7 @@ questions:
     q: "«To poważna sprawa.» значит:"
     options: ["Это серьёзное дело.", "Это серьёзно справа."]
     answer: 0
-    explain: "sprawa — «дело, вопрос». «Справа» — na prawo или po prawej."
+    explain: "sprawa — «дело, вопрос». «Справа» — po prawej, а na prawo — «направо»."
   - type: choice
     q: "«Napisałem list.» значит:"
     options: ["Я написал письмо.", "Я исписал лист."]

@@ -281,6 +281,6 @@ questions:
       - "Jadę pociągiem do Krakowa."
       - "Ja jadę do Krakowa pociągiem."
       - "Ja jadę pociągiem do Krakowa."
-    explain: "В город — do + родительный: do Krakowa. Транспорт — творительный без предлога: pociągiem (уроки 7.4 и 8.1)."
+    explain: "В город — do + родительный: do Krakowa. Транспорт — творительный без предлога: pociągiem (уроки 7.2 и 8.1)."
 ---
 ::

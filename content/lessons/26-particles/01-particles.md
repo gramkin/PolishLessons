@@ -32,7 +32,7 @@ questions:
     q: "«Мы живём в том же доме» — это…"
     options: ["Mieszkamy w tym samym domu.", "Mieszkamy w tym że domu.", "Mieszkamy w ten sam dom."]
     answer: 0
-    explain: "«Тот же» — ten sam, здесь в местном падеже: w tym samym domu. Отдельного слова że в значении «же» нет, а w + винительный (w ten sam dom) — это направление «в дом», а не место."
+    explain: "«Тот же» — ten sam, здесь в предложном падеже: w tym samym domu. Отдельного слова że в значении «же» нет, а w + винительный (w ten sam dom) — это направление «в дом», а не место."
   - type: choice
     q: "Как по-польски нетерпеливое «Иди же!»?"
     options: ["Chodźże!", "Chodź że!", "Że chodź!"]

@@ -18,7 +18,7 @@ headers: [Именительный, Предложный, Что изменил�
 plColumns: [0, 1]
 rows:
   - ["!kot", "o kocie", "t → ci"]
-  - ["!miasto", "w mieście", "st → ści, a → ie"]
+  - ["!miasto", "w mieście", "st → ści, a → e"]
   - ["!książka", "o książce", "k → c"]
   - ["!szkoła", "w szkole", "ł → l"]
   - ["!biuro", "w biurze", "r → rz"]

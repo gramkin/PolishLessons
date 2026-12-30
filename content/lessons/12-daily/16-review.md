@@ -83,7 +83,7 @@ questions:
   - type: input
     q: "«Во вторник» — ___ wtorek."
     answer: we
-    explain: "День недели — w + винительный, а перед w- предлог становится we: we wtorek."
+    explain: "День недели — w + винительный, а перед w с согласной предлог становится we: we wtorek."
   - type: input
     q: "Wczoraj ___ w pracy. (być, я, ж.)"
     answer: byłam
@@ -210,7 +210,7 @@ questions:
     q: "Gdzie jest ___ apteka?"
     options: [najbliższa, najbliżej, bliżej]
     answer: 0
-    explain: "При существительном нужна превосходная степень прилагательного: bliski → bliższy → najbliższa. Najbliżej и bliżej — наречия. См. урок 16.2."
+    explain: "При существительном нужна превосходная степень прилагательного: bliski → bliższy → najbliższa. Najbliżej и bliżej — наречия. См. урок 16.3."
   - type: translate
     q: "Моему брату двадцать пять лет."
     answer: ["Mój brat ma dwadzieścia pięć lat.", "Brat ma dwadzieścia pięć lat."]

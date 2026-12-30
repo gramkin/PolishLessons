@@ -178,7 +178,7 @@ questions:
 
 :pron{pl="Często bywasz w teatrze?"} — Ты часто бываешь в театре?
 :pron{pl="Kiedyś bywałam co tydzień, teraz rzadko. A ty?"} — Раньше бывала каждую неделю, теперь редко. А ты?
-:pron{pl="Ja wolę kino. A z Ewą się jeszcze widujesz?"} — Я предпочитаю кино. А с Эвой ты ещё видишься?
+:pron{pl="Ja wolę kino. A z Ewą się jeszcze widujesz?"} — Я предпочитаю кино. А с Евой ты ещё видишься?
 :pron{pl="Widujemy się czasem na mieście. Ona teraz nie jada mięsa i źle sypia."} — Иногда видимся в городе. Она сейчас не ест мяса и плохо спит.
 :pron{pl="Bywa i tak."} — Бывает и так.
 

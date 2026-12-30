@@ -45,7 +45,7 @@ words: []
 
 ### Текст 2
 
-Запись в блоге.
+Запись в блоге Игоря.
 
 :pron{pl="Mój pierwszy rok we Wrocławiu"}
 

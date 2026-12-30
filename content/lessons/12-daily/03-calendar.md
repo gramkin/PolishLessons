@@ -95,7 +95,7 @@ questions:
   - type: input
     q: "«Во вторник» — ___ wtorek."
     answer: we
-    explain: "Перед w- предлог w становится we: we wtorek."
+    explain: "Перед w или f с согласной предлог w становится we: we wtorek."
   - type: input
     q: "«В субботу» — w ___."
     answer: sobotę
@@ -124,7 +124,7 @@ rows:
 ---
 ::
 
-Польские месяцы — славянские, а не латинские, поэтому их надо выучить. <!-- review -->
+Почти все польские месяцы — славянские, а не латинские (исключения — *marzec* и *maj*), поэтому их надо выучить. <!-- review -->
 Ловушка — **listopad**: это ноябрь (как «листопад» в украинском и белорусском). Русскому уху хочется сказать «октябрь», ведь в средней полосе листья опадают в основном в октябре, а в хорватском *listopad* и правда октябрь.
 
 «В каком месяце» — **w** с предложным: *w maju*, *w lipcu*, *w styczniu*, *we wrześniu*.
@@ -215,7 +215,7 @@ questions:
 ## Типичные ошибки
 
 - *Wracam za niedzielę.* (хотели сказать «через неделю») → :pron{pl="Wracam za tydzień."} *Niedziela* — воскресенье, неделя — *tydzień*.
-- *W wtorek.* → :pron{pl="We wtorek."} Перед *w-* предлог становится *we*, иначе два *w* сливаются.
+- *W wtorek.* → :pron{pl="We wtorek."} Перед *w* или *f* с согласной предлог становится *we*: *we wtorek*, *we wrześniu*, *we Francji*. Перед *w* с гласной он не меняется: *w Warszawie*.
 - *W środzie mam lekcję.* → :pron{pl="W środę mam lekcję."} День недели — винительный, как в русском «в среду», а не предложный.
 - *Dzisiaj jest piąty maj.* → :pron{pl="Dzisiaj jest piąty maja."} Месяц в дате — родительный, как «пятое мая».
 
@@ -251,7 +251,7 @@ questions:
   - type: translate
     q: "Во вторник я работаю."
     answer: ["We wtorek pracuję.", "Pracuję we wtorek."]
-    explain: "День недели — w + винительный; перед w- предлог становится we: we wtorek."
+    explain: "День недели — w + винительный; перед w с согласной предлог становится we: we wtorek."
   - type: translate
     q: "Сегодня пятое мая."
     answer: ["Dzisiaj jest piąty maja.", "Dziś jest piąty maja.", "Dzisiaj jest piątego maja.", "Dziś jest piątego maja."]

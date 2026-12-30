@@ -72,7 +72,7 @@ questions:
     q: "Именительный падеж множественного от student:"
     options: [studenci, studenty, studentowie]
     answer: 0
-    explain: "Мужчины получают мужско-личную форму с чередованием t → c: studenci. Отсюда и którzy в «studenci, którzy…». См. урок 11.1."
+    explain: "Мужчины получают мужско-личную форму с чередованием t → ci: studenci. Отсюда и którzy в «studenci, którzy…». См. урок 11.1."
   - type: choice
     q: "«Вчера я его видел» — это…"
     options: ["Wczoraj go widziałem.", "Go wczoraj widziałem."]
@@ -170,7 +170,7 @@ questions:
   - type: translate
     q: "Я сделаю это завтра."
     answer: ["Zrobię to jutro.", "Jutro to zrobię."]
-    explain: "Совершенный zrobić в форме настоящего означает будущее: zrobię. Безударное to встаёт после глагола или после jutro. См. урок 10.2."
+    explain: "Совершенный zrobić в форме настоящего означает будущее: zrobię. Местоимение to встаёт после глагола или после jutro. См. урок 10.2."
   - type: input
     q: "Bardzo ___ się podoba. (мне)"
     answer: mi

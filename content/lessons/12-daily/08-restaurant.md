@@ -277,9 +277,9 @@ questions:
 
 ## Типичные ошибки
 
-- *Będę rybę.* → **Wezmę rybę.** или **Poproszę rybę.** Глагол być не берёт дополнения, русское «я буду рыбу» по-польски не говорят.
-- *Mnie zupę.* → **Dla mnie zupa.** или **Poproszę zupę.** Вместо русского дательного — dla mnie.
-- *Jeden kawa.* → **Jedna kawa.** kawa женского рода, хотя «кофе» — мужского.
+- *Będę rybę.* → :pron{pl="Wezmę rybę."} или :pron{pl="Poproszę rybę."} Глагол być не берёт дополнения, русское «я буду рыбу» по-польски не говорят.
+- *Mnie zupę.* → :pron{pl="Dla mnie zupa."} или :pron{pl="Poproszę zupę."} Вместо русского дательного — dla mnie.
+- *Jeden kawa.* → :pron{pl="Jedna kawa."} kawa женского рода, хотя «кофе» — мужского.
 
 ::quiz
 ---

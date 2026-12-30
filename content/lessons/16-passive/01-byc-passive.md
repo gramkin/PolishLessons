@@ -44,12 +44,12 @@ _Drzwi_ — только множественное число, поэтому _
 Такая конструкция — живая разговорная речь: _zamknięty, otwarty, zajęty, sprzedany_ поляк слышит каждый день. В «Алисе» именно так описана запертая дверца:
 
 > Drzwiczki znów były zamknięte, a złoty kluczyk leżał na szklanym stoliku jak przedtem.
-
-Дверца снова была заперта, а золотой ключик лежал на стеклянном столике, как прежде. — [«Алиса», глава 2](/books/alicja-pl-02-jezioro-lez)
+>
+> Дверца снова была заперта, а золотой ключик лежал на стеклянном столике, как прежде. — [«Алиса», глава 2](/books/alicja-pl-02-jezioro-lez)
 
 > „Nie wiedziałam, że to twój stół”, powiedziała Alicja; „jest nakryty dla o wiele więcej niż trzech.”
-
-«Я не знала, что это твой стол, — сказала Алиса, — он накрыт гораздо больше чем на троих». — [«Алиса», глава 7](/books/alicja-pl-07-szalony-podwieczorek)
+>
+> «Я не знала, что это твой стол, — сказала Алиса, — он накрыт гораздо больше чем на троих». — [«Алиса», глава 7](/books/alicja-pl-07-szalony-podwieczorek)
 
 ::quiz
 ---

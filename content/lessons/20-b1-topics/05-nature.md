@@ -163,7 +163,7 @@ questions:
 :pron{pl="Do żółtego worka wrzucamy plastik i metal."} — В жёлтый мешок кладём пластик и металл.
 :pron{pl="Posegregowane odpady są potem oddawane do recyklingu."} — Рассортированные отходы потом отдаются на переработку.
 :pron{pl="Oszczędzanie wody i prądu jest dobre i dla planety, i dla portfela."} — Экономия воды и электричества полезна и для планеты, и для кошелька.
-:pron{pl="Wyrzucamy za dużo jedzenia, a nie powinniśmy go marnować."} — Мы выбрасываем слишком много еды, а нам не следует её разбазаривать.
+:pron{pl="Wyrzucamy za dużo jedzenia, a nie powinniśmy go marnować."} — Мы выбрасываем слишком много еды, а тратить её впустую не следует.
 
 *Oszczędzanie* — отглагольное существительное от *oszczędzać* (урок 26.1); «экономить воду» — *oszczędzać wodę*, а не «ekonomić». *Prąd* в быту — «электричество»: *rachunek za prąd* — счёт за свет. *Marnować* — «тратить впустую»: *marnować czas, jedzenie, wodę*.
 
@@ -205,7 +205,7 @@ questions:
 
 ## Klimat się zmienia
 
-О климате по-польски чаще говорят во множественном числе: *zmiany klimatu*, «изменения климата»; *globalne ocieplenie* — глобальное потепление. Обратите внимание на род: *powódź* «наводнение» и *susza* «засуха» — женского рода, а *upał* «жара» и *pożar* «пожар» — мужского.
+Об изменении климата по-польски чаще говорят во множественном числе: *zmiany klimatu*; *globalne ocieplenie* — глобальное потепление. Обратите внимание на род: *powódź* «наводнение» и *susza* «засуха» — женского рода, а *upał* «жара» и *pożar* «пожар» — мужского.
 
 :pron{pl="Zmiany klimatu są dziś odczuwane na całym świecie."} — Изменения климата сегодня ощущаются во всём мире.
 :pron{pl="Średnia temperatura na Ziemi rośnie."} — Средняя температура на Земле растёт.

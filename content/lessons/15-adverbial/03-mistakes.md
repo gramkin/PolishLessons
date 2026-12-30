@@ -152,7 +152,7 @@ questions:
 
 ## Типичные ошибки
 
-- *Wysiadając z autobusu, spadła mi czapka.* → :pron{pl="Kiedy wysiadałem z autobusu, spadła mi czapka."} — выходил не шапка; у деепричастия должно быть то же подлежащее.
+- *Wysiadając z autobusu, spadła mi czapka.* → :pron{pl="Kiedy wysiadałem z autobusu, spadła mi czapka."} — выходила не шапка; у деепричастия должно быть то же подлежащее.
 - *Widziałem dziewczynę idąc ulicą.* (о девушке) → :pron{pl="Widziałem dziewczynę idącą ulicą."} — «девушку, идущую» — это причастие, оно согласуется с *dziewczynę*.
 - *Niemając czasu…* → :pron{pl="Nie mając czasu, nie przyszedłem."} — с деепричастием *nie* пишется раздельно.
 

@@ -174,10 +174,10 @@ questions:
 
 ## Типичные ошибки
 
-- *dwa kota* → **dwa koty**. После 2–4 — именительный множественного, а не родительный единственного, как в русском «два кота».
-- *dwa studenta* → **dwóch studentów** или **dwaj studenci**. О мужчинах числительное меняет форму.
-- *dwadzieścia jeden kot* → **dwadzieścia jeden kotów**. Составное число на jeden требует родительного множественного.
-- *dwa dzieci* → **dwoje dzieci**. Детей считают собирательным числом, как в русском «двое детей».
+- *dwa kota* → :pron{pl="dwa koty"}. После 2–4 — именительный множественного, а не родительный единственного, как в русском «два кота».
+- *dwa studenta* → :pron{pl="dwóch studentów"} или :pron{pl="dwaj studenci"}. О мужчинах числительное меняет форму.
+- *dwadzieścia jeden kot* → :pron{pl="dwadzieścia jeden kotów"}. Составное число на jeden требует родительного множественного.
+- *dwa dzieci* → :pron{pl="dwoje dzieci"}. Детей считают собирательным числом, как в русском «двое детей».
 
 ::quiz
 ---

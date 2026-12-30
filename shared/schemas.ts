@@ -163,7 +163,12 @@ const matchQuestionSchema = z.object({
   pairs: z
     .array(z.tuple([text, text]))
     .min(2)
-    .max(6),
+    .max(6)
+    // Each answer can be picked once, so a repeated side could never be matched to the end.
+    .refine(
+      (pairs) => [0, 1].every((side) => new Set(pairs.map((p) => p[side])).size === pairs.length),
+      'match pairs must not repeat a side',
+    ),
   explain,
   skill,
 })

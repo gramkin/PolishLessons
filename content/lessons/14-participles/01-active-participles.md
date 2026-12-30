@@ -48,7 +48,7 @@ questions:
   - type: input
     q: "pisać → piszą → ___ (пишущий)"
     answer: piszący
-    explain: "Основа берётся из формы «они» вместе с чередованием: piszą → piszący, а не *pisający*."
+    explain: "Основа берётся из формы «они» вместе с чередованием: piszą → piszący, а не pisający."
   - type: choice
     q: "От какой формы образуется причастие на -ący?"
     options: ["от формы «они» настоящего времени", "от инфинитива", "от прошедшего времени"]
@@ -215,7 +215,7 @@ questions:
     answer: pracująca
     explain: "pracują → pracujący; kobieta — женский род, именительный: pracująca."
   - type: choice
-    q: "Почему нет формы *zrobiący*?"
+    q: "Почему нет формы zrobiący?"
     options: ["у совершенного вида нет причастия на -ący", "zrobić не образует формы «они»", "причастия бывают только от глаголов на -ać"]
     answer: 0
     explain: "Причастие на -ący — только от несовершенного вида. «Сделавший» — który zrobił."

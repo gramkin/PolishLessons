@@ -53,7 +53,7 @@ questions:
 
 ## Два варианта суффикса
 
-Короткие основы берут **-szy**: *nowy* → *nowszy*, *stary* → *starszy*. Основы посложнее вставляют **-ej-**: *ładny* → *ładniejszy*, *trudny* → *trudniejszy*.
+Короткие основы берут **-szy**: *nowy* → *nowszy*, *stary* → *starszy*. Если основа кончается на две согласные, перед ним обычно вставляется **-ej-**: *ładny* → *ładniejszy*, *trudny* → *trudniejszy*.
 
 Прилагательные на **-ki**, **-oki**, **-eki** теряют суффикс: *krótki* → *krótszy*, *słodki* → *słodszy*, *daleki* → *dalszy*. А перед **-szy** **g** и **sk** меняются на **ż**: *długi* → *dłuższy*, *bliski* → *bliższy*, *niski* → *niższy*.
 

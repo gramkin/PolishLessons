@@ -68,7 +68,7 @@ rows:
 <!-- review -->
 
 - :pron{pl="Dworzec jest tam." ru="дво́жэц ест там"} — Вокзал там.
-- :pron{pl="Zakaz palenia" ru="за́кас палэ́ня"} — Курить запрещено (табличка)
+- :pron{pl="Zakaz palenia" ru="за́кас палэ́нья"} — Курить запрещено (табличка)
 - :pron{pl="Mój pokój" ru="муй по́куй"} — Моя комната
 - :pron{pl="List od mamy" ru="лист от ма́мы"} — Письмо от мамы
 

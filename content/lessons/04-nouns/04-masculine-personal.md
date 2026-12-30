@@ -254,9 +254,9 @@ questions:
   - type: match
     q: Соедините группу и местоимение
     pairs:
-      - [nauczyciele, oni]
-      - [kobiety, one]
-      - [programy, one]
+      - [nauczyciele, "oni — в группе есть мужчины"]
+      - [kobiety, "one — только женщины"]
+      - [programy, "one — предметы"]
     explain: "Мужчины — oni; женщины и предметы — one."
 ---
 ::

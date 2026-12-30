@@ -180,7 +180,7 @@ questions:
 
 - *Po moim zdaniu…* → :pron{pl="Moim zdaniem to prawda."} — творительный без предлога.
 - *Uważam go mądrym.* → :pron{pl="Uważam go za mądrego."} — *uważać za* + винительный.
-- *Uważam moich rodziców.* («уважаю») → :pron{pl="Szanuję moich rodziców."} — «уважать» — *szanować*.
+- *Uważam swoich rodziców.* («уважаю») → :pron{pl="Szanuję swoich rodziców."} — «уважать» — *szanować*.
 - *Na przykład, w Krakowie…* → :pron{pl="Na przykład w Krakowie jest drożej."} — *na przykład* обычно запятыми не выделяют.
 - *Należy się podkreślić* → :pron{pl="Należy podkreślić, że…"} — безличное *należy* + инфинитив, без *się*.
 

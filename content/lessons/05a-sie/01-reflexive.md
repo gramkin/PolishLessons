@@ -165,7 +165,7 @@ questions:
     q: "On mówi do ___."
     options: [się, siebie, sobie]
     answer: 1
-    explain: "После предлога — только полная форма. do требует родительного: do siebie, как «к себе»."
+    explain: "После предлога — только полная форма. do требует родительного: do siebie. Русское «к себе» — дательный, поэтому падеж не переносится."
   - type: input
     q: "Ona myśli tylko o ___. (себе)"
     answer: sobie

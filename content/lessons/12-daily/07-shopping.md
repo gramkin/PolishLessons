@@ -299,10 +299,10 @@ questions:
 
 ## Типичные ошибки
 
-- *Idę w sklep.* → **Idę do sklepu.** «Куда?» в здание — do + родительный, а не w + винительный.
-- *Szukam masło.* → **Szukam masła.** szukać требует родительного (урок 7.4), русское «ищу масло» — винительного.
-- *Poproszę czek.* → **Poproszę paragon.** czek — банковский чек, кассовый чек — paragon.
-- *Reszta nie trzeba.* → **Reszty nie trzeba.** После отрицания — родительный, как «сдачи не надо».
+- *Idę w sklep.* → :pron{pl="Idę do sklepu."} «Куда?» в здание — do + родительный, а не w + винительный.
+- *Szukam masło.* → :pron{pl="Szukam masła."} szukać требует родительного (урок 7.4), русское «ищу масло» — винительного.
+- *Poproszę czek.* → :pron{pl="Poproszę paragon."} czek — банковский чек, кассовый чек — paragon.
+- *Reszta nie trzeba.* → :pron{pl="Reszty nie trzeba."} После отрицания — родительный, как «сдачи не надо».
 
 ::quiz
 ---

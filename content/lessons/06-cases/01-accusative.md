@@ -126,6 +126,8 @@ questions:
 :pron{pl="Idę na pocztę."} — Я иду на почту.
 :pron{pl="Idę przez most."} — Я иду через мост.
 
+Но в город и в здание поляк едет и идёт не с *w*, а с *do* и родительным: *do Krakowa*, *do sklepu* (урок 7.2).
+
 <!-- review -->
 
 :pron{pl="Jedziemy w góry."} — Мы едем в горы.
@@ -176,7 +178,7 @@ rows:
 ---
 ::
 
-Короткие формы *cię*, *go* — обычные. Длинные *ciebie*, *jego* ставят под ударением («именно тебя»). После предлога у *ty* — *ciebie*, у *on* — особая форма *niego*: *na ciebie*, *na niego*.
+Короткие формы *cię*, *go* — обычные. Длинные *ciebie*, *jego* ставят под ударением («именно тебя»). После предлога у *ty* — *ciebie*, у *on* — особая форма *niego*: *na ciebie*, *na niego*. Так же у остальных: *na nią*, *na nich*, *na nie* (урок 12.1).
 
 :pron{pl="Kocham cię."} — Я тебя люблю.
 :pron{pl="Znam go."} — Я его знаю.

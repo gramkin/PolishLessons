@@ -64,7 +64,7 @@ questions:
 
 :pron{pl="Mam dużo książek."} — У меня много книг.
 :pron{pl="W tym domu jest sześć okien."} — В этом доме шесть окон.
-:pron{pl="W naszym biurze pracuje pięć kobiet."} — В нашем офисе работают пять женщин.
+:pron{pl="W naszym biurze pracuje pięć kobiet."} — В нашем офисе работает пять женщин.
 :pron{pl="Ile masz sióstr?"} — Сколько у тебя сестёр?
 
 В последнем примере **o** меняется на **ó**: *siostra → sióstr*, *szkoła → szkół*, *pole → pól*. Так бывает, когда слог становится закрытым.

@@ -18,7 +18,7 @@ words: [sie, siebie, myc, bac, smiac, uczyc, podobac, spotykac, wracac, spozniac
 headers: [Урок, Тема, Главное, Пример]
 plColumns: [3]
 rows:
-  - ["6.1", Возвратные глаголы, "się — отдельное слово, одно на все лица: «себя», «друг друга», «само собой»; bać się, uczyć się всегда с się; wracać, zostawać — без się, spóźniać się — с się; после предлогов — siebie, sobie, sobą", "Uczę się polskiego."]
+  - ["6.1", Возвратные глаголы, "się — отдельное слово, одно на все лица: «себя», «друг друга», «само собой»; bać się, śmiać się всегда с się; uczyć się — «учить самому», uczyć — «учить кого-то»; wracać, zostawać — без się, spóźniać się — с się; после предлогов — siebie, sobie, sobą", "Uczę się polskiego."]
   - ["6.2", Где стоит się, "не первым в предложении и не между nie и глаголом; обычно после первого ударного слова; безличное się — глагол в 3-м лице ед. ч.", "Bardzo się cieszę."]
 ---
 ::
@@ -117,7 +117,7 @@ questions:
       - [spóźniać się, опаздывать]
       - [zostawać, оставаться]
       - [uczyć, учить (кого-то)]
-    explain: "bać się и śmiać się совпадают с русскими, а в остальных парах się и «-ся» расходятся."
+    explain: "Расходятся две пары: spóźniać się — «опаздывать» и zostawać — «оставаться». В остальных się стоит там же, где русское «-ся»; uczyć без się — «учить кого-то»."
   - type: translate
     q: "У меня нет времени."
     answer: ["Nie mam czasu.", "Ja nie mam czasu.", "Czasu nie mam."]

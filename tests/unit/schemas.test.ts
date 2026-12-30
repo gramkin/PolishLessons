@@ -126,4 +126,24 @@ describe('quizSchema', () => {
     const quiz = [{ type: 'match', q: '?', pairs: [['a', 'а']] }]
     expect(quizSchema.safeParse(quiz).success).toBe(false)
   })
+
+  // An answer can be picked only once, so a repeated side makes the question impossible to finish.
+  it('rejects match with a repeated side', () => {
+    const match = (pairs: string[][]) => [{ type: 'match', q: '?', pairs, explain: 'x' }]
+    const valid = match([
+      ['kobiety', 'one'],
+      ['chłopcy', 'oni'],
+    ])
+    const sameRight = match([
+      ['kobiety', 'one'],
+      ['programy', 'one'],
+    ])
+    const sameLeft = match([
+      ['kobiety', 'one'],
+      ['kobiety', 'oni'],
+    ])
+    expect(quizSchema.safeParse(valid).success).toBe(true)
+    expect(quizSchema.safeParse(sameRight).success).toBe(false)
+    expect(quizSchema.safeParse(sameLeft).success).toBe(false)
+  })
 })

@@ -18,7 +18,7 @@ words: [podobno, ponoc, rzekomo, jakoby, wedlug, zdanie, miec, plotka, padac, tw
 :pron{pl="Podobno jutro będzie padać."} — Говорят, завтра будет дождь.
 :pron{pl="Ten film jest podobno bardzo dobry."} — Этот фильм, говорят, очень хороший.
 :pron{pl="Podobno Marek zmienił pracę."} — Говорят, Марек сменил работу.
-:pron{pl="Ponoć mają tu najlepsze pierogi w mieście."} — Говорят, здесь лучшие пироги в городе.
+:pron{pl="Ponoć mają tu najlepsze pierogi w mieście."} — Говорят, здесь лучшие вареники в городе.
 :pron{pl="Polityk rzekomo przyjął łapówkę."} — Политик якобы взял взятку.
 
 :pl-word{id="ponoc"} значит то же, что *podobno*, только встречается реже. :pl-word{id="rzekomo"} — «якобы»: говорящий прямо даёт понять, что не верит или не может проверить. Это язык новостей, полиции и суда; в разговоре *rzekomo* звучит иронично. :pl-word{id="jakoby"} — совсем книжное «будто бы»; оно соединяет придаточное, как *że*, но с сомнением: *Mówiono, jakoby wyjechał za granicę* — «Говорили, будто он уехал за границу». В речи вместо *jakoby* скажут *podobno* или *mówią, że*.

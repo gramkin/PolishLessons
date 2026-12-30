@@ -316,9 +316,9 @@ questions:
 
 ## Типичные ошибки
 
-- *Ta spodnie.* → **Te spodnie.** spodnie — только множественное число, как «брюки».
-- *Nadziałem kurtkę.* → **Założyłem kurtkę.** nadziać — «насадить, начинить», а «надеть» — założyć.
-- *Mam na sobie niebieska koszula.* → **Mam na sobie niebieską koszulę.** После mieć na sobie — винительный падеж.
+- *Ta spodnie.* → :pron{pl="Te spodnie."} spodnie — только множественное число, как «брюки».
+- *Nadziałem kurtkę.* → :pron{pl="Założyłem kurtkę."} nadziać — «насадить, начинить», а «надеть» — założyć.
+- *Mam na sobie niebieska koszula.* → :pron{pl="Mam na sobie niebieską koszulę."} После mieć na sobie — винительный падеж.
 
 ::quiz
 ---

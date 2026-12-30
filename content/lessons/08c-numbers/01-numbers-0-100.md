@@ -146,7 +146,7 @@ rows:
 :pron{pl="Moja babcia ma dziewięćdziesiąt lat."} — Моей бабушке девяносто лет.
 :pron{pl="Jestem tego pewien na sto procent."} — Я уверен в этом на сто процентов.
 
-Ударение и здесь на предпоследнем слоге: *pięć-DZIE-siąt*, *czter-DZIE-ści*, тогда как в русском — «пятьдесЯт», «сОрок».
+Ударение и здесь на предпоследнем слоге: *pięć-DZIE-siąt*, *czter-DZIE-ści*, тогда как в русском — «пятьдеся́т», «со́рок».
 
 ::quiz
 ---
@@ -155,7 +155,7 @@ questions:
     q: "40 = ?"
     options: [czterdzieści, czterdziesiąt, czterysta]
     answer: 0
-    explain: "Для 20–40 окончание -dzieści: czterdzieści. Русского «сорок» в польском нет. czterysta — это 400."
+    explain: "У 30 и 40 окончание -dzieści (у 20 — -dzieścia): czterdzieści. Русского «сорок» в польском нет. czterysta — это 400."
   - type: input
     q: "90 = ___"
     answer: dziewięćdziesiąt
@@ -184,9 +184,9 @@ questions:
 
 ## Типичные ошибки
 
-- *pięćnaście* → **piętnaście**. Перед -naście мягкое ć становится t, как «пять → пятнадцать».
-- *czteronaście* → **czternaście**. От cztery остаётся только czter-.
-- *dziewięćnaście* → **dziewiętnaście**. То же ć → t, что в piętnaście.
+- *pięćnaście* → :pron{pl="piętnaście"}. Перед -naście мягкое ć становится t, как «пять → пятнадцать».
+- *czteronaście* → :pron{pl="czternaście"}. От cztery остаётся только czter-.
+- *dziewięćnaście* → :pron{pl="dziewiętnaście"}. То же ć → t, что в piętnaście.
 - *je-DE-na-ście* → **je-de-NA-ście**. Ударение на предпоследнем слоге, а не на втором, как в русском «оди́ннадцать».
 
 ::quiz

@@ -39,7 +39,6 @@ questions:
 Предлог *do* с родительным падежом — направление: *do Krakowa*, *do Warszawy*, *do Gdańska*. А когда вы уже на месте, это предложный падеж из урока 8.2:
 
 :pron{pl="Mieszkam w Krakowie."} — Я живу в Кракове.
-:pron{pl="Poproszę bilet w obie strony."} — Билет туда и обратно, пожалуйста.
 
 <!-- review -->
 
@@ -47,6 +46,8 @@ questions:
 :pron{pl="Z którego peronu odjeżdża pociąg?"} — С какой платформы отправляется поезд?
 
 Билет в один конец — *bilet w jedną stronę*, туда и обратно — *w obie strony*. Поезд «отправляется» — *odjeżdża*, «прибывает» — *przyjeżdża*.
+
+:pron{pl="Poproszę bilet w obie strony."} — Билет туда и обратно, пожалуйста.
 
 ::quiz
 ---

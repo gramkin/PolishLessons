@@ -44,12 +44,12 @@ rows:
 Это книжный стиль: новости, отчёты, протоколы, литература. В «Алисе» он звучит в устах самой Алисы:
 
 > Ciekawe, czy zmieniono mnie w nocy?
-
-Интересно, не подменили ли меня ночью? — [«Алиса», глава 2](/books/alicja-pl-02-jezioro-lez)
+>
+> Интересно, не подменили ли меня ночью? — [«Алиса», глава 2](/books/alicja-pl-02-jezioro-lez)
 
 > „Bardzo bym chciała”, powiedziała Alicja, „ale jeszcze mnie nie zaproszono.”
-
-«Очень бы хотела, — сказала Алиса, — но меня ещё не пригласили». — [«Алиса», глава 6](/books/alicja-pl-06-prosie-i-pieprz)
+>
+> «Очень бы хотела, — сказала Алиса, — но меня ещё не пригласили». — [«Алиса», глава 6](/books/alicja-pl-06-prosie-i-pieprz)
 
 ::quiz
 ---

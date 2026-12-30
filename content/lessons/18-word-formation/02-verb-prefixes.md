@@ -1,6 +1,6 @@
 ---
 title: Приставки глагола
-description: "zapisać, przepisać, podpisać, odpisać — одна основа, десять глаголов, и несколько приставок, которые обманывают русское ухо."
+description: "zapisać, przepisać, podpisać, odpisać — одна основа, восемь глаголов, и несколько приставок, которые обманывают русское ухо."
 chapter: 26
 order: 2
 level: B1

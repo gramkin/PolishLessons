@@ -210,7 +210,7 @@ Ania увидела новость в телефоне:
 :pron{pl="Rzeczywiście. Chyba to fałszywa wiadomość."} — И правда. Похоже, это фейк.
 :pron{pl="No właśnie. Najpierw sprawdzaj, potem udostępniaj."} — Вот именно. Сначала проверяй, потом делись.
 
-Пан Nowak, журналист, в студии радио:
+Пан Новак, журналист, в студии радио:
 
 :pron{pl="Dzień dobry, naszym gościem jest dziś redaktor Jan Nowak."} — Здравствуйте, наш гость сегодня — редактор Ян Новак.
 :pron{pl="Dzień dobry, dziękuję za zaproszenie."} — Здравствуйте, спасибо за приглашение.
