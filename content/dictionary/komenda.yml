@@ -1,0 +1,174 @@
+# review
+id: komenda
+format: 2
+lemma: "komenda"
+rank: 7425
+pos: noun
+pron: { cyr: "комэ́нда" }
+senses:
+  - id: command
+    ru: "команда (приказ)"
+    examples:
+      - pl: "Pies zna dziesięć komend."
+        ru: "Собака знает десять команд."
+        source: { kind: authored }
+      - pl: "Na komendę „start” biegniemy."
+        ru: "По команде «марш» бежим."
+        source: { kind: authored }
+      - pl: "Wpisz komendę w terminalu."
+        ru: "Введи команду в терминале."
+        source: { kind: authored }
+  - id: police-hq
+    ru: "управление полиции"
+    examples:
+      - pl: "Zabrali go na komendę."
+        ru: "Его забрали в отделение."
+        source: { kind: authored }
+      - pl: "Komenda policji jest przy rynku."
+        ru: "Управление полиции — у рыночной площади."
+        source: { kind: authored }
+notes:
+  - { kind: false-friend, text: "KOMENDA — приказ или управление полиции; спортивная «команда» — DRUŻYNA.", instead: [{ ru: "команда (спортивная)", pl: "drużyna", id: druzyna }] }
+  - { kind: usage, text: "«По команде» — NA KOMENDĘ; «в отделении» — NA KOMENDZIE." }
+  - { kind: pronunciation, text: "«Комэ́нда», ударение на предпоследнем слоге." }
+collocations:
+  - { pl: "na komendę", ru: "по команде" }
+  - { pl: "komenda policji", ru: "управление полиции" }
+  - { pl: "wydać komendę", ru: "отдать команду" }
+family:
+  - { pl: "rozkaz", ru: "приказ", relation: root, id: rozkaz }
+  - { pl: "komendant", ru: "комендант, начальник полиции", relation: root, id: komendant }
+  - { pl: "posterunek", ru: "полицейский участок", relation: root, id: posterunek }
+etymology: "Из французского commander «приказывать»."
+memory: "Komenda отдаёт приказы — и собаке, и полиции."
+idioms:
+  - { pl: "jak na komendę", ru: "как по команде" }
+formExamplesSkip:
+  - { form: "komendo", reason: "звательный падеж: для неодушевлённого существительного он практически не употребляется" }
+formExamples:
+  - form: "komend"
+    pl: "Naucz psa prostych komend."
+    ru: "Научи собаку простым командам."
+    source: { kind: authored }
+  - form: "komend"
+    pl: "Lista komend jest w pomocy."
+    ru: "Список команд есть в справке."
+    source: { kind: authored }
+  - form: "komend"
+    pl: "W województwie działa dziesięć komend."
+    ru: "В воеводстве работают десять управлений."
+    source: { kind: authored }
+  - form: "komenda"
+    pl: "Padła komenda „ognia”."
+    ru: "Прозвучала команда «огонь»."
+    source: { kind: authored }
+  - form: "komenda"
+    pl: "Komenda jest otwarta całą dobę."
+    ru: "Управление открыто круглосуточно."
+    source: { kind: authored }
+  - form: "komenda"
+    pl: "Ta komenda usuwa plik."
+    ru: "Эта команда удаляет файл."
+    source: { kind: authored }
+  - form: "komendach"
+    pl: "W komendach trwają szkolenia."
+    ru: "В управлениях идёт обучение."
+    source: { kind: authored }
+  - form: "komendach"
+    pl: "Zapomniał o podstawowych komendach."
+    ru: "Он забыл об основных командах."
+    source: { kind: authored }
+  - form: "komendach"
+    pl: "Po dwóch komendach koń stanął."
+    ru: "После двух команд конь остановился."
+    source: { kind: authored }
+  - form: "komendami"
+    pl: "Steruje robotem komendami."
+    ru: "Он управляет роботом с помощью команд."
+    source: { kind: authored }
+  - form: "komendami"
+    pl: "Rzucał krótkimi komendami."
+    ru: "Он бросал короткие команды."
+    source: { kind: authored }
+  - form: "komendami"
+    pl: "Łączność między komendami zawiodła."
+    ru: "Связь между управлениями отказала."
+    source: { kind: authored }
+  - form: "komendą"
+    pl: "Przed komendą stoją radiowozy."
+    ru: "Перед управлением стоят патрульные машины."
+    source: { kind: authored }
+  - form: "komendą"
+    pl: "Ten plik usuniesz jedną komendą."
+    ru: "Этот файл удалишь одной командой."
+    source: { kind: authored }
+  - form: "komendą"
+    pl: "Kieruje komendą od roku."
+    ru: "Он год руководит управлением."
+    source: { kind: authored }
+  - form: "komendę"
+    pl: "Sierżant wydał komendę."
+    ru: "Сержант отдал команду."
+    source: { kind: authored }
+  - form: "komendę"
+    pl: "Wezwali ją na komendę."
+    ru: "Её вызвали в полицию."
+    source: { kind: authored }
+  - form: "komendę"
+    pl: "Wszyscy wstali jak na komendę."
+    ru: "Все встали как по команде."
+    source: { kind: authored }
+  - form: "komendom"
+    pl: "Koń jest posłuszny komendom."
+    ru: "Конь послушен командам."
+    source: { kind: authored }
+  - form: "komendom"
+    pl: "Dzięki prostym komendom program jest łatwy."
+    ru: "Благодаря простым командам программа лёгкая."
+    source: { kind: authored }
+  - form: "komendom"
+    pl: "Minister przygląda się komendom na północy."
+    ru: "Министр проверяет управления на севере."
+    source: { kind: authored }
+  - form: "komendy"
+    number: sg
+    pl: "Pies nie słucha żadnej komendy."
+    ru: "Собака не слушается ни одной команды."
+    source: { kind: authored }
+  - form: "komendy"
+    number: sg
+    pl: "Przyszedł policjant z komendy."
+    ru: "Пришёл полицейский из управления."
+    source: { kind: authored }
+  - form: "komendy"
+    number: sg
+    pl: "Czekajcie do komendy."
+    ru: "Ждите команды."
+    source: { kind: authored }
+  - form: "komendy"
+    number: pl
+    pl: "Te komendy są po angielsku."
+    ru: "Эти команды на английском."
+    source: { kind: authored }
+  - form: "komendy"
+    number: pl
+    pl: "Trener wykrzykuje komendy."
+    ru: "Тренер выкрикивает команды."
+    source: { kind: authored }
+  - form: "komendy"
+    number: pl
+    pl: "Obie komendy prowadzą śledztwo."
+    ru: "Оба управления ведут расследование."
+    source: { kind: authored }
+  - form: "komendzie"
+    pl: "Przesłuchali go na komendzie."
+    ru: "Его допросили в полиции."
+    source: { kind: authored }
+  - form: "komendzie"
+    pl: "Pracuje w komendzie miejskiej."
+    ru: "Он работает в городском управлении полиции."
+    source: { kind: authored }
+  - form: "komendzie"
+    pl: "Pies siada po jednej komendzie."
+    ru: "Собака садится после одной команды."
+    source: { kind: authored }
