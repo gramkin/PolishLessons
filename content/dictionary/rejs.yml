@@ -1,0 +1,170 @@
+# review
+id: rejs
+format: 2
+lemma: "rejs"
+rank: 7100
+pos: noun
+pron: { cyr: "рэйс" }
+senses:
+  - id: cruise
+    ru: "плавание, круиз, рейс (судна)"
+    examples:
+      - pl: "Popłynęli w rejs po Bałtyku."
+        ru: "Они отправились в плавание по Балтике."
+        source: { kind: authored }
+      - pl: "Rejs statkiem trwa godzinę."
+        ru: "Прогулка на теплоходе длится час."
+        source: { kind: authored }
+      - pl: "Marzę o rejsie dookoła świata."
+        ru: "Я мечтаю о кругосветном плавании."
+        source: { kind: authored }
+  - id: flight
+    ru: "рейс (самолёта)"
+    examples:
+      - pl: "Rejs do Paryża jest opóźniony."
+        ru: "Рейс в Париж задерживается."
+        source: { kind: authored }
+      - pl: "Odwołano wszystkie poranne rejsy."
+        ru: "Отменили все утренние рейсы."
+        source: { kind: authored }
+notes:
+  - { kind: false-friend, text: "REJS — о судах и самолётах. Рейс автобуса, маршрутки — KURS.", instead: [{ ru: "рейс (автобуса)", pl: "kurs", id: kurs }] }
+  - { kind: usage, text: "«Рейс самолёта» чаще LOT: LOT DO LONDYNU. REJS POWROTNY — обратный рейс." }
+collocations:
+  - { pl: "wypłynąć w rejs", ru: "отправиться в плавание" }
+  - { pl: "rejs statkiem", ru: "прогулка на теплоходе" }
+  - { pl: "numer rejsu", ru: "номер рейса" }
+family:
+  - { pl: "rejsowy", ru: "рейсовый", relation: derived }
+  - { pl: "lot", ru: "полёт, рейс", relation: root, id: lot }
+  - { pl: "statek", ru: "судно", relation: root, id: statek }
+etymology: "Из голландского или немецкого Reise «путешествие»; оттуда же и русское «рейс»."
+memory: "Rejs — морская прогулка: «рейс» прежде всего на корабле."
+idioms:
+  - { pl: "„Rejs”", ru: "«Рейс» — культовая польская комедия 1970 года, разошедшаяся на цитаты" }
+formExamplesSkip:
+  - { form: "rejsie", cell: "Звательный", reason: "звательный падеж: для неодушевлённого существительного он практически не употребляется" }
+formExamples:
+  - form: "rejs"
+    pl: "Kupiła bilety na rejs po Wiśle."
+    ru: "Она купила билеты на прогулку по Висле."
+    source: { kind: authored }
+  - form: "rejs"
+    pl: "Rejs zaczyna się w Gdyni."
+    ru: "Плавание начинается в Гдыне."
+    source: { kind: authored }
+  - form: "rejs"
+    pl: "Kapitan odwołał rejs."
+    ru: "Капитан отменил рейс."
+    source: { kind: authored }
+  - form: "rejsach"
+    pl: "W długich rejsach marynarze tęsknią za domem."
+    ru: "В долгих плаваниях моряки скучают по дому."
+    source: { kind: authored }
+  - form: "rejsach"
+    pl: "Opowiadał o swoich rejsach."
+    ru: "Он рассказывал о своих плаваниях."
+    source: { kind: authored }
+  - form: "rejsach"
+    pl: "Pracuje na rejsach po Karaibach."
+    ru: "Она работает в круизах по Карибам."
+    source: { kind: authored }
+  - form: "rejsami"
+    pl: "Zachwycił się rejsami po fiordach."
+    ru: "Его восхитили круизы по фьордам."
+    source: { kind: authored }
+  - form: "rejsami"
+    pl: "Między rejsami mieszka w Gdańsku."
+    ru: "Между рейсами он живёт в Гданьске."
+    source: { kind: authored }
+  - form: "rejsami"
+    pl: "Biuro zajmuje się rejsami morskimi."
+    ru: "Бюро занимается морскими круизами."
+    source: { kind: authored }
+  - form: "rejsem"
+    pl: "Przyleciał porannym rejsem."
+    ru: "Он прилетел утренним рейсом."
+    source: { kind: authored }
+  - form: "rejsem"
+    pl: "Przed rejsem sprawdź pogodę."
+    ru: "Перед плаванием проверь погоду."
+    source: { kind: authored }
+  - form: "rejsem"
+    pl: "Była zmęczona rejsem."
+    ru: "Она устала от плавания."
+    source: { kind: authored }
+  - form: "rejsie"
+    cell: "Предложный"
+    pl: "Poznali się na rejsie."
+    ru: "Они познакомились в круизе."
+    source: { kind: authored }
+  - form: "rejsie"
+    cell: "Предложный"
+    pl: "Po rejsie bolała go głowa."
+    ru: "После плавания у него болела голова."
+    source: { kind: authored }
+  - form: "rejsie"
+    cell: "Предложный"
+    pl: "Na tym rejsie nie ma obiadu."
+    ru: "На этом рейсе нет обеда."
+    source: { kind: authored }
+  - form: "rejsom"
+    pl: "Mgła przeszkadza rejsom."
+    ru: "Туман мешает рейсам."
+    source: { kind: authored }
+  - form: "rejsom"
+    pl: "Dzięki rejsom poznał cały świat."
+    ru: "Благодаря плаваниям он узнал весь мир."
+    source: { kind: authored }
+  - form: "rejsom"
+    pl: "Sztorm zagraża dziś rejsom promów."
+    ru: "Шторм сегодня угрожает рейсам паромов."
+    source: { kind: authored }
+  - form: "rejsowi"
+    pl: "Dzięki temu rejsowi pokochała morze."
+    ru: "Благодаря этому плаванию она полюбила море."
+    source: { kind: authored }
+  - form: "rejsowi"
+    pl: "Zła pogoda zapobiegła rejsowi."
+    ru: "Непогода помешала плаванию."
+    source: { kind: authored }
+  - form: "rejsowi"
+    pl: "Lekarz sprzeciwił się rejsowi."
+    ru: "Врач воспротивился плаванию."
+    source: { kind: authored }
+  - form: "rejsów"
+    pl: "Lista rejsów jest na stronie."
+    ru: "Список рейсов — на сайте."
+    source: { kind: authored }
+  - form: "rejsów"
+    pl: "Odbył sto rejsów."
+    ru: "Он совершил сто рейсов."
+    source: { kind: authored }
+  - form: "rejsów"
+    pl: "Zimą nie ma rejsów."
+    ru: "Зимой рейсов нет."
+    source: { kind: authored }
+  - form: "rejsu"
+    pl: "Podaj numer rejsu."
+    ru: "Назови номер рейса."
+    source: { kind: authored }
+  - form: "rejsu"
+    pl: "Podczas rejsu widzieliśmy delfiny."
+    ru: "Во время плавания мы видели дельфинов."
+    source: { kind: authored }
+  - form: "rejsu"
+    pl: "Do końca rejsu zostały dwa dni."
+    ru: "До конца плавания осталось два дня."
+    source: { kind: authored }
+  - form: "rejsy"
+    pl: "Rejsy po jeziorze są latem."
+    ru: "Прогулки по озеру — летом."
+    source: { kind: authored }
+  - form: "rejsy"
+    pl: "Lubimy rejsy o zachodzie słońca."
+    ru: "Мы любим прогулки по воде на закате."
+    source: { kind: authored }
+  - form: "rejsy"
+    pl: "Te rejsy cieszą się popularnością."
+    ru: "Эти круизы популярны."
+    source: { kind: authored }

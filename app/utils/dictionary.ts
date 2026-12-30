@@ -106,7 +106,11 @@ export function highlightForms(text: string, forms: string[]): Segment[] {
   const single = new Set<string>()
   const phrases: string[][] = []
   for (const form of forms) {
-    const parts = form.toLowerCase().split(/\s+/).filter(Boolean)
+    // A hyphen splits a word too: «e-mailem» is two tokens below.
+    const parts = form
+      .toLowerCase()
+      .split(/[\s-]+/)
+      .filter(Boolean)
     if (parts.length > 1) phrases.push(parts)
     else if (parts[0]) single.add(parts[0])
   }

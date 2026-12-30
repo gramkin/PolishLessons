@@ -66,6 +66,8 @@ describe('exampleHasForm', () => {
     expect(exampleHasForm('Wracam do DOMU.', new Set(['domu']))).toBe(true)
     expect(exampleHasForm('Miałem psa.', new Set(['miał']))).toBe(true)
     expect(exampleHasForm('Domowy obiad.', new Set(['dom']))).toBe(false)
+    expect(exampleHasForm('Bilet przyszedł e-mailem.', new Set(['e-mailem']))).toBe(true)
+    expect(exampleHasForm('Bilet przyszedł mailem.', new Set(['e-mailem']))).toBe(false)
 
     // An analytic form never equals a single token, so it has to match as a run
     // of adjacent tokens. Phrase cards (miło mi, dzień dobry) have no

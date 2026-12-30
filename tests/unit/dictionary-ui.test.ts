@@ -19,6 +19,11 @@ describe('highlightForms', () => {
       { text: 'mamy', hl: true },
       { text: ' czasu.', hl: false },
     ])
+    expect(highlightForms('Bilet przyszedł e-mailem.', ['e-mailem'])).toEqual([
+      { text: 'Bilet przyszedł ', hl: false },
+      { text: 'e-mailem', hl: true },
+      { text: '.', hl: false },
+    ])
     expect(highlightForms('Mam brata.', ['mam'])).toEqual([
       { text: 'Mam', hl: true },
       { text: ' brata.', hl: false },

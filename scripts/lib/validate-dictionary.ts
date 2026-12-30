@@ -41,11 +41,11 @@ export function exampleHasForm(text: string, forms: Set<string>): boolean {
       ),
   )
   if (byToken) return true
-  // A form may be analytic — «miło mi», «dzień dobry», «niech zwiększa» — and then
-  // it never equals a single token, so fall back to the adjacent-run match. Most
+  // A form may be analytic — «miło mi», «dzień dobry», «niech zwiększa» — or hyphenated —
+  // «e-mail» — and then it never equals a single token, so fall back to the adjacent-run match. Most
   // cards also carry single-word forms, which the token pass above already finds;
   // this matters for cards whose whole paradigm is one phrase.
-  for (const form of lower) if (form.includes(' ') && formInSentence(text, form)) return true
+  for (const form of lower) if (/[ -]/.test(form) && formInSentence(text, form)) return true
   return false
 }
 
