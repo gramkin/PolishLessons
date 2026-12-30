@@ -182,6 +182,30 @@ describe('dictionary card components', () => {
     expect(wrapper.find('.form-example').text()).toContain('Я готовлю обед.')
   })
 
+  it('builds the list of all form examples only when it is opened', async () => {
+    const formExamples = [
+      { form: 'robię', pl: 'Robię obiad.', ru: 'Я готовлю обед.', source: { kind: 'authored' } },
+    ] as const
+    const wrapper = await mountSuspended(FormsTables, {
+      props: {
+        tables: forms.tables,
+        formExamples: [...formExamples],
+        cardId: card.id,
+        negatedForms: [],
+      },
+    })
+    const list = wrapper.find<HTMLDetailsElement>('.form-example-list')
+    expect(list.findAll('li')).toHaveLength(0)
+    list.element.open = true
+    await list.trigger('toggle')
+    expect(list.findAll('li')).toHaveLength(1)
+    expect(list.text()).toContain('Я готовлю обед.')
+    // Closing keeps it: reopening must not rebuild hundreds of rows.
+    list.element.open = false
+    await list.trigger('toggle')
+    expect(list.findAll('li')).toHaveLength(1)
+  })
+
   it('makes an analytic future cell clickable', async () => {
     const tables = [
       {

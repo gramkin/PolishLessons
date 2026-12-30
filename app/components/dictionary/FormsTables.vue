@@ -22,6 +22,15 @@ const byForm = computed(() => {
   }
   return map
 })
+// The full list is built when it is first opened: prerendered, its 499,000 sentences took
+// 146 MB of the site. The card's payload has them already, so opening it loads nothing.
+const exampleList = ref<HTMLDetailsElement | null>(null)
+const listOpened = ref(false)
+function onListToggle() {
+  if (exampleList.value?.open) listOpened.value = true
+}
+// Opened before hydration, it fired its toggle event with nobody listening.
+onMounted(onListToggle)
 const groups = computed(() => Object.entries(byForm.value))
 // A skip without `cell` or `number` covers the whole form; one with `cell` covers that
 // row only, one with `number` that number's columns only.
@@ -90,9 +99,14 @@ const orphanSkips = computed(() => formSkips.value.filter((s) => !tableCells.val
         <span lang="pl" class="form-name">{{ item.form }}</span> — {{ item.reason }}
       </li>
     </ul>
-    <details v-if="formExamples.length > 0" class="form-example-list">
+    <details
+      v-if="formExamples.length > 0"
+      ref="exampleList"
+      class="form-example-list"
+      @toggle="onListToggle"
+    >
       <summary>Все примеры к формам ({{ formExamples.length }})</summary>
-      <div v-for="[form, examples] in groups" :key="form" class="form-group">
+      <div v-for="[form, examples] in listOpened ? groups : []" :key="form" class="form-group">
         <p class="form-name" lang="pl">{{ form }}</p>
         <ul>
           <li v-for="example in examples" :key="example.pl">
