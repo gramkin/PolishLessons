@@ -207,6 +207,7 @@ describe('validateDictionary', () => {
       )
     }
     expect(errorsFor('dowiedzieć się')).toEqual([])
+    expect(errorsFor('dowiedzieć sobie')).toEqual([])
     expect(errorsFor('wiedzieć')).toEqual([
       'dictionary/dom.yml: instead "wiedzieć" is not the lemma of card "dowiedziec" (dowiedzieć)',
     ])

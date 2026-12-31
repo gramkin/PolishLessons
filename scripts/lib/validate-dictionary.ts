@@ -452,8 +452,8 @@ export function validateDictionary(
         const target = id ? cards.get(id)?.card : undefined
         if (id === card.id) errors.push(`${path}: instead "${pl}" links to its own card`)
         else if (id && !target) errors.push(`${path}: instead "${pl}": id "${id}" is not a card`)
-        // The lemma check catches a link to a homograph; się may be added to a verb's lemma.
-        else if (target && pl !== target.lemma && pl !== `${target.lemma} się`)
+        // The lemma check catches a link to a homograph; a verb's lemma may add się or sobie.
+        else if (target && !['', ' się', ' sobie'].some((end) => pl === target.lemma + end))
           errors.push(`${path}: instead "${pl}" is not the lemma of card "${id}" (${target.lemma})`)
         else if (!id && !example)
           errors.push(`${path}: instead "${pl}" needs a card id or an example`)
