@@ -15,6 +15,9 @@ senses:
       - pl: "Skazano ją zaocznie."
         ru: "Её осудили заочно."
         source: { kind: authored }
+      - pl: "Na ile lat skazaliście oskarżonego?"
+        ru: "На сколько лет вы осудили подсудимого?"
+        source: { kind: authored }
   - id: condemn-to
     ru: "обречь (на что-л.)"
     examples:
@@ -23,12 +26,6 @@ senses:
         source: { kind: authored }
       - pl: "Byli skazani na siebie przez całą zimę."
         ru: "Они были обречены друг на друга всю зиму."
-        source: { kind: authored }
-  - id: convict-noun
-    ru: "skazany — осуждённый, заключённый"
-    examples:
-      - pl: "Skazani pracowali przy budowie drogi."
-        ru: "Осуждённые работали на строительстве дороги."
         source: { kind: authored }
 notes:
   - { kind: false-friend, text: "KAZAĆ НЕ ЗНАЧИТ «СКАЗАТЬ» — И ЭТО ОДНА ИЗ САМЫХ ЧАСТЫХ ОШИБОК. Польское kazać значит «ВЕЛЕТЬ, приказать»: kazał mi czekać «он велел мне ждать». Сказать по-польски — powiedzieć. Приставочное skazać пошло по судебной линии и значит «приговорить». Корень общий с русскими «сказать», «приказать», «показать», но значения разошлись далеко.", instead: [{ ru: "сказать", pl: "powiedzieć", id: powiedziec }] }
@@ -44,6 +41,7 @@ family:
   - { pl: "skazywać", ru: "приговаривать", relation: aspect, id: skazywac }
   - { pl: "wyrok", ru: "приговор", relation: derived, id: wyrok }
   - { pl: "uniewinnić", ru: "оправдать", relation: antonym }
+  - { pl: "skazany", ru: "осуждённый", relation: derived, id: skazany }
 etymology: "Приставка s- плюс kazać, из праславянского *kazati «показывать, говорить» — того же корня, что русские «сказать», «казать», «приказ», «показать». Польский увёл простой глагол в сторону приказа, а приставочный — в сторону суда. Отсюда skazaniec «осуждённый», wskazać «указать», pokazać «показать», rozkaz «приказ»."
 memory: "skazać — «приговорить», от kazać, которое значит «ВЕЛЕТЬ», а не «сказать»: сказать это powiedzieć. Приговаривают НА что-то, с винительным: skazać na trzy lata. И чередование как в русском: skażę, как «скажу»."
 idioms:

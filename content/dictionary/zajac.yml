@@ -32,18 +32,6 @@ senses:
       - pl: "Zajmij się swoimi sprawami."
         ru: "Занимайся своими делами."
         source: { kind: authored }
-  - id: busy
-    ru: "zajęty — занятый, занят"
-    examples:
-      - pl: "Czy jesteś zajęty?"
-        ru: "Ты занят?"
-        source: { kind: tatoeba, id: 531002 }
-      - pl: "Jestem bardzo zajęty."
-        ru: "Я очень занят."
-        source: { kind: tatoeba, id: 529679 }
-      - pl: "Tom jest zbyt zajęty."
-        ru: "Том слишком занят."
-        source: { kind: tatoeba, id: 4491102 }
 notes:
   - { kind: government, text: "zająć się czymś — с творительным падежом, как русское «заняться чем-то»: Zajmę się tym «Я этим займусь»." }
   - { kind: usage, text: "Причастие zajęty значит «занят» и о человеке, и о месте: Jestem zajęty «Я занят», Zajęte! «Занято!»." }
@@ -55,6 +43,7 @@ collocations:
   - { pl: "zająć pierwsze miejsce", ru: "занять первое место" }
 family:
   - { pl: "zajmować", ru: "zajmować się czymś — заниматься чем-л. (творительный)", relation: aspect, id: zajmowac }
+  - { pl: "zajęty", ru: "занятый", relation: derived, id: zajety }
 etymology: "Приставка za- + jąć «взять» (праславянское *jęti); то же строение, что у русского «занять» (за + ять)."
 memory: "zająć miejsce — «занять место», zająć się czymś — «заняться чем-то», с творительным, как в русском. А Zajęte! значит «Занято!»."
 idioms:

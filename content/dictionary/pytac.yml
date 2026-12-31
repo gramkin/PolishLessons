@@ -20,18 +20,12 @@ senses:
       - pl: "On wstydzi się pytać."
         ru: "Ему стыдно спросить."
         source: { kind: tatoeba, id: 358901 }
-  - id: question
-    ru: "pytanie — вопрос"
-    examples:
-      - pl: "Marie ma pytanie."
-        ru: "У Мэри есть вопрос."
-        source: { kind: tatoeba, id: 8724996 }
-      - pl: "To trudne pytanie."
-        ru: "Это трудный вопрос."
-        source: { kind: tatoeba, id: 4716849 }
-      - pl: "Odpowiedz na pytanie."
-        ru: "Ответь на вопрос."
-        source: { kind: tatoeba, id: 349045 }
+      - pl: "O co pytasz?"
+        ru: "О чём ты спрашиваешь?"
+        source: { kind: translated, id: 4456182 }
+      - pl: "Tylko pytam."
+        ru: "Я просто спрашиваю."
+        source: { kind: translated, id: 8636717 }
 notes:
   - { kind: usage, text: "Управление отличается от русского: pytać o coś «спрашивать о чём-то» — с предлогом o и винительным падежом. Pytam o drogę «Спрашиваю дорогу», Pytał o ciebie «Он о тебе спрашивал»." }
   - { kind: usage, text: "Спрашивают кого-то в винительном падеже: Pytam cię «Я тебя спрашиваю», а не «тебе»." }
@@ -45,6 +39,7 @@ collocations:
 family:
   - { pl: "spytać", ru: "спросить", relation: aspect, id: spytac }
   - { pl: "zapytać", ru: "спросить", relation: aspect, id: zapytac }
+  - { pl: "pytanie", ru: "вопрос", relation: derived, id: pytanie }
 etymology: "Праславянское *pytati «выспрашивать, дознаваться»; тот же корень, что в русских «пытать», «допытываться», «испытывать»."
 memory: "pytać — «спрашивать», но управление другое: pytać o coś, с предлогом o и винительным падежом — Pytam o drogę. И спрашивают кого-то в винительном: Pytam cię."
 idioms:

@@ -15,6 +15,9 @@ senses:
       - pl: "Żądali natychmiastowej odpowiedzi."
         ru: "Они требовали немедленного ответа."
         source: { kind: authored }
+      - pl: "Czego żądacie w zamian?"
+        ru: "Чего вы требуете взамен?"
+        source: { kind: authored }
   - id: demand-payment
     ru: "требовать (денег, платы)"
     examples:
@@ -23,12 +26,6 @@ senses:
         source: { kind: authored }
       - pl: "Żądał zwrotu pieniędzy."
         ru: "Он требовал возврата денег."
-        source: { kind: authored }
-  - id: noun-demand
-    ru: "żądanie — требование"
-    examples:
-      - pl: "Spełnili wszystkie żądania porywaczy."
-        ru: "Они выполнили все требования похитителей."
         source: { kind: authored }
 notes:
   - { kind: false-friend, text: "САМАЯ ОПАСНАЯ ПАРА: ŻĄDAĆ НЕ «ЗАДАТЬ». Русское «задать» по-польски zadać, через z и a: zadać pytanie «задать вопрос», zadać pracę domową. А żądać, через ż и ą, значит «ТРЕБОВАТЬ». Слова различаются двумя буквами и всем смыслом; на письме их спасает ą, в речи — носовое «он»: «жонда́ць» против «зада́ць».", instead: [{ ru: "задать", pl: "zadać", id: zadac }] }
@@ -40,7 +37,7 @@ collocations:
   - { pl: "na żądanie", ru: "по требованию" }
   - { pl: "spełnić żądania", ru: "выполнить требования" }
 family:
-  - { pl: "żądanie", ru: "требование", relation: derived }
+  - { pl: "żądanie", ru: "требование", relation: derived, id: zadanie-2 }
   - { pl: "zażądać", ru: "потребовать", relation: aspect, id: zazadac }
   - { pl: "żądza", ru: "страсть, вожделение", relation: root, id: zadza }
   - { pl: "żądny", ru: "жаждущий, алчный", relation: derived }

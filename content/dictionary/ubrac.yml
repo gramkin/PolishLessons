@@ -32,18 +32,6 @@ senses:
       - pl: "Ubierzmy choinkę."
         ru: "Давай нарядим ёлку."
         source: { kind: translated, id: 4408551 }
-  - id: dressed
-    ru: "ubrany — одетый; ubranie — одежда"
-    examples:
-      - pl: "Pielęgniarka jest ubrana na biało."
-        ru: "Медсестра одета в белое."
-        source: { kind: tatoeba, id: 3653833 }
-      - pl: "Moje ubranie jest szare."
-        ru: "Моя одежда серая."
-        source: { kind: tatoeba, id: 831850 }
-      - pl: "Ona zawsze kupuje drogie ubrania."
-        ru: "Она всегда покупает дорогую одежду."
-        source: { kind: tatoeba, id: 2983812 }
 notes:
   - { kind: false-friend, text: "ubrać — это «одеть», а не «убрать». Русское «убрать» по-польски будет sprzątnąć (убрать комнату) или zabrać, usunąć (убрать со стола). Ubierz się! значит «Оденься!», и ничего больше.", instead: [{ ru: "убрать", pl: "sprzątnąć", example: { pl: "Sprzątnij ze stołu.", ru: "Убери со стола." } }, { ru: "убрать", pl: "zabrać", id: zabrac }] }
   - { kind: usage, text: "Строго говоря, одевают человека, а не вещь: ubrać dziecko «одеть ребёнка», ubrać się «одеться». Про одежду правильнее сказать założyć coś или włożyć coś: założyć koszulę «надеть рубашку». Оборот ubrać koszulę в живой речи встречается часто, но грамотным не считается." }
@@ -59,6 +47,7 @@ family:
   - { pl: "ubranie", ru: "одежда", relation: derived, id: ubranie }
   - { pl: "ubiór", ru: "одеяние", relation: derived }
   - { pl: "brać", ru: "брать", relation: root, id: brac }
+  - { pl: "ubrany", ru: "одетый", relation: derived, id: ubrany }
 etymology: "Из u- + brać «брать». Значение «одеть» развилось из «обобрать, обрядить»; русское «убрать» пошло от того же корня, но в другую сторону — отсюда и ловушка."
 memory: "ubrać — «одеть», а не «убрать»: убирать комнату по-польски sprzątać. С się выходит «одеться»: Ubierz się! И запомните тонкость: одевают человека (ubrać dziecko), а вещь надевают — założyć koszulę. Существительное ubranie значит «одежда»."
 idioms:

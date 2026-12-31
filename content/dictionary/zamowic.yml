@@ -19,18 +19,6 @@ senses:
       - pl: "Zamówię pizzę."
         ru: "Я закажу пиццу."
         source: { kind: tatoeba, id: 12760593 }
-  - id: order-noun
-    ru: "zamówienie — заказ"
-    examples:
-      - pl: "Oto twoje zamówienie."
-        ru: "Вот твой заказ."
-        source: { kind: translated, id: 8474135 }
-      - pl: "Możemy złożyć zamówienie?"
-        ru: "Можем сделать заказ?"
-        source: { kind: translated, id: 3603004 }
-      - pl: "Ciągle czekam na moje zamówienie."
-        ru: "Я всё ещё жду свой заказ."
-        source: { kind: translated, id: 526918 }
   - id: book
     ru: "заказать такси, вызвать"
     examples:
@@ -54,6 +42,7 @@ collocations:
   - { pl: "zamówić taksówkę", ru: "заказать такси" }
 family:
   - { pl: "zamawiać", ru: "заказывать", relation: aspect, id: zamawiac }
+  - { pl: "zamówienie", ru: "заказ", relation: derived, id: zamowienie }
 etymology: "Приставка za- и mówić «говорить»: буквально «проговорить, оговорить». Русское «заказать» от «казать, сказать» — та же логика речи."
 memory: "zamówić — «заказать»: zamówić pizzę, zamówić taksówkę. Существительное zamówienie значит «заказ»: złożyć zamówienie «сделать заказ». Несовершенный вид — zamawiać, а ó звучит как «у»."
 idioms:

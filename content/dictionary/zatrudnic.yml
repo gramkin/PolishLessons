@@ -27,15 +27,6 @@ senses:
       - pl: "Zatrudnieni na czarno nie mają ubezpieczenia."
         ru: "Работающие нелегально не имеют страховки."
         source: { kind: authored }
-  - id: employment
-    ru: "zatrudnienie — занятость, трудоустройство"
-    examples:
-      - pl: "Zatrudnienie spadło o dwa procent."
-        ru: "Занятость упала на два процента."
-        source: { kind: authored }
-      - pl: "Szukał zatrudnienia od pół roku."
-        ru: "Он искал работу полгода."
-        source: { kind: authored }
 notes:
   - { kind: false-friend, text: "САМАЯ опасная пара в этом разделе. Польское zatrudnić значит «НАНЯТЬ, взять на работу». Оно НЕ значит «затруднить», хотя выглядит именно так. «Затруднить» по-польски — utrudnić, и у него своя отдельная карточка. Так что zatrudnił mnie — это «он меня нанял», а вовсе не «он меня затруднил».", instead: [{ ru: "затруднить", pl: "utrudnić", id: utrudnic }] }
   - { kind: usage, text: "Корень общий с русским «труд»: za- + trud. Логика польского слова — «приставить к труду», отсюда «нанять». Отглагольное существительное zatrudnienie значит и «трудоустройство», и «занятость» как показатель экономики." }
@@ -49,6 +40,7 @@ family:
   - { pl: "trud", ru: "труд, усилие", relation: root, id: trud }
   - { pl: "utrudnić", ru: "затруднить", relation: derived, id: utrudnic }
   - { pl: "zatrudniać", ru: "нанимать", relation: aspect, id: zatrudniac }
+  - { pl: "zatrudnienie", ru: "трудоустройство, занятость", relation: derived, id: zatrudnienie }
 etymology: "Приставка za- плюс trudnić, от trud «труд», праславянское *trudъ — то же слово, что русский «труд». Польский построил на нём «приставить к труду», то есть «нанять», а русский от того же корня сделал «затруднить», то есть «создать трудность». Один корень, два расошедшихся смысла — отсюда и ловушка."
 memory: "zatrudnić — «НАНЯТЬ», а не «затруднить». Корень тот же, что русский «труд», но польский пошёл от «приставить к труду». «Затруднить» — это utrudnić. И помните форму zatrudnieni (о людях), где -ony переходит в -eni."
 idioms:
